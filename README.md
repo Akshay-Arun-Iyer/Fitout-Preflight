@@ -160,18 +160,6 @@ We measure whether the tool actually helps, not just whether it runs:
 - **Review time:** classmates check labelled packs twice, once by hand with a checklist and once with the app, and we compare the time taken
 - **Unseen layout:** `pack_07_hidden_layout` is kept out of development entirely and run once at the end
 
-## Demo plan
-
-A live walkthrough of about 7 minutes:
-
-1. Upload `pack_08_demo`: all three issues are found, each with page evidence
-2. Click *"Why is this required?"* to get a plain explanation citing the DDA guideline
-3. Upload a corrected NOC: only that document is re-checked, and its issue clears
-4. Upload a new drawing with the wrong tenant: the issue reopens straight away
-5. Open the drafted correction email and approve it
-6. Show the audit log and the tracing dashboard
-7. Run the unseen-layout pack
-
 ---
 
 ## Project status
