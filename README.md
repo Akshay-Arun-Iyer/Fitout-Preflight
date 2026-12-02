@@ -131,7 +131,7 @@ Folders for the rule engine, DDA guidance (RAG), the Streamlit interface and the
 ### Setup (Windows, PowerShell)
 
 ```powershell
-git clone https://github.com/<owner>/Fitout-Preflight.git
+git clone https://github.com/Dev-AbrarMulla/Fitout-Preflight.git
 cd Fitout-Preflight
 python -m venv .venv
 .venv\Scripts\Activate.ps1
