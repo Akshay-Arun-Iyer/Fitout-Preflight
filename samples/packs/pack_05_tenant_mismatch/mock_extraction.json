@@ -1,0 +1,183 @@
+{
+  "pack_id": "pack_05_tenant_mismatch",
+  "analyzer_id": "mock",
+  "extracted_at": "2026-12-02T00:00:00+00:00",
+  "documents": [
+    {
+      "file_name": "appointment_letter.pdf",
+      "document_type": "appointment_letter",
+      "document_type_confidence": 0.98,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "312",
+          "confidence": 0.97,
+          "page": 1,
+          "regions": []
+        },
+        "tenant_name": {
+          "value": "Copperleaf Home Store LLC",
+          "confidence": 0.96,
+          "page": 1,
+          "regions": []
+        },
+        "document_date": {
+          "value": "2026-11-11",
+          "confidence": 0.961,
+          "page": 1,
+          "regions": []
+        },
+        "contractor_name": {
+          "value": "Falcon Fit-Out Contracting LLC",
+          "confidence": 0.968,
+          "page": 1,
+          "regions": []
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "confidence": 0.944,
+          "page": 1,
+          "regions": []
+        },
+        "drawing_revision": {
+          "value": "Rev C",
+          "confidence": 0.964,
+          "page": 1,
+          "regions": []
+        }
+      }
+    },
+    {
+      "file_name": "ejari.pdf",
+      "document_type": "ejari",
+      "document_type_confidence": 0.98,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "312",
+          "confidence": 0.97,
+          "page": 1,
+          "regions": []
+        },
+        "tenant_name": {
+          "value": "Copperleaf Home Store LLC",
+          "confidence": 0.973,
+          "page": 1,
+          "regions": []
+        },
+        "document_date": {
+          "value": "2026-11-11",
+          "confidence": 0.989,
+          "page": 1,
+          "regions": []
+        },
+        "contractor_name": {
+          "value": null,
+          "confidence": null,
+          "page": null,
+          "regions": []
+        },
+        "drawing_number": {
+          "value": null,
+          "confidence": null,
+          "page": null,
+          "regions": []
+        },
+        "drawing_revision": {
+          "value": null,
+          "confidence": null,
+          "page": null,
+          "regions": []
+        }
+      }
+    },
+    {
+      "file_name": "noc.pdf",
+      "document_type": "noc",
+      "document_type_confidence": 0.98,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "312",
+          "confidence": 0.953,
+          "page": 1,
+          "regions": []
+        },
+        "tenant_name": {
+          "value": "Copperleaf Home Store LLC",
+          "confidence": 0.946,
+          "page": 1,
+          "regions": []
+        },
+        "document_date": {
+          "value": "2026-11-11",
+          "confidence": 0.978,
+          "page": 1,
+          "regions": []
+        },
+        "contractor_name": {
+          "value": "Falcon Fit-Out Contracting LLC",
+          "confidence": 0.984,
+          "page": 1,
+          "regions": []
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "confidence": 0.954,
+          "page": 1,
+          "regions": []
+        },
+        "drawing_revision": {
+          "value": "Rev C",
+          "confidence": 0.968,
+          "page": 1,
+          "regions": []
+        }
+      }
+    },
+    {
+      "file_name": "drawing_A-101.pdf",
+      "document_type": "drawing",
+      "document_type_confidence": 0.98,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "312",
+          "confidence": 0.981,
+          "page": 1,
+          "regions": []
+        },
+        "tenant_name": {
+          "value": "Olive & Oak Cafe LLC",
+          "confidence": 0.97,
+          "page": 1,
+          "regions": []
+        },
+        "document_date": {
+          "value": "2026-11-11",
+          "confidence": 0.962,
+          "page": 1,
+          "regions": []
+        },
+        "contractor_name": {
+          "value": "Falcon Fit-Out Contracting LLC",
+          "confidence": 0.962,
+          "page": 1,
+          "regions": []
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "confidence": 0.977,
+          "page": 1,
+          "regions": []
+        },
+        "drawing_revision": {
+          "value": "Rev C",
+          "confidence": 0.987,
+          "page": 1,
+          "regions": []
+        }
+      }
+    }
+  ]
+}

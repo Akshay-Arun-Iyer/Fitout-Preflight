@@ -1,0 +1,52 @@
+{
+  "pack_id": "pack_03_missing_noc",
+  "description": "The landlord NOC is missing from the pack.",
+  "layout": "A",
+  "scanned": false,
+  "documents": [
+    {
+      "file_name": "appointment_letter.pdf",
+      "document_type": "appointment_letter",
+      "fields": {
+        "unit_number": "G-12",
+        "tenant_name": "Nuvo Optics Retail LLC",
+        "document_date": "2026-11-07",
+        "contractor_name": "Meridian Interior Works LLC",
+        "drawing_number": "A-101",
+        "drawing_revision": "Rev C"
+      }
+    },
+    {
+      "file_name": "ejari.pdf",
+      "document_type": "ejari",
+      "fields": {
+        "unit_number": "G-12",
+        "tenant_name": "Nuvo Optics Retail LLC",
+        "document_date": "2026-11-07",
+        "contractor_name": null,
+        "drawing_number": null,
+        "drawing_revision": null
+      }
+    },
+    {
+      "file_name": "drawing_A-101.pdf",
+      "document_type": "drawing",
+      "fields": {
+        "unit_number": "G-12",
+        "tenant_name": "Nuvo Optics Retail LLC",
+        "document_date": "2026-11-07",
+        "contractor_name": "Meridian Interior Works LLC",
+        "drawing_number": "A-101",
+        "drawing_revision": "Rev C"
+      }
+    }
+  ],
+  "expected_issues": [
+    {
+      "type": "missing_document",
+      "field": "document_type",
+      "documents": [],
+      "detail": "No NOC in the pack"
+    }
+  ]
+}

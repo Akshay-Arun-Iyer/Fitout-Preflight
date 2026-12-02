@@ -1,0 +1,66 @@
+{
+  "pack_id": "pack_02_unit_mismatch",
+  "description": "NOC says a different unit number from the other documents.",
+  "layout": "A",
+  "scanned": false,
+  "documents": [
+    {
+      "file_name": "appointment_letter.pdf",
+      "document_type": "appointment_letter",
+      "fields": {
+        "unit_number": "204",
+        "tenant_name": "Cedar & Thread Fashion LLC",
+        "document_date": "2026-11-05",
+        "contractor_name": "Falcon Fit-Out Contracting LLC",
+        "drawing_number": "A-101",
+        "drawing_revision": "Rev C"
+      }
+    },
+    {
+      "file_name": "ejari.pdf",
+      "document_type": "ejari",
+      "fields": {
+        "unit_number": "204",
+        "tenant_name": "Cedar & Thread Fashion LLC",
+        "document_date": "2026-11-05",
+        "contractor_name": null,
+        "drawing_number": null,
+        "drawing_revision": null
+      }
+    },
+    {
+      "file_name": "noc.pdf",
+      "document_type": "noc",
+      "fields": {
+        "unit_number": "240",
+        "tenant_name": "Cedar & Thread Fashion LLC",
+        "document_date": "2026-11-05",
+        "contractor_name": "Falcon Fit-Out Contracting LLC",
+        "drawing_number": "A-101",
+        "drawing_revision": "Rev C"
+      }
+    },
+    {
+      "file_name": "drawing_A-101.pdf",
+      "document_type": "drawing",
+      "fields": {
+        "unit_number": "204",
+        "tenant_name": "Cedar & Thread Fashion LLC",
+        "document_date": "2026-11-05",
+        "contractor_name": "Falcon Fit-Out Contracting LLC",
+        "drawing_number": "A-101",
+        "drawing_revision": "Rev C"
+      }
+    }
+  ],
+  "expected_issues": [
+    {
+      "type": "mismatch",
+      "field": "unit_number",
+      "documents": [
+        "noc.pdf"
+      ],
+      "detail": "NOC says 240; other documents say 204"
+    }
+  ]
+}

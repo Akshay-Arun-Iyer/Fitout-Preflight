@@ -1,0 +1,66 @@
+{
+  "pack_id": "pack_07_hidden_layout",
+  "description": "HELD-OUT TEST PACK: different layout and labels. Do not look at it or tune on it until final testing. NOC has the wrong unit.",
+  "layout": "B",
+  "scanned": false,
+  "documents": [
+    {
+      "file_name": "appointment_letter.pdf",
+      "document_type": "appointment_letter",
+      "fields": {
+        "unit_number": "G-118",
+        "tenant_name": "Pearl Bay Cosmetics LLC",
+        "document_date": "2026-11-15",
+        "contractor_name": "Bluepoint Interiors LLC",
+        "drawing_number": "A-101",
+        "drawing_revision": "Rev C"
+      }
+    },
+    {
+      "file_name": "ejari.pdf",
+      "document_type": "ejari",
+      "fields": {
+        "unit_number": "G-118",
+        "tenant_name": "Pearl Bay Cosmetics LLC",
+        "document_date": "2026-11-15",
+        "contractor_name": null,
+        "drawing_number": null,
+        "drawing_revision": null
+      }
+    },
+    {
+      "file_name": "noc.pdf",
+      "document_type": "noc",
+      "fields": {
+        "unit_number": "G-181",
+        "tenant_name": "Pearl Bay Cosmetics LLC",
+        "document_date": "2026-11-15",
+        "contractor_name": "Bluepoint Interiors LLC",
+        "drawing_number": "A-101",
+        "drawing_revision": "Rev C"
+      }
+    },
+    {
+      "file_name": "drawing_A-101.pdf",
+      "document_type": "drawing",
+      "fields": {
+        "unit_number": "G-118",
+        "tenant_name": "Pearl Bay Cosmetics LLC",
+        "document_date": "2026-11-15",
+        "contractor_name": "Bluepoint Interiors LLC",
+        "drawing_number": "A-101",
+        "drawing_revision": "Rev C"
+      }
+    }
+  ],
+  "expected_issues": [
+    {
+      "type": "mismatch",
+      "field": "unit_number",
+      "documents": [
+        "noc.pdf"
+      ],
+      "detail": "NOC says G-181; other documents say G-118"
+    }
+  ]
+}

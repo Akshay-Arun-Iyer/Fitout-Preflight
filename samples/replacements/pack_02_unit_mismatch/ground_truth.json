@@ -1,0 +1,13 @@
+{
+  "file_name": "noc.pdf",
+  "document_type": "noc",
+  "fields": {
+    "unit_number": "204",
+    "tenant_name": "Cedar & Thread Fashion LLC",
+    "document_date": "2026-11-08",
+    "contractor_name": "Falcon Fit-Out Contracting LLC",
+    "drawing_number": "A-101",
+    "drawing_revision": "Rev C"
+  },
+  "effect": "Corrected NOC (Unit 204). Replacing noc.pdf should clear the unit mismatch."
+}

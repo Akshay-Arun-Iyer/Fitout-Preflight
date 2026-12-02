@@ -1,0 +1,13 @@
+{
+  "file_name": "drawing_A-101.pdf",
+  "document_type": "drawing",
+  "fields": {
+    "unit_number": "F-08",
+    "tenant_name": "Little Dune Toys Trading LLC",
+    "document_date": "2026-11-09",
+    "contractor_name": "Bluepoint Interiors LLC",
+    "drawing_number": "A-101",
+    "drawing_revision": "Rev C"
+  },
+  "effect": "Drawing reissued at Rev C. Replacing the drawing should clear the outdated revision issue."
+}
