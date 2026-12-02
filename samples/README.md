@@ -2,7 +2,9 @@
 
 Synthetic Dubai retail fit-out permit packs for testing and the demo. Every company, name and number is invented, and every page is stamped "SYNTHETIC SAMPLE - NOT A REAL DOCUMENT".
 
-Each pack in `packs/` has up to 4 documents:
+Packs for building and testing are in `packs/`. The held-out test pack is kept separately in `holdout/`.
+
+Each pack has up to 4 documents:
 
 | File | What it is | Key details on it |
 |---|---|---|
@@ -21,8 +23,15 @@ Each pack in `packs/` has up to 4 documents:
 | `pack_04_old_revision` | Drawing is Rev B; letter and NOC approve Rev C | Outdated drawing revision |
 | `pack_05_tenant_mismatch` | Drawing still shows the previous tenant | Tenant name mismatch on the drawing |
 | `pack_06_scanned_contractor_mismatch` | Scanned (image-only, slightly tilted); letter names a different contractor | Contractor mismatch on the appointment letter |
-| `pack_07_hidden_layout` | Different layout and labels; NOC says G-181 instead of G-118 | Unit number mismatch. **Held-out test pack: don't tune on it until final testing** |
-| `pack_08_demo` | **Demo opener.** NOC missing, Ejari says Unit 251 (others say 215), drawing is Rev B (letter says Rev C) | All three: missing document, unit mismatch, outdated revision |
+| `pack_07_demo_three_issues` | **Demo opener.** NOC missing, Ejari says Unit 251 (others say 215), drawing is Rev B (letter says Rev C) | All three: missing document, unit mismatch, outdated revision |
+
+## Held-out test pack (`holdout/`)
+
+| Pack | Planted problem | What the checks should find |
+|---|---|---|
+| `holdout_unseen_layout` | Different layout and labels ("Lessee", "Shop No.", title block as a strip); NOC says G-181 instead of G-118 | Unit number mismatch |
+
+**Don't use this pack while building or tuning anything.** Run it once at the end to show the system works on a layout it has never seen.
 
 ## Files in each pack
 

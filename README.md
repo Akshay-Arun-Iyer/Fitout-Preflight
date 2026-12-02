@@ -62,8 +62,8 @@ Each stage does one job. **Reading** is the AI part, **checking** is pure rules,
 | 5 | Explanations | **Azure OpenAI** | Turns that passage into a short explanation with a citation |
 | 6 | Correction drafts | **Foundry Agent Service** | Drafts the correction email and waits for human approval |
 | 7 | Audit log | **SQLite / Azure Cosmos DB** | Stores findings and reviewer decisions |
-| – | Monitoring | **Application Insights / Foundry tracing** | Latency, token cost and traces for every request |
-| – | App | **Streamlit + FastAPI on Azure App Service** | Coordinator interface and backend API |
+| â€“ | Monitoring | **Application Insights / Foundry tracing** | Latency, token cost and traces for every request |
+| â€“ | App | **Streamlit + FastAPI on Azure App Service** | Coordinator interface and backend API |
 
 ---
 
@@ -85,7 +85,7 @@ Each stage does one job. **Reading** is the AI part, **checking** is pure rules,
 
 ## Sample data
 
-All testing and demos use **synthetic permit packs**, so no real client documents are ever used. Every company, name and number is invented, and every page is stamped *"SYNTHETIC SAMPLE – NOT A REAL DOCUMENT"*.
+All testing and demos use **synthetic permit packs**, so no real client documents are ever used. Every company, name and number is invented, and every page is stamped *"SYNTHETIC SAMPLE â€“ NOT A REAL DOCUMENT"*.
 
 | Pack | Planted problem | Used for |
 |---|---|---|
@@ -95,8 +95,8 @@ All testing and demos use **synthetic permit packs**, so no real client document
 | `pack_04_old_revision` | Drawing is an older revision than the NOC approves | Testing, demo |
 | `pack_05_tenant_mismatch` | Drawing shows the previous tenant | Testing |
 | `pack_06_scanned_contractor_mismatch` | Scanned, image-only pack with a contractor mismatch | Testing |
-| `pack_07_hidden_layout` | Different layout and labels; unit mismatch | **Held-out final test only** |
-| `pack_08_demo` | Missing NOC + unit mismatch + old revision | Demo opener |
+| `holdout_unseen_layout` | Different layout and labels; unit mismatch | **Held-out final test only** |
+| `pack_07_demo_three_issues` | Missing NOC + unit mismatch + old revision | Demo opener |
 
 Each pack includes `ground_truth.json` (the correct values and expected issues) and `mock_extraction.json` (sample extraction output, so the rest of the app can be built before Azure is connected).
 
@@ -108,13 +108,13 @@ Each pack includes `ground_truth.json` (the correct values and expected issues) 
 
 ```
 Fitout-Preflight/
-├── extraction/          # Azure AI Content Understanding: analyzer + extraction code
-├── samples/             # Synthetic permit packs, ground truth, replacement files
-│   ├── packs/
-│   ├── replacements/
-│   └── generate_packs.py
-├── docs/images/         # Diagrams used in this README
-└── README.md
+â”œâ”€â”€ extraction/          # Azure AI Content Understanding: analyzer + extraction code
+â”œâ”€â”€ samples/             # Synthetic permit packs, ground truth, replacement files
+â”‚   â”œâ”€â”€ packs/
+â”‚   â”œâ”€â”€ replacements/
+â”‚   â””â”€â”€ generate_packs.py
+â”œâ”€â”€ docs/images/         # Diagrams used in this README
+â””â”€â”€ README.md
 ```
 
 Folders for the rule engine, DDA guidance (RAG), the Streamlit interface and the FastAPI backend will be added as they are built.
@@ -158,7 +158,7 @@ We measure whether the tool actually helps, not just whether it runs:
 - **Issue recall:** how many planted problems are caught
 - **False flags:** issues raised on documents that were actually fine
 - **Review time:** classmates check labelled packs twice, once by hand with a checklist and once with the app, and we compare the time taken
-- **Unseen layout:** `pack_07_hidden_layout` is kept out of development entirely and run once at the end
+- **Unseen layout:** `holdout_unseen_layout` is kept out of development entirely and run once at the end
 
 ---
 

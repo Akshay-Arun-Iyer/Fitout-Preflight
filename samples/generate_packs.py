@@ -2,7 +2,7 @@
 
     python samples/generate_packs.py
 
-Creates, for each pack in samples/packs/<pack_id>/:
+Creates, for each pack in samples/packs/<pack_id>/ (held-out test packs go in samples/holdout/ instead):
   appointment_letter.pdf, ejari.pdf, noc.pdf, drawing_A-101.pdf  (some packs leave one out on purpose)
   ground_truth.json      what each document really says + the issues the checks should find
   mock_extraction.json   same format as the real extraction output, so the team can build without Azure
@@ -30,6 +30,7 @@ from reportlab.pdfgen import canvas
 HERE = Path(__file__).resolve().parent
 PACKS = HERE / "packs"
 REPLACEMENTS = HERE / "replacements"
+HOLDOUT = HERE / "holdout"   # held-out test packs: kept apart so nobody builds or tunes on them
 STAMP = "SYNTHETIC SAMPLE - NOT A REAL DOCUMENT"
 
 
@@ -372,10 +373,10 @@ PACKS_SPEC = [
     dict(id="pack_06_scanned_contractor_mismatch", note="Scanned (image-only) pack. Appointment letter names a different contractor from the NOC and drawing.",
          overrides={"appointment_letter": {"contractor": "Falcon Fit-Out Contracting LLC"}}, missing=[], style="A", scanned=True,
          issues=[{"type": "mismatch", "field": "contractor_name", "documents": ["appointment_letter.pdf"], "detail": "Appointment letter names Falcon Fit-Out Contracting LLC; NOC and drawing name Meridian Interior Works LLC"}]),
-    dict(id="pack_07_hidden_layout", note="HELD-OUT TEST PACK: different layout and labels. Do not look at it or tune on it until final testing. NOC has the wrong unit.",
+    dict(id="holdout_unseen_layout", holdout=True, note="HELD-OUT TEST PACK: different layout and labels. Do not look at it or tune on it until final testing. NOC has the wrong unit.",
          overrides={"noc": {"unit": "G-181"}}, missing=[], style="B", scanned=False,
          issues=[{"type": "mismatch", "field": "unit_number", "documents": ["noc.pdf"], "detail": "NOC says G-181; other documents say G-118"}]),
-    dict(id="pack_08_demo", note="DEMO OPENER: three problems in one pack. NOC missing, Ejari has the wrong unit, drawing is an old revision.",
+    dict(id="pack_07_demo_three_issues", note="DEMO OPENER: three problems in one pack. NOC missing, Ejari has the wrong unit, drawing is an old revision.",
          overrides={"ejari": {"unit": "251"},
                     "drawing": {"revision": "B", "prior_revisions": [("A", "First issue for landlord review")]}},
          missing=["noc"], style="A", scanned=False,
@@ -407,7 +408,7 @@ def facts_for(base: Facts, overrides: dict) -> Facts:
 
 
 def main() -> None:
-    for d in (PACKS, REPLACEMENTS):
+    for d in (PACKS, REPLACEMENTS, HOLDOUT):
         if d.exists():
             shutil.rmtree(d)
         d.mkdir(parents=True)
@@ -416,7 +417,7 @@ def main() -> None:
     for i, spec in enumerate(PACKS_SPEC):
         base = base_facts(i)
         bases[spec["id"]] = base
-        folder = PACKS / spec["id"]
+        folder = (HOLDOUT if spec.get("holdout") else PACKS) / spec["id"]
         folder.mkdir()
         docs = []
         for j, doc_type in enumerate(["appointment_letter", "ejari", "noc", "drawing"]):
