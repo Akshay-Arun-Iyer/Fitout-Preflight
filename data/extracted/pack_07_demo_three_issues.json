@@ -1,7 +1,7 @@
 {
   "pack_id": "pack_07_demo_three_issues",
   "analyzer_id": "fitoutPermitPackV1",
-  "extracted_at": "2026-12-08T16:44:12.864939+00:00",
+  "extracted_at": "2026-12-08T17:28:39.409539+00:00",
   "review_threshold": 0.7,
   "documents": [
     {
@@ -13,6 +13,7 @@
       "fields": {
         "unit_number": {
           "value": "Unit 215",
+          "normalized": "215",
           "confidence": 0.904,
           "page": 1,
           "regions": [
@@ -34,6 +35,7 @@
         },
         "tenant_name": {
           "value": "Lumen Lane Electronics LLC",
+          "normalized": "LUMEN LANE ELECTRONICS LLC",
           "confidence": 0.896,
           "page": 1,
           "regions": [
@@ -55,6 +57,7 @@
         },
         "contractor_name": {
           "value": "Falcon Fit-Out Contracting LLC",
+          "normalized": "FALCON FIT-OUT CONTRACTING LLC",
           "confidence": 0.892,
           "page": 1,
           "regions": [
@@ -76,6 +79,7 @@
         },
         "drawing_number": {
           "value": "A-101",
+          "normalized": "A-101",
           "confidence": 0.927,
           "page": 1,
           "regions": [
@@ -97,6 +101,7 @@
         },
         "drawing_revision": {
           "value": "Revision C",
+          "normalized": "C",
           "confidence": 0.92,
           "page": 1,
           "regions": [
@@ -118,6 +123,7 @@
         },
         "document_date": {
           "value": "2026-11-17",
+          "normalized": "2026-11-17",
           "confidence": 0.904,
           "page": 1,
           "regions": [
@@ -148,6 +154,7 @@
       "fields": {
         "unit_number": {
           "value": "Unit 215",
+          "normalized": "215",
           "confidence": 0.892,
           "page": 1,
           "regions": [
@@ -169,6 +176,7 @@
         },
         "tenant_name": {
           "value": "Lumen Lane Electronics LLC",
+          "normalized": "LUMEN LANE ELECTRONICS LLC",
           "confidence": 0.883,
           "page": 1,
           "regions": [
@@ -190,6 +198,7 @@
         },
         "contractor_name": {
           "value": "Falcon Fit-Out Contracting LLC",
+          "normalized": "FALCON FIT-OUT CONTRACTING LLC",
           "confidence": 0.881,
           "page": 1,
           "regions": [
@@ -211,6 +220,7 @@
         },
         "drawing_number": {
           "value": "A-101",
+          "normalized": "A-101",
           "confidence": 0.816,
           "page": 1,
           "regions": [
@@ -232,6 +242,7 @@
         },
         "drawing_revision": {
           "value": "B",
+          "normalized": "B",
           "confidence": 0.874,
           "page": 1,
           "regions": [
@@ -253,6 +264,7 @@
         },
         "document_date": {
           "value": "2026-11-17",
+          "normalized": "2026-11-17",
           "confidence": 0.961,
           "page": 1,
           "regions": [
@@ -283,6 +295,7 @@
       "fields": {
         "unit_number": {
           "value": "251",
+          "normalized": "251",
           "confidence": 0.972,
           "page": 1,
           "regions": [
@@ -304,6 +317,7 @@
         },
         "tenant_name": {
           "value": "Lumen Lane Electronics LLC",
+          "normalized": "LUMEN LANE ELECTRONICS LLC",
           "confidence": 0.892,
           "page": 1,
           "regions": [
@@ -325,6 +339,7 @@
         },
         "contractor_name": {
           "value": null,
+          "normalized": null,
           "confidence": 0.836,
           "page": null,
           "regions": [],
@@ -332,6 +347,7 @@
         },
         "drawing_number": {
           "value": null,
+          "normalized": null,
           "confidence": 0.836,
           "page": null,
           "regions": [],
@@ -339,6 +355,7 @@
         },
         "drawing_revision": {
           "value": null,
+          "normalized": null,
           "confidence": 0.836,
           "page": null,
           "regions": [],
@@ -346,6 +363,7 @@
         },
         "document_date": {
           "value": "2026-11-17",
+          "normalized": "2026-11-17",
           "confidence": 0.892,
           "page": 1,
           "regions": [

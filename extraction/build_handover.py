@@ -32,10 +32,22 @@ def get_regions(source):
         regions.append({"page": int(page), "polygon": [float(c) for c in coords.split(",")]})
     return regions
 
+def normalise(value, field):
+    """A clean version of the value for comparing across documents.
+    'Unit 215' -> '215', 'Revision C' -> 'C', 'Bluepoint Interiors LLC.' -> 'BLUEPOINT INTERIORS LLC'."""
+    if value is None:
+        return None
+    text = " ".join(str(value).split())  # remove extra spaces
+    if field == "document_date":
+        return text  # already YYYY-MM-DD
+    if field == "unit_number":
+        text = re.sub(r"^(unit|shop|office|premises)?\s*(no\.?|number)?\s*[:#]?\s*", "", text, flags=re.IGNORECASE)
+    if field == "drawing_revision":
+        text = re.sub(r"^rev(ision)?\.?\s*", "", text, flags=re.IGNORECASE)
+    return text.rstrip(".,;: ").upper()
 
 def needs_review(confidence):
     return confidence is not None and confidence < REVIEW_THRESHOLD
-
 
 def convert_document(raw_file):
     raw = json.loads(raw_file.read_text(encoding="utf-8"))
@@ -53,6 +65,7 @@ def convert_document(raw_file):
         regions = get_regions(field.get("source"))
         fields[our_name] = {
             "value": value,
+            "normalized": normalise(value, our_name),
             "confidence": confidence,
             "page": regions[0]["page"] if regions else None,
             "regions": regions,
