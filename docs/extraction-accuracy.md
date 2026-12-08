@@ -9,7 +9,7 @@ Review threshold: fields below **0.7** confidence are flagged `needs_review`.
 |---|---|---|---|
 | Sample packs (`samples/packs/`, 7 packs) | 26 | **182 / 182 (100%)** | 21 (11.5%) |
 | Replacement files (`samples/replacements/`) | 3 | **21 / 21 (100%)** | 6 |
-| **Held-out pack, unseen layout** (`samples/holdout/`) | 4 | **28 / 28 (100%)** | 3 |
+| **Held-out pack, unseen layout** (now `samples/packs/pack_08_alt_layout`) | 4 | **28 / 28 (100%)** | 3 |
 
 Only one wrong value was ever returned (in the first run, since fixed), and it had **96% confidence**, so the review flag would **not** have caught it. So far the flag has only flagged values that were correct. Its ability to catch real errors is **not yet proven**.
 
@@ -62,6 +62,8 @@ The first run scored **181 / 182 (99.5%)**. The drawing in `pack_04_old_revision
 The Rev D drawing lists three older revisions in its history table, and confidence dropped to 0.40–0.61 on most fields. Every value was still correct, and the review flag sends it to the coordinator.
 
 ## Held-out pack (unseen layout)
+
+After this test, the pack was moved into `samples/packs/` as `pack_08_alt_layout` and is now used for building. The result below is from the single run made while it was still held out.
 
 Run **once**, with the final analyzer, after all tuning was finished. This is a **held-out layout, not a blind test**: its labels and planted error were known while the analyzer was being built. The team's final end-to-end test should use a new pack made independently.
 

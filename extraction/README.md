@@ -1,4 +1,4 @@
-﻿# Extraction (Person 1)
+# Extraction (Person 1)
 
 Reads each permit document with **Azure AI Content Understanding** and returns the key fields with a **confidence score**, **page reference**, a **normalized value** for comparing, and a **needs-review flag**.
 
@@ -49,7 +49,7 @@ Example field:
 |---|---|---|
 | Sample packs (`samples/packs/`, 26 documents) | **182 / 182 (100%)** | 21 |
 | Replacement files (3 documents) | **21 / 21 (100%)** | 6 |
-| Held-out pack, unseen layout (4 documents) | **28 / 28 (100%)** | 3 |
+| Held-out pack, unseen layout (4 documents, now `pack_08_alt_layout`) | **28 / 28 (100%)** | 3 |
 
 Full report: [`docs/extraction-accuracy.md`](../docs/extraction-accuracy.md).
 
@@ -117,4 +117,4 @@ python extraction\build_handover.py
 - Analyzer IDs can't contain hyphens, hence `fitoutPermitPackV1`.
 - Run every script from the **repo root**, not from inside `extraction/`.
 - **Don't re-run `evaluate.py`.** It rewrites `docs/extraction-accuracy.md` and would erase the held-out and replacement sections that were added by hand.
-- **Don't build or tune anything on `samples/holdout/`.**
+- `samples/holdout/` is reserved for the final test pack. Files placed there go to `data/raw_holdout/` and `data/extracted_holdout/`, kept apart from the building packs.

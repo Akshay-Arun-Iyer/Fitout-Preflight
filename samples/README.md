@@ -2,7 +2,7 @@
 
 Synthetic Dubai retail fit-out permit packs for testing and the demo. Every company, name and number is invented, and every page is stamped "SYNTHETIC SAMPLE - NOT A REAL DOCUMENT".
 
-Packs for building and testing are in `packs/`. The held-out test pack is kept separately in `holdout/`.
+All packs for building and testing are in `packs/`. `holdout/` is reserved for the final test pack, which is added only on test day.
 
 Each pack has up to 4 documents:
 
@@ -24,19 +24,14 @@ Each pack has up to 4 documents:
 | `pack_05_tenant_mismatch` | Drawing still shows the previous tenant | Tenant name mismatch on the drawing |
 | `pack_06_scanned_contractor_mismatch` | Scanned (image-only, slightly tilted); letter names a different contractor | Contractor mismatch on the appointment letter |
 | `pack_07_demo_three_issues` | **Demo opener.** NOC missing, Ejari says Unit 251 (others say 215), drawing is Rev B (letter says Rev C) | All three: missing document, unit mismatch, outdated revision |
+| `pack_08_alt_layout` | **Different layout and labels** ("Lessee", "Shop No.", title block as a strip); NOC says G-181 instead of G-118 | Unit number mismatch on the NOC |
 
-## Held-out test pack (`holdout/`)
-
-| Pack | Planted problem | What the checks should find |
-|---|---|---|
-| `holdout_unseen_layout` | Different layout and labels ("Lessee", "Shop No.", title block as a strip); NOC says G-181 instead of G-118 | Unit number mismatch |
-
-**Don't use this pack while building or tuning anything.** Run it once at the end to show the system works on a layout it has never seen.
+`pack_08_alt_layout` was the held-out extraction test (run once; result in `docs/extraction-accuracy.md`). It's now a normal building pack, so the checks and UI are tested on a second layout.
 
 ## Files in each pack
 
 - `ground_truth.json`: what each document really says, and the issues that should be found. Used to measure extraction accuracy and to test the rules.
-- `mock_extraction.json`: the same data in the extraction output format, so teammates can build the checks and UI before Azure is ready.
+- `mock_extraction.json`: early sample data from before Azure was set up. **Use the real results in `data/extracted/` instead.**
 
 ## Replacement files (live re-check demo)
 

@@ -2,7 +2,7 @@
 
     python samples/generate_packs.py
 
-Creates, for each pack in samples/packs/<pack_id>/ (held-out test packs go in samples/holdout/ instead):
+Creates, for each pack in samples/packs/<pack_id>/ (packs marked holdout=True go in samples/holdout/ instead):
   appointment_letter.pdf, ejari.pdf, noc.pdf, drawing_A-101.pdf  (some packs leave one out on purpose)
   ground_truth.json      what each document really says + the issues the checks should find
   mock_extraction.json   same format as the real extraction output, so the team can build without Azure
@@ -373,7 +373,7 @@ PACKS_SPEC = [
     dict(id="pack_06_scanned_contractor_mismatch", note="Scanned (image-only) pack. Appointment letter names a different contractor from the NOC and drawing.",
          overrides={"appointment_letter": {"contractor": "Falcon Fit-Out Contracting LLC"}}, missing=[], style="A", scanned=True,
          issues=[{"type": "mismatch", "field": "contractor_name", "documents": ["appointment_letter.pdf"], "detail": "Appointment letter names Falcon Fit-Out Contracting LLC; NOC and drawing name Meridian Interior Works LLC"}]),
-    dict(id="holdout_unseen_layout", holdout=True, note="HELD-OUT TEST PACK: different layout and labels. Do not look at it or tune on it until final testing. NOC has the wrong unit.",
+    dict(id="pack_08_alt_layout", note="Different layout and labels. NOC has the wrong unit. Was the held-out extraction test; now used for building.",
          overrides={"noc": {"unit": "G-181"}}, missing=[], style="B", scanned=False,
          issues=[{"type": "mismatch", "field": "unit_number", "documents": ["noc.pdf"], "detail": "NOC says G-181; other documents say G-118"}]),
     dict(id="pack_07_demo_three_issues", note="DEMO OPENER: three problems in one pack. NOC missing, Ejari has the wrong unit, drawing is an old revision.",

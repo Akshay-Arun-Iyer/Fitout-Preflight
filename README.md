@@ -91,7 +91,7 @@ Document extraction, measured against the known correct values for every sample 
 |---|---|---|---|
 | Sample packs | 26 | **182 / 182 (100%)** | 21 |
 | Replacement files | 3 | **21 / 21 (100%)** | 6 |
-| Held-out pack (unseen layout) | 4 | **28 / 28 (100%)** | 3 |
+| Held-out pack, unseen layout (now `pack_08_alt_layout`) | 4 | **28 / 28 (100%)** | 3 |
 
 These are synthetic documents, so real permit packs may score lower. Full details and limitations: [`docs/extraction-accuracy.md`](docs/extraction-accuracy.md).
 
@@ -110,7 +110,7 @@ All testing and demos use **synthetic permit packs**, so no real client document
 | `pack_05_tenant_mismatch` | Drawing shows the previous tenant | Building, testing |
 | `pack_06_scanned_contractor_mismatch` | Scanned, image-only pack with a contractor mismatch | Building, testing |
 | `pack_07_demo_three_issues` | Missing NOC + unit mismatch + old revision | Building, testing, demo opener |
-| `holdout_unseen_layout` (in `samples/holdout/`) | Different layout and labels; unit mismatch | Held-out extraction test only. **Don't build or tune on it** |
+| `pack_08_alt_layout` | Different layout and labels; NOC has the wrong unit | Building, testing (was the held-out extraction test) |
 
 Each pack includes `ground_truth.json` (the correct values and expected issues). `samples/replacements/` holds corrected or changed files for the live re-check demo. See [`samples/README.md`](samples/README.md) for details.
 
@@ -125,12 +125,12 @@ Fitout-Preflight/
 ├── extraction/                  # Azure AI Content Understanding: analyzer + extraction code
 ├── samples/
 │   ├── packs/                   # Synthetic permit packs for building and testing
-│   ├── holdout/                 # Held-out pack (unseen layout)
+│   ├── holdout/                 # Reserved for the final test pack (added on test day only)
 │   ├── replacements/            # Files for the live re-check demo
 │   └── generate_packs.py
 ├── data/
-│   ├── raw/                     # Raw Azure results (+ raw_replacements/, raw_holdout/)
-│   └── extracted/               # Handover files the team builds on (+ extracted_replacements/, extracted_holdout/)
+│   ├── raw/                     # Raw Azure results (+ raw_replacements/)
+│   └── extracted/               # Handover files the team builds on (+ extracted_replacements/)
 ├── docs/
 │   ├── extraction-accuracy.md   # Extraction accuracy report
 │   └── images/                  # Diagrams used in this README
@@ -184,7 +184,7 @@ We measure whether the tool actually helps, not just whether it runs:
 - **Issue recall:** how many planted problems are caught
 - **False flags:** issues raised on documents that were actually fine
 - **Review time:** classmates check labelled packs twice, once by hand with a checklist and once with the app, and we compare the time taken
-- **Unseen layout:** `holdout_unseen_layout` was run once with the final extraction analyzer. Its details were known while building, so it counts as a held-out layout rather than a blind test
+- **Unseen layout:** the extraction was tested once on a pack with a new layout (now `pack_08_alt_layout`) before it was used for building. Its details were known while building, so it counts as a held-out layout rather than a blind test
 - **Final end-to-end test:** a separate test pack, made by hand by one team member in their own style and not used while building, is run once through the whole system at the end
 
 ---

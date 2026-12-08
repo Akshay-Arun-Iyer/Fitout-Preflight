@@ -1,6 +1,6 @@
 {
-  "pack_id": "holdout_unseen_layout",
-  "description": "HELD-OUT TEST PACK: different layout and labels. Do not look at it or tune on it until final testing. NOC has the wrong unit.",
+  "pack_id": "pack_08_alt_layout",
+  "description": "Different layout and labels (Lessee, Shop No., title block as a strip). NOC has the wrong unit. Was the held-out extraction test (run once, result in docs/extraction-accuracy.md); now used for building.",
   "layout": "B",
   "scanned": false,
   "documents": [
