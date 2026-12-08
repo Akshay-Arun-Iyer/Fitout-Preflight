@@ -1,0 +1,1580 @@
+{
+  "id": "2c9b4229-78c3-460e-9bc0-631d0962a2ad",
+  "status": "Succeeded",
+  "result": {
+    "analyzerId": "fitoutPermitPackV1",
+    "apiVersion": "2025-11-01",
+    "createdAt": "2026-12-08T16:19:15Z",
+    "stringEncoding": "codePoint",
+    "warnings": [],
+    "contents": [
+      {
+        "path": "input1",
+        "markdown": "<!-- PageHeader: Marina Crescent Properties LLC Owner, Marina Crescent Mall -->\n\n\n# NO OBJECTION CERTIFICATE Fit-Out Works\n\nRef: NOC/FO/240/2026\n\nDate: 05 November 2026\n\nTo Whom It May Concern,\n\nMarina Crescent Properties LLC, as owner of Marina Crescent Mall, has no objection to\nCedar & Thread Fashion LLC carrying out fit-out works at Unit 240 through its appointed\ncontractor, Falcon Fit-Out Contracting LLC.\n\nThis certificate covers the works shown on drawing A-101 Revision C only. Any change to\nthe approved drawings requires a revised NOC.\n\nThis NOC is valid for 90 days from the date of issue.\n\nD. Al Marri\nLeasing Manager, Marina Crescent Properties LLC\n\n<!-- PageFooter: SYNTHETIC SAMPLE - NOT A REAL DOCUMENT -->\n",
+        "fields": {
+          "DocumentType": {
+            "type": "string",
+            "valueString": "noc",
+            "spans": [
+              {
+                "offset": 84,
+                "length": 24
+              },
+              {
+                "offset": 109,
+                "length": 13
+              },
+              {
+                "offset": 195,
+                "length": 85
+              },
+              {
+                "offset": 281,
+                "length": 87
+              },
+              {
+                "offset": 369,
+                "length": 43
+              }
+            ],
+            "confidence": 0.86,
+            "source": "D(1,2.6107,1.6957,5.6491,1.6957,5.6491,1.9172,2.6107,1.9172);D(1,3.6899,2.0717,4.5637,2.0704,4.5639,2.2254,3.6901,2.2267);D(1,0.7722,3.7010,6.6985,3.7066,6.6983,3.8981,0.7720,3.8925);D(1,0.7752,3.9096,6.7427,3.9111,6.7427,4.1051,0.7752,4.1036);D(1,0.7722,4.1280,3.7062,4.1280,3.7062,4.3143,0.7722,4.3143)"
+          },
+          "UnitNumber": {
+            "type": "string",
+            "valueString": "Unit 240",
+            "spans": [
+              {
+                "offset": 338,
+                "length": 8
+              }
+            ],
+            "confidence": 0.904,
+            "source": "D(1,4.6930,3.9106,5.2640,3.9113,5.2638,4.1046,4.6928,4.1039)"
+          },
+          "TenantName": {
+            "type": "string",
+            "valueString": "Cedar & Thread Fashion LLC",
+            "spans": [
+              {
+                "offset": 281,
+                "length": 26
+              }
+            ],
+            "confidence": 0.892,
+            "source": "D(1,0.7752,3.9123,2.7777,3.9108,2.7778,4.1026,0.7753,4.1041)"
+          },
+          "ContractorName": {
+            "type": "string",
+            "valueString": "Falcon Fit-Out Contracting LLC.",
+            "spans": [
+              {
+                "offset": 381,
+                "length": 31
+              }
+            ],
+            "confidence": 0.721,
+            "source": "D(1,1.5485,4.1282,3.7062,4.1278,3.7062,4.3141,1.5485,4.3145)"
+          },
+          "DrawingNumber": {
+            "type": "string",
+            "valueString": "A-101",
+            "spans": [
+              {
+                "offset": 465,
+                "length": 5
+              }
+            ],
+            "confidence": 0.797,
+            "source": "D(1,4.2547,4.4180,4.6538,4.4181,4.6538,4.6106,4.2547,4.6105)"
+          },
+          "DrawingRevision": {
+            "type": "string",
+            "valueString": "Revision C",
+            "spans": [
+              {
+                "offset": 471,
+                "length": 10
+              }
+            ],
+            "confidence": 0.783,
+            "source": "D(1,4.7163,4.4179,5.4482,4.4180,5.4482,4.6109,4.7163,4.6108)"
+          },
+          "DocumentDate": {
+            "type": "date",
+            "valueDate": "2026-11-05",
+            "spans": [
+              {
+                "offset": 152,
+                "length": 16
+              }
+            ],
+            "confidence": 0.922,
+            "source": "D(1,1.1816,2.8446,2.4957,2.8434,2.4959,3.0158,1.1818,3.0170)"
+          }
+        },
+        "kind": "document",
+        "startPageNumber": 1,
+        "endPageNumber": 1,
+        "unit": "inch",
+        "pages": [
+          {
+            "pageNumber": 1,
+            "angle": 0,
+            "width": 8.2639,
+            "height": 11.6806,
+            "spans": [
+              {
+                "offset": 0,
+                "length": 725
+              }
+            ],
+            "words": [
+              {
+                "content": "Marina",
+                "span": {
+                  "offset": 17,
+                  "length": 6
+                },
+                "confidence": 0.998,
+                "source": "D(1,0.7803,0.4864,1.5705,0.4869,1.5709,0.7544,0.7808,0.7489)"
+              },
+              {
+                "content": "Crescent",
+                "span": {
+                  "offset": 24,
+                  "length": 8
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.6514,0.487,2.72,0.488,2.7203,0.7603,1.6517,0.755)"
+              },
+              {
+                "content": "Properties",
+                "span": {
+                  "offset": 33,
+                  "length": 10
+                },
+                "confidence": 0.998,
+                "source": "D(1,2.7964,0.488,4.0177,0.4896,4.0177,0.7629,2.7966,0.7606)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 44,
+                  "length": 3
+                },
+                "confidence": 0.997,
+                "source": "D(1,4.103,0.4897,4.5879,0.4904,4.5879,0.7632,4.103,0.7629)"
+              },
+              {
+                "content": "Owner",
+                "span": {
+                  "offset": 48,
+                  "length": 5
+                },
+                "confidence": 0.999,
+                "source": "D(1,0.7737,0.8618,1.1509,0.8618,1.1517,1.0077,0.7747,1.0085)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 53,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.1485,0.8618,1.1752,0.8617,1.176,1.0077,1.1492,1.0077)"
+              },
+              {
+                "content": "Marina",
+                "span": {
+                  "offset": 55,
+                  "length": 6
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.2166,0.8617,1.5938,0.8617,1.5943,1.0073,1.2173,1.0076)"
+              },
+              {
+                "content": "Crescent",
+                "span": {
+                  "offset": 62,
+                  "length": 8
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.6351,0.8617,2.1389,0.8617,2.139,1.0076,1.6356,1.0073)"
+              },
+              {
+                "content": "Mall",
+                "span": {
+                  "offset": 71,
+                  "length": 4
+                },
+                "confidence": 0.996,
+                "source": "D(1,2.1729,0.8617,2.409,0.8618,2.409,1.0079,2.1731,1.0076)"
+              },
+              {
+                "content": "NO",
+                "span": {
+                  "offset": 84,
+                  "length": 2
+                },
+                "confidence": 0.996,
+                "source": "D(1,2.6107,1.6971,2.9138,1.6969,2.9138,1.9164,2.6107,1.916)"
+              },
+              {
+                "content": "OBJECTION",
+                "span": {
+                  "offset": 87,
+                  "length": 9
+                },
+                "confidence": 0.995,
+                "source": "D(1,2.9759,1.6968,4.1847,1.6961,4.1847,1.9172,2.9759,1.9165)"
+              },
+              {
+                "content": "CERTIFICATE",
+                "span": {
+                  "offset": 97,
+                  "length": 11
+                },
+                "confidence": 0.996,
+                "source": "D(1,4.2541,1.696,5.6491,1.6957,5.6491,1.9152,4.2541,1.9172)"
+              },
+              {
+                "content": "Fit",
+                "span": {
+                  "offset": 109,
+                  "length": 3
+                },
+                "confidence": 0.997,
+                "source": "D(1,3.6901,2.0723,3.8591,2.0716,3.8591,2.2256,3.6901,2.2262)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 112,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,3.8565,2.0716,3.9059,2.0714,3.9059,2.2254,3.8565,2.2256)"
+              },
+              {
+                "content": "Out",
+                "span": {
+                  "offset": 113,
+                  "length": 3
+                },
+                "confidence": 0.997,
+                "source": "D(1,3.8955,2.0715,4.1295,2.0712,4.1295,2.2251,3.8955,2.2255)"
+              },
+              {
+                "content": "Works",
+                "span": {
+                  "offset": 117,
+                  "length": 5
+                },
+                "confidence": 0.996,
+                "source": "D(1,4.1503,2.0712,4.5637,2.0726,4.5637,2.2254,4.1503,2.225)"
+              },
+              {
+                "content": "Ref",
+                "span": {
+                  "offset": 124,
+                  "length": 3
+                },
+                "confidence": 0.994,
+                "source": "D(1,0.7737,2.6082,1.0269,2.6085,1.0277,2.7788,0.7747,2.7793)"
+              },
+              {
+                "content": ":",
+                "span": {
+                  "offset": 127,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.024,2.6085,1.0528,2.6085,1.0536,2.7787,1.0249,2.7788)"
+              },
+              {
+                "content": "NOC",
+                "span": {
+                  "offset": 129,
+                  "length": 3
+                },
+                "confidence": 0.995,
+                "source": "D(1,1.1074,2.6086,1.4325,2.6087,1.4331,2.7781,1.1082,2.7786)"
+              },
+              {
+                "content": "/",
+                "span": {
+                  "offset": 132,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.4354,2.6087,1.4901,2.6086,1.4906,2.778,1.436,2.7781)"
+              },
+              {
+                "content": "FO",
+                "span": {
+                  "offset": 133,
+                  "length": 2
+                },
+                "confidence": 0.993,
+                "source": "D(1,1.4872,2.6086,1.6828,2.6085,1.6832,2.7778,1.4877,2.778)"
+              },
+              {
+                "content": "/",
+                "span": {
+                  "offset": 135,
+                  "length": 1
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.6886,2.6085,1.7403,2.6084,1.7407,2.7777,1.689,2.7778)"
+              },
+              {
+                "content": "240/2026",
+                "span": {
+                  "offset": 136,
+                  "length": 8
+                },
+                "confidence": 0.973,
+                "source": "D(1,1.7346,2.6084,2.3847,2.6069,2.3847,2.7774,1.735,2.7777)"
+              },
+              {
+                "content": "Date",
+                "span": {
+                  "offset": 146,
+                  "length": 4
+                },
+                "confidence": 0.998,
+                "source": "D(1,0.7737,2.8453,1.0938,2.8454,1.0946,3.0161,0.7747,3.0159)"
+              },
+              {
+                "content": ":",
+                "span": {
+                  "offset": 150,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.1023,2.8454,1.1363,2.8454,1.137,3.0162,1.1031,3.0161)"
+              },
+              {
+                "content": "05",
+                "span": {
+                  "offset": 152,
+                  "length": 2
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.1816,2.8454,1.3458,2.8454,1.3465,3.0163,1.1823,3.0162)"
+              },
+              {
+                "content": "November",
+                "span": {
+                  "offset": 155,
+                  "length": 8
+                },
+                "confidence": 0.993,
+                "source": "D(1,1.394,2.8454,2.102,2.8443,2.1023,3.0161,1.3946,3.0163)"
+              },
+              {
+                "content": "2026",
+                "span": {
+                  "offset": 164,
+                  "length": 4
+                },
+                "confidence": 0.997,
+                "source": "D(1,2.1332,2.8442,2.4957,2.8434,2.4957,3.0158,2.1334,3.0161)"
+              },
+              {
+                "content": "To",
+                "span": {
+                  "offset": 170,
+                  "length": 2
+                },
+                "confidence": 0.996,
+                "source": "D(1,0.7707,3.3215,0.9566,3.3211,0.9575,3.4997,0.7717,3.4995)"
+              },
+              {
+                "content": "Whom",
+                "span": {
+                  "offset": 173,
+                  "length": 4
+                },
+                "confidence": 0.988,
+                "source": "D(1,0.9831,3.321,1.4256,3.3202,1.4262,3.5,0.984,3.4997)"
+              },
+              {
+                "content": "It",
+                "span": {
+                  "offset": 178,
+                  "length": 2
+                },
+                "confidence": 0.987,
+                "source": "D(1,1.4758,3.3203,1.5672,3.3203,1.5678,3.5,1.4764,3.5)"
+              },
+              {
+                "content": "May",
+                "span": {
+                  "offset": 181,
+                  "length": 3
+                },
+                "confidence": 0.995,
+                "source": "D(1,1.6026,3.3203,1.8947,3.3205,1.895,3.4999,1.6031,3.5)"
+              },
+              {
+                "content": "Concern",
+                "span": {
+                  "offset": 185,
+                  "length": 7
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.9301,3.3205,2.5083,3.3225,2.5083,3.4993,1.9304,3.4999)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 192,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,2.5171,3.3225,2.5643,3.3227,2.5643,3.4992,2.5171,3.4993)"
+              },
+              {
+                "content": "Marina",
+                "span": {
+                  "offset": 195,
+                  "length": 6
+                },
+                "confidence": 0.996,
+                "source": "D(1,0.7722,3.7082,1.2391,3.7071,1.24,3.8915,0.7732,3.8915)"
+              },
+              {
+                "content": "Crescent",
+                "span": {
+                  "offset": 202,
+                  "length": 8
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.2858,3.707,1.902,3.7055,1.9028,3.8914,1.2867,3.8915)"
+              },
+              {
+                "content": "Properties",
+                "span": {
+                  "offset": 211,
+                  "length": 10
+                },
+                "confidence": 0.993,
+                "source": "D(1,1.9456,3.7053,2.6334,3.7037,2.6341,3.8913,1.9464,3.8914)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 222,
+                  "length": 3
+                },
+                "confidence": 0.996,
+                "source": "D(1,2.6832,3.7035,2.9509,3.7035,2.9516,3.8916,2.6839,3.8913)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 225,
+                  "length": 1
+                },
+                "confidence": 0.997,
+                "source": "D(1,2.9603,3.7035,2.9945,3.7035,2.9951,3.8916,2.9609,3.8916)"
+              },
+              {
+                "content": "as",
+                "span": {
+                  "offset": 227,
+                  "length": 2
+                },
+                "confidence": 0.997,
+                "source": "D(1,3.0412,3.7036,3.1999,3.7037,3.2005,3.8918,3.0418,3.8917)"
+              },
+              {
+                "content": "owner",
+                "span": {
+                  "offset": 230,
+                  "length": 5
+                },
+                "confidence": 0.987,
+                "source": "D(1,3.2435,3.7037,3.6699,3.704,3.6704,3.8924,3.2441,3.8919)"
+              },
+              {
+                "content": "of",
+                "span": {
+                  "offset": 236,
+                  "length": 2
+                },
+                "confidence": 0.993,
+                "source": "D(1,3.7041,3.704,3.8473,3.7041,3.8478,3.8925,3.7046,3.8924)"
+              },
+              {
+                "content": "Marina",
+                "span": {
+                  "offset": 239,
+                  "length": 6
+                },
+                "confidence": 0.972,
+                "source": "D(1,3.8846,3.7041,4.3359,3.7044,4.3363,3.8931,3.8851,3.8926)"
+              },
+              {
+                "content": "Crescent",
+                "span": {
+                  "offset": 246,
+                  "length": 8
+                },
+                "confidence": 0.986,
+                "source": "D(1,4.3795,3.7044,5.002,3.7057,5.0023,3.8942,4.3799,3.8931)"
+              },
+              {
+                "content": "Mall",
+                "span": {
+                  "offset": 255,
+                  "length": 4
+                },
+                "confidence": 0.991,
+                "source": "D(1,5.0456,3.7059,5.3164,3.7069,5.3166,3.8949,5.0459,3.8943)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 259,
+                  "length": 1
+                },
+                "confidence": 0.997,
+                "source": "D(1,5.3257,3.7069,5.3568,3.707,5.357,3.895,5.3259,3.8949)"
+              },
+              {
+                "content": "has",
+                "span": {
+                  "offset": 261,
+                  "length": 3
+                },
+                "confidence": 0.996,
+                "source": "D(1,5.4097,3.7072,5.6463,3.7081,5.6465,3.8956,5.4099,3.8951)"
+              },
+              {
+                "content": "no",
+                "span": {
+                  "offset": 265,
+                  "length": 2
+                },
+                "confidence": 0.989,
+                "source": "D(1,5.6961,3.7083,5.8641,3.7089,5.8643,3.8961,5.6962,3.8958)"
+              },
+              {
+                "content": "objection",
+                "span": {
+                  "offset": 268,
+                  "length": 9
+                },
+                "confidence": 0.91,
+                "source": "D(1,5.9046,3.7091,6.5115,3.7114,6.5116,3.8976,5.9047,3.8962)"
+              },
+              {
+                "content": "to",
+                "span": {
+                  "offset": 278,
+                  "length": 2
+                },
+                "confidence": 0.975,
+                "source": "D(1,6.5551,3.7115,6.6983,3.7121,6.6983,3.8981,6.5551,3.8977)"
+              },
+              {
+                "content": "Cedar",
+                "span": {
+                  "offset": 281,
+                  "length": 5
+                },
+                "confidence": 0.979,
+                "source": "D(1,0.7752,3.9151,1.2024,3.9142,1.2033,4.1014,0.7763,4.1011)"
+              },
+              {
+                "content": "&",
+                "span": {
+                  "offset": 287,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.2375,3.9141,1.3363,3.9139,1.3372,4.1015,1.2384,4.1015)"
+              },
+              {
+                "content": "Thread",
+                "span": {
+                  "offset": 289,
+                  "length": 6
+                },
+                "confidence": 0.99,
+                "source": "D(1,1.3777,3.9138,1.8623,3.9127,1.8631,4.1019,1.3786,4.1016)"
+              },
+              {
+                "content": "Fashion",
+                "span": {
+                  "offset": 296,
+                  "length": 7
+                },
+                "confidence": 0.988,
+                "source": "D(1,1.9164,3.9126,2.4488,3.9115,2.4495,4.1024,1.9173,4.102)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 304,
+                  "length": 3
+                },
+                "confidence": 0.982,
+                "source": "D(1,2.503,3.9114,2.7771,3.9108,2.7778,4.1026,2.5037,4.1024)"
+              },
+              {
+                "content": "carrying",
+                "span": {
+                  "offset": 308,
+                  "length": 8
+                },
+                "confidence": 0.979,
+                "source": "D(1,2.8186,3.9108,3.3573,3.9108,3.3579,4.103,2.8192,4.1026)"
+              },
+              {
+                "content": "out",
+                "span": {
+                  "offset": 317,
+                  "length": 3
+                },
+                "confidence": 0.998,
+                "source": "D(1,3.3987,3.9108,3.6155,3.9107,3.616,4.1032,3.3993,4.103)"
+              },
+              {
+                "content": "fit",
+                "span": {
+                  "offset": 321,
+                  "length": 3
+                },
+                "confidence": 0.995,
+                "source": "D(1,3.6538,3.9107,3.7813,3.9107,3.7818,4.1033,3.6543,4.1032)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 324,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,3.7781,3.9107,3.8259,3.9107,3.8264,4.1033,3.7786,4.1033)"
+              },
+              {
+                "content": "out",
+                "span": {
+                  "offset": 325,
+                  "length": 3
+                },
+                "confidence": 0.995,
+                "source": "D(1,3.8259,3.9107,4.0458,3.9107,4.0463,4.1034,3.8264,4.1033)"
+              },
+              {
+                "content": "works",
+                "span": {
+                  "offset": 329,
+                  "length": 5
+                },
+                "confidence": 0.987,
+                "source": "D(1,4.0809,3.9107,4.4794,3.9107,4.4798,4.1037,4.0814,4.1035)"
+              },
+              {
+                "content": "at",
+                "span": {
+                  "offset": 335,
+                  "length": 2
+                },
+                "confidence": 0.972,
+                "source": "D(1,4.5208,3.9107,4.6515,3.9107,4.6519,4.1039,4.5212,4.1038)"
+              },
+              {
+                "content": "Unit",
+                "span": {
+                  "offset": 338,
+                  "length": 4
+                },
+                "confidence": 0.738,
+                "source": "D(1,4.693,3.9106,4.9703,3.9111,4.9706,4.1041,4.6933,4.1039)"
+              },
+              {
+                "content": "240",
+                "span": {
+                  "offset": 343,
+                  "length": 3
+                },
+                "confidence": 0.39,
+                "source": "D(1,5.0053,3.9111,5.2636,3.9116,5.2638,4.1042,5.0056,4.1041)"
+              },
+              {
+                "content": "through",
+                "span": {
+                  "offset": 347,
+                  "length": 7
+                },
+                "confidence": 0.63,
+                "source": "D(1,5.2986,3.9117,5.8214,3.9127,5.8216,4.1046,5.2989,4.1042)"
+              },
+              {
+                "content": "its",
+                "span": {
+                  "offset": 355,
+                  "length": 3
+                },
+                "confidence": 0.991,
+                "source": "D(1,5.866,3.9128,6.019,3.9131,6.0192,4.1047,5.8662,4.1046)"
+              },
+              {
+                "content": "appointed",
+                "span": {
+                  "offset": 359,
+                  "length": 9
+                },
+                "confidence": 0.963,
+                "source": "D(1,6.0573,3.9132,6.7427,3.9145,6.7427,4.1051,6.0574,4.1047)"
+              },
+              {
+                "content": "contractor",
+                "span": {
+                  "offset": 369,
+                  "length": 10
+                },
+                "confidence": 0.997,
+                "source": "D(1,0.7722,4.1308,1.4599,4.1292,1.4606,4.3124,0.7732,4.3093)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 379,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.4599,4.1292,1.4904,4.1291,1.4912,4.3125,1.4606,4.3124)"
+              },
+              {
+                "content": "Falcon",
+                "span": {
+                  "offset": 381,
+                  "length": 6
+                },
+                "confidence": 0.995,
+                "source": "D(1,1.5485,4.129,1.9978,4.1284,1.9984,4.3139,1.5492,4.3128)"
+              },
+              {
+                "content": "Fit",
+                "span": {
+                  "offset": 388,
+                  "length": 3
+                },
+                "confidence": 0.996,
+                "source": "D(1,2.0528,4.1283,2.2178,4.1282,2.2183,4.314,2.0534,4.3139)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 391,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,2.2178,4.1282,2.2637,4.1282,2.2642,4.3141,2.2183,4.314)"
+              },
+              {
+                "content": "Out",
+                "span": {
+                  "offset": 392,
+                  "length": 3
+                },
+                "confidence": 0.996,
+                "source": "D(1,2.2576,4.1282,2.5143,4.128,2.5147,4.3142,2.2581,4.3141)"
+              },
+              {
+                "content": "Contracting",
+                "span": {
+                  "offset": 396,
+                  "length": 11
+                },
+                "confidence": 0.974,
+                "source": "D(1,2.5479,4.128,3.3242,4.1284,3.3243,4.3125,2.5483,4.3143)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 408,
+                  "length": 3
+                },
+                "confidence": 0.985,
+                "source": "D(1,3.3792,4.1285,3.6543,4.1288,3.6543,4.3114,3.3793,4.3123)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 411,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,3.6573,4.1288,3.7062,4.1288,3.7062,4.3113,3.6574,4.3114)"
+              },
+              {
+                "content": "This",
+                "span": {
+                  "offset": 414,
+                  "length": 4
+                },
+                "confidence": 0.998,
+                "source": "D(1,0.7722,4.4232,1.0643,4.4227,1.0652,4.6043,0.7732,4.6036)"
+              },
+              {
+                "content": "certificate",
+                "span": {
+                  "offset": 419,
+                  "length": 11
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.1114,4.4226,1.7551,4.4214,1.7559,4.6059,1.1123,4.6044)"
+              },
+              {
+                "content": "covers",
+                "span": {
+                  "offset": 431,
+                  "length": 6
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.8022,4.4214,2.2512,4.4205,2.252,4.6071,1.803,4.606)"
+              },
+              {
+                "content": "the",
+                "span": {
+                  "offset": 438,
+                  "length": 3
+                },
+                "confidence": 0.999,
+                "source": "D(1,2.2921,4.4205,2.5087,4.4201,2.5095,4.6077,2.2928,4.6071)"
+              },
+              {
+                "content": "works",
+                "span": {
+                  "offset": 442,
+                  "length": 5
+                },
+                "confidence": 0.998,
+                "source": "D(1,2.5433,4.42,2.9452,4.4194,2.9459,4.6085,2.544,4.6077)"
+              },
+              {
+                "content": "shown",
+                "span": {
+                  "offset": 448,
+                  "length": 5
+                },
+                "confidence": 0.997,
+                "source": "D(1,2.9892,4.4194,3.4257,4.4191,3.4262,4.6091,2.9898,4.6086)"
+              },
+              {
+                "content": "on",
+                "span": {
+                  "offset": 454,
+                  "length": 2
+                },
+                "confidence": 0.997,
+                "source": "D(1,3.4759,4.419,3.6392,4.4189,3.6397,4.6094,3.4765,4.6092)"
+              },
+              {
+                "content": "drawing",
+                "span": {
+                  "offset": 457,
+                  "length": 7
+                },
+                "confidence": 0.975,
+                "source": "D(1,3.6832,4.4188,4.2201,4.4184,4.2206,4.6101,3.6837,4.6094)"
+              },
+              {
+                "content": "A",
+                "span": {
+                  "offset": 465,
+                  "length": 1
+                },
+                "confidence": 0.987,
+                "source": "D(1,4.2547,4.4184,4.3677,4.4183,4.3681,4.6103,4.2551,4.6102)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 466,
+                  "length": 1
+                },
+                "confidence": 0.994,
+                "source": "D(1,4.3677,4.4183,4.4211,4.4183,4.4215,4.6104,4.3681,4.6103)"
+              },
+              {
+                "content": "101",
+                "span": {
+                  "offset": 467,
+                  "length": 3
+                },
+                "confidence": 0.83,
+                "source": "D(1,4.4305,4.4182,4.6535,4.4181,4.6538,4.6106,4.4309,4.6104)"
+              },
+              {
+                "content": "Revision",
+                "span": {
+                  "offset": 471,
+                  "length": 8
+                },
+                "confidence": 0.733,
+                "source": "D(1,4.7163,4.418,5.2941,4.418,5.2943,4.6109,4.7166,4.6107)"
+              },
+              {
+                "content": "C",
+                "span": {
+                  "offset": 480,
+                  "length": 1
+                },
+                "confidence": 0.957,
+                "source": "D(1,5.3412,4.4181,5.4479,4.4181,5.4482,4.6109,5.3414,4.6109)"
+              },
+              {
+                "content": "only",
+                "span": {
+                  "offset": 482,
+                  "length": 4
+                },
+                "confidence": 0.399,
+                "source": "D(1,5.4982,4.4181,5.7871,4.4182,5.7873,4.611,5.4984,4.6109)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 486,
+                  "length": 1
+                },
+                "confidence": 0.888,
+                "source": "D(1,5.7871,4.4182,5.8185,4.4182,5.8187,4.611,5.7873,4.611)"
+              },
+              {
+                "content": "Any",
+                "span": {
+                  "offset": 488,
+                  "length": 3
+                },
+                "confidence": 0.451,
+                "source": "D(1,5.8562,4.4182,6.1325,4.4182,6.1326,4.611,5.8563,4.611)"
+              },
+              {
+                "content": "change",
+                "span": {
+                  "offset": 492,
+                  "length": 6
+                },
+                "confidence": 0.531,
+                "source": "D(1,6.167,4.4182,6.6663,4.4183,6.6664,4.6111,6.1672,4.611)"
+              },
+              {
+                "content": "to",
+                "span": {
+                  "offset": 499,
+                  "length": 2
+                },
+                "confidence": 0.91,
+                "source": "D(1,6.704,4.4184,6.8516,4.4184,6.8516,4.6111,6.704,4.6111)"
+              },
+              {
+                "content": "the",
+                "span": {
+                  "offset": 502,
+                  "length": 3
+                },
+                "confidence": 0.995,
+                "source": "D(1,0.7697,4.6337,0.9811,4.6327,0.982,4.8152,0.7707,4.8156)"
+              },
+              {
+                "content": "approved",
+                "span": {
+                  "offset": 506,
+                  "length": 8
+                },
+                "confidence": 0.99,
+                "source": "D(1,1.0301,4.6324,1.6612,4.6294,1.6619,4.8141,1.031,4.8152)"
+              },
+              {
+                "content": "drawings",
+                "span": {
+                  "offset": 515,
+                  "length": 8
+                },
+                "confidence": 0.994,
+                "source": "D(1,1.7133,4.6291,2.3199,4.6262,2.3204,4.8114,1.714,4.8141)"
+              },
+              {
+                "content": "requires",
+                "span": {
+                  "offset": 524,
+                  "length": 8
+                },
+                "confidence": 0.939,
+                "source": "D(1,2.3689,4.6259,2.9142,4.6233,2.9146,4.8083,2.3694,4.8111)"
+              },
+              {
+                "content": "a",
+                "span": {
+                  "offset": 533,
+                  "length": 1
+                },
+                "confidence": 0.894,
+                "source": "D(1,2.9602,4.6231,3.0398,4.6227,3.0401,4.8072,2.9605,4.8079)"
+              },
+              {
+                "content": "revised",
+                "span": {
+                  "offset": 535,
+                  "length": 7
+                },
+                "confidence": 0.555,
+                "source": "D(1,3.0919,4.6224,3.5759,4.6201,3.5761,4.8025,3.0922,4.8068)"
+              },
+              {
+                "content": "NOC",
+                "span": {
+                  "offset": 543,
+                  "length": 3
+                },
+                "confidence": 0.953,
+                "source": "D(1,3.6311,4.6198,3.9589,4.6182,3.9589,4.7992,3.6312,4.802)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 546,
+                  "length": 1
+                },
+                "confidence": 0.996,
+                "source": "D(1,3.9681,4.6182,4.0048,4.618,4.0048,4.7988,3.9681,4.7991)"
+              },
+              {
+                "content": "This",
+                "span": {
+                  "offset": 549,
+                  "length": 4
+                },
+                "confidence": 0.993,
+                "source": "D(1,0.7682,4.9103,1.0605,4.9109,1.0615,5.0952,0.7692,5.0935)"
+              },
+              {
+                "content": "NOC",
+                "span": {
+                  "offset": 554,
+                  "length": 3
+                },
+                "confidence": 0.973,
+                "source": "D(1,1.1129,4.9111,1.4391,4.9118,1.4399,5.0974,1.1138,5.0955)"
+              },
+              {
+                "content": "is",
+                "span": {
+                  "offset": 558,
+                  "length": 2
+                },
+                "confidence": 0.985,
+                "source": "D(1,1.4914,4.9119,1.596,4.9121,1.5968,5.0983,1.4922,5.0977)"
+              },
+              {
+                "content": "valid",
+                "span": {
+                  "offset": 561,
+                  "length": 5
+                },
+                "confidence": 0.949,
+                "source": "D(1,1.6391,4.9122,1.95,4.9129,1.9506,5.1003,1.6399,5.0985)"
+              },
+              {
+                "content": "for",
+                "span": {
+                  "offset": 567,
+                  "length": 3
+                },
+                "confidence": 0.92,
+                "source": "D(1,1.9961,4.913,2.1808,4.9132,2.1814,5.1005,1.9968,5.1003)"
+              },
+              {
+                "content": "90",
+                "span": {
+                  "offset": 571,
+                  "length": 2
+                },
+                "confidence": 0.603,
+                "source": "D(1,2.2177,4.9133,2.387,4.9135,2.3875,5.1006,2.2183,5.1005)"
+              },
+              {
+                "content": "days",
+                "span": {
+                  "offset": 574,
+                  "length": 4
+                },
+                "confidence": 0.822,
+                "source": "D(1,2.4301,4.9135,2.7501,4.9139,2.7506,5.1008,2.4306,5.1006)"
+              },
+              {
+                "content": "from",
+                "span": {
+                  "offset": 579,
+                  "length": 4
+                },
+                "confidence": 0.945,
+                "source": "D(1,2.7932,4.914,3.0979,4.9143,3.0982,5.101,2.7936,5.1008)"
+              },
+              {
+                "content": "the",
+                "span": {
+                  "offset": 584,
+                  "length": 3
+                },
+                "confidence": 0.956,
+                "source": "D(1,3.1441,4.9144,3.3564,4.9144,3.3567,5.1,3.1444,5.101)"
+              },
+              {
+                "content": "date",
+                "span": {
+                  "offset": 588,
+                  "length": 4
+                },
+                "confidence": 0.933,
+                "source": "D(1,3.3995,4.9144,3.698,4.9145,3.6982,5.0985,3.3998,5.0998)"
+              },
+              {
+                "content": "of",
+                "span": {
+                  "offset": 593,
+                  "length": 2
+                },
+                "confidence": 0.9,
+                "source": "D(1,3.7411,4.9145,3.8796,4.9145,3.8797,5.0977,3.7413,5.0983)"
+              },
+              {
+                "content": "issue",
+                "span": {
+                  "offset": 596,
+                  "length": 5
+                },
+                "confidence": 0.778,
+                "source": "D(1,3.9134,4.9145,4.2674,4.9146,4.2674,5.0959,3.9136,5.0975)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 601,
+                  "length": 1
+                },
+                "confidence": 0.995,
+                "source": "D(1,4.2735,4.9146,4.3135,4.9146,4.3135,5.0957,4.2735,5.0959)"
+              },
+              {
+                "content": "D",
+                "span": {
+                  "offset": 604,
+                  "length": 1
+                },
+                "confidence": 0.941,
+                "source": "D(1,0.7737,5.7625,0.8803,5.7631,0.8812,5.9265,0.7747,5.9251)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 605,
+                  "length": 1
+                },
+                "confidence": 0.962,
+                "source": "D(1,0.8913,5.7632,0.9295,5.7634,0.9303,5.9272,0.8921,5.9267)"
+              },
+              {
+                "content": "Al",
+                "span": {
+                  "offset": 607,
+                  "length": 2
+                },
+                "confidence": 0.737,
+                "source": "D(1,0.9623,5.7636,1.1045,5.7634,1.105,5.9281,0.9631,5.9276)"
+              },
+              {
+                "content": "Marri",
+                "span": {
+                  "offset": 610,
+                  "length": 5
+                },
+                "confidence": 0.983,
+                "source": "D(1,1.151,5.7631,1.5172,5.7573,1.5172,5.9219,1.1514,5.9279)"
+              },
+              {
+                "content": "Leasing",
+                "span": {
+                  "offset": 616,
+                  "length": 7
+                },
+                "confidence": 0.995,
+                "source": "D(1,0.7722,5.9646,1.3014,5.9628,1.3023,6.1512,0.7732,6.1493)"
+              },
+              {
+                "content": "Manager",
+                "span": {
+                  "offset": 624,
+                  "length": 7
+                },
+                "confidence": 0.995,
+                "source": "D(1,1.3556,5.9626,1.9678,5.9605,1.9684,6.1535,1.3565,6.1514)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 631,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.9646,5.9605,1.9965,5.9604,1.9971,6.1534,1.9652,6.1535)"
+              },
+              {
+                "content": "Marina",
+                "span": {
+                  "offset": 633,
+                  "length": 6
+                },
+                "confidence": 0.995,
+                "source": "D(1,2.0475,5.9602,2.5034,5.9588,2.5039,6.1529,2.0481,6.1534)"
+              },
+              {
+                "content": "Crescent",
+                "span": {
+                  "offset": 640,
+                  "length": 8
+                },
+                "confidence": 0.989,
+                "source": "D(1,2.5512,5.9587,3.1697,5.9567,3.17,6.1519,2.5517,6.1529)"
+              },
+              {
+                "content": "Properties",
+                "span": {
+                  "offset": 649,
+                  "length": 10
+                },
+                "confidence": 0.943,
+                "source": "D(1,3.2111,5.9566,3.903,5.9547,3.9031,6.1477,3.2114,6.1516)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 660,
+                  "length": 3
+                },
+                "confidence": 0.979,
+                "source": "D(1,3.954,5.9546,4.2409,5.9537,4.2409,6.1458,3.954,6.1475)"
+              },
+              {
+                "content": "SYNTHETIC",
+                "span": {
+                  "offset": 682,
+                  "length": 9
+                },
+                "confidence": 0.996,
+                "source": "D(1,2.6692,11.2405,3.3784,11.2422,3.3784,11.3904,2.6692,11.3888)"
+              },
+              {
+                "content": "SAMPLE",
+                "span": {
+                  "offset": 692,
+                  "length": 6
+                },
+                "confidence": 0.998,
+                "source": "D(1,3.4227,11.2423,3.9373,11.2428,3.9373,11.3911,3.4227,11.3905)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 699,
+                  "length": 1
+                },
+                "confidence": 0.995,
+                "source": "D(1,3.9742,11.2428,4.0235,11.2428,4.0235,11.3911,3.9742,11.3911)"
+              },
+              {
+                "content": "NOT",
+                "span": {
+                  "offset": 701,
+                  "length": 3
+                },
+                "confidence": 0.995,
+                "source": "D(1,4.0555,11.2428,4.3239,11.2428,4.3239,11.3911,4.0555,11.3911)"
+              },
+              {
+                "content": "A",
+                "span": {
+                  "offset": 705,
+                  "length": 1
+                },
+                "confidence": 0.992,
+                "source": "D(1,4.346,11.2428,4.4421,11.2429,4.4421,11.3911,4.346,11.3911)"
+              },
+              {
+                "content": "REAL",
+                "span": {
+                  "offset": 707,
+                  "length": 4
+                },
+                "confidence": 0.99,
+                "source": "D(1,4.4839,11.2429,4.8139,11.2424,4.8139,11.3907,4.4839,11.3911)"
+              },
+              {
+                "content": "DOCUMENT",
+                "span": {
+                  "offset": 712,
+                  "length": 8
+                },
+                "confidence": 0.998,
+                "source": "D(1,4.8533,11.2424,5.5846,11.2408,5.5846,11.3891,4.8533,11.3906)"
+              }
+            ],
+            "lines": [
+              {
+                "content": "Marina Crescent Properties LLC",
+                "source": "D(1,0.7803,0.4859,4.5882,0.4899,4.5879,0.7639,0.78,0.7599)",
+                "span": {
+                  "offset": 17,
+                  "length": 30
+                }
+              },
+              {
+                "content": "Owner, Marina Crescent Mall",
+                "source": "D(1,0.7737,0.8618,2.409,0.8614,2.409,1.0081,0.7738,1.0085)",
+                "span": {
+                  "offset": 48,
+                  "length": 27
+                }
+              },
+              {
+                "content": "NO OBJECTION CERTIFICATE",
+                "source": "D(1,2.6106,1.6964,5.6491,1.6956,5.6492,1.9168,2.6107,1.9176)",
+                "span": {
+                  "offset": 84,
+                  "length": 24
+                }
+              },
+              {
+                "content": "Fit-Out Works",
+                "source": "D(1,3.69,2.0714,4.5637,2.0706,4.5638,2.2254,3.6901,2.2262)",
+                "span": {
+                  "offset": 109,
+                  "length": 13
+                }
+              },
+              {
+                "content": "Ref: NOC/FO/240/2026",
+                "source": "D(1,0.7737,2.6082,2.3847,2.6069,2.3849,2.7779,0.7739,2.7793)",
+                "span": {
+                  "offset": 124,
+                  "length": 20
+                }
+              },
+              {
+                "content": "Date: 05 November 2026",
+                "source": "D(1,0.7737,2.8453,2.4957,2.8434,2.4959,3.0158,0.7739,3.0171)",
+                "span": {
+                  "offset": 146,
+                  "length": 22
+                }
+              },
+              {
+                "content": "To Whom It May Concern,",
+                "source": "D(1,0.7707,3.3202,2.5643,3.3202,2.5643,3.5,0.7707,3.5)",
+                "span": {
+                  "offset": 170,
+                  "length": 23
+                }
+              },
+              {
+                "content": "Marina Crescent Properties LLC, as owner of Marina Crescent Mall, has no objection to",
+                "source": "D(1,0.7722,3.7015,6.6985,3.7068,6.6983,3.8981,0.772,3.8915)",
+                "span": {
+                  "offset": 195,
+                  "length": 85
+                }
+              },
+              {
+                "content": "Cedar & Thread Fashion LLC carrying out fit-out works at Unit 240 through its appointed",
+                "source": "D(1,0.7752,3.9083,6.7428,3.9118,6.7427,4.1051,0.7751,4.1015)",
+                "span": {
+                  "offset": 281,
+                  "length": 87
+                }
+              },
+              {
+                "content": "contractor, Falcon Fit-Out Contracting LLC.",
+                "source": "D(1,0.7722,4.1279,3.7062,4.1279,3.7062,4.3144,0.7722,4.3144)",
+                "span": {
+                  "offset": 369,
+                  "length": 43
+                }
+              },
+              {
+                "content": "This certificate covers the works shown on drawing A-101 Revision C only. Any change to",
+                "source": "D(1,0.7722,4.4174,6.8516,4.4182,6.8516,4.6111,0.7722,4.6103)",
+                "span": {
+                  "offset": 414,
+                  "length": 87
+                }
+              },
+              {
+                "content": "the approved drawings requires a revised NOC.",
+                "source": "D(1,0.7697,4.6337,4.0048,4.618,4.0057,4.8034,0.7706,4.8191)",
+                "span": {
+                  "offset": 502,
+                  "length": 45
+                }
+              },
+              {
+                "content": "This NOC is valid for 90 days from the date of issue.",
+                "source": "D(1,0.7682,4.9103,4.3137,4.9146,4.3135,5.1032,0.768,5.0989)",
+                "span": {
+                  "offset": 549,
+                  "length": 53
+                }
+              },
+              {
+                "content": "D. Al Marri",
+                "source": "D(1,0.7736,5.7625,1.5172,5.7573,1.5181,5.9256,0.7748,5.9308)",
+                "span": {
+                  "offset": 604,
+                  "length": 11
+                }
+              },
+              {
+                "content": "Leasing Manager, Marina Crescent Properties LLC",
+                "source": "D(1,0.7722,5.9642,4.2409,5.9534,4.2415,6.1487,0.7728,6.154)",
+                "span": {
+                  "offset": 616,
+                  "length": 47
+                }
+              },
+              {
+                "content": "SYNTHETIC SAMPLE - NOT A REAL DOCUMENT",
+                "source": "D(1,2.6692,11.2405,5.5846,11.2408,5.5846,11.3913,2.6692,11.391)",
+                "span": {
+                  "offset": 682,
+                  "length": 38
+                }
+              }
+            ]
+          }
+        ],
+        "paragraphs": [
+          {
+            "role": "pageHeader",
+            "content": "Marina Crescent Properties LLC Owner, Marina Crescent Mall",
+            "source": "D(1,0.7741,0.4859,4.5882,0.4899,4.5877,1.0124,0.7736,1.0085)",
+            "span": {
+              "offset": 0,
+              "length": 79
+            }
+          },
+          {
+            "role": "title",
+            "content": "NO OBJECTION CERTIFICATE Fit-Out Works",
+            "source": "D(1,2.6106,1.6964,5.6491,1.6956,5.6493,2.2256,2.6108,2.2265)",
+            "span": {
+              "offset": 82,
+              "length": 40
+            }
+          },
+          {
+            "content": "Ref: NOC/FO/240/2026",
+            "source": "D(1,0.7737,2.6082,2.3847,2.6069,2.3849,2.7779,0.7739,2.7793)",
+            "span": {
+              "offset": 124,
+              "length": 20
+            }
+          },
+          {
+            "content": "Date: 05 November 2026",
+            "source": "D(1,0.7737,2.8453,2.4957,2.8434,2.4959,3.0158,0.7739,3.0177)",
+            "span": {
+              "offset": 146,
+              "length": 22
+            }
+          },
+          {
+            "content": "To Whom It May Concern,",
+            "source": "D(1,0.7707,3.3202,2.5643,3.3202,2.5643,3.5,0.7707,3.5)",
+            "span": {
+              "offset": 170,
+              "length": 23
+            }
+          },
+          {
+            "content": "Marina Crescent Properties LLC, as owner of Marina Crescent Mall, has no objection to Cedar & Thread Fashion LLC carrying out fit-out works at Unit 240 through its appointed contractor, Falcon Fit-Out Contracting LLC.",
+            "source": "D(1,0.772,3.7015,6.7428,3.7015,6.7428,4.3144,0.772,4.3144)",
+            "span": {
+              "offset": 195,
+              "length": 217
+            }
+          },
+          {
+            "content": "This certificate covers the works shown on drawing A-101 Revision C only. Any change to the approved drawings requires a revised NOC.",
+            "source": "D(1,0.7697,4.4174,6.8516,4.4182,6.8516,4.8199,0.7697,4.8191)",
+            "span": {
+              "offset": 414,
+              "length": 133
+            }
+          },
+          {
+            "content": "This NOC is valid for 90 days from the date of issue.",
+            "source": "D(1,0.7682,4.9103,4.3137,4.9146,4.3135,5.1032,0.768,5.0989)",
+            "span": {
+              "offset": 549,
+              "length": 53
+            }
+          },
+          {
+            "content": "D. Al Marri Leasing Manager, Marina Crescent Properties LLC",
+            "source": "D(1,0.7719,5.7584,4.2409,5.7532,4.2415,6.1487,0.7725,6.154)",
+            "span": {
+              "offset": 604,
+              "length": 59
+            }
+          },
+          {
+            "role": "pageFooter",
+            "content": "SYNTHETIC SAMPLE - NOT A REAL DOCUMENT",
+            "source": "D(1,2.6692,11.2405,5.5846,11.2408,5.5846,11.3913,2.6692,11.391)",
+            "span": {
+              "offset": 665,
+              "length": 59
+            }
+          }
+        ],
+        "sections": [
+          {
+            "span": {
+              "offset": 82,
+              "length": 581
+            },
+            "elements": [
+              "/paragraphs/1",
+              "/paragraphs/2",
+              "/paragraphs/3",
+              "/paragraphs/4",
+              "/paragraphs/5",
+              "/paragraphs/6",
+              "/paragraphs/7",
+              "/paragraphs/8"
+            ]
+          }
+        ],
+        "analyzerId": "fitoutPermitPackV1",
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  "usage": {
+    "documentPagesStandard": 1,
+    "contextualizationTokens": 1000,
+    "tokens": {
+      "gpt-5-mini-input": 3866,
+      "gpt-5-mini-cached-input": 3584,
+      "gpt-5-mini-output": 194
+    }
+  }
+}

@@ -1,10 +1,10 @@
 {
-  "id": "ef93c2ba-5b33-4308-82f0-921d147cf35a",
+  "id": "ee6656b3-cede-48a1-b04d-31190690dc7e",
   "status": "Succeeded",
   "result": {
     "analyzerId": "fitoutPermitPackV1",
     "apiVersion": "2025-11-01",
-    "createdAt": "2026-12-08T16:15:40Z",
+    "createdAt": "2026-12-08T16:22:50Z",
     "stringEncoding": "codePoint",
     "warnings": [],
     "contents": [
@@ -1457,7 +1457,7 @@
     "contextualizationTokens": 1000,
     "tokens": {
       "gpt-5-mini-input": 3934,
-      "gpt-5-mini-cached-input": 3584,
+      "gpt-5-mini-cached-input": 3840,
       "gpt-5-mini-output": 191
     }
   }

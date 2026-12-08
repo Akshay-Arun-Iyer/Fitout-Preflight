@@ -1,0 +1,1848 @@
+{
+  "id": "46a38b48-a17f-4de1-9a7a-dc3cfa77c7ab",
+  "status": "Succeeded",
+  "result": {
+    "analyzerId": "fitoutPermitPackV1",
+    "apiVersion": "2025-11-01",
+    "createdAt": "2026-12-08T16:21:37Z",
+    "stringEncoding": "codePoint",
+    "warnings": [],
+    "contents": [
+      {
+        "path": "input1",
+        "markdown": "<!-- PageHeader: Arcadia Sports Gear LLC Tenant, Marina Crescent Mall, Dubai, UAE -->\n\nDate: 13 November 2026\n\nTo: Fit-Out Department\nMarina Crescent Properties LLC\n\n\n# Subject: Appointment of Fit-Out Contractor - Unit B-21\n\nWe, Arcadia Sports Gear LLC, tenant of Unit B-21 at Marina Crescent Mall, hereby appoint\nFalcon Fit-Out Contracting LLC as our fit-out contractor for the interior works at the above\npremises.\n\nThe works shall be carried out in accordance with drawing A-101 Revision C and the fit-out\nguidelines of the building. The contractor is authorised to apply for and collect all fit-out\npermits on our behalf.\n\nPlease do not hesitate to contact us if you require any further information.\n\nYours faithfully,\n\nJ. Lee\nAuthorised Signatory, Arcadia Sports Gear LLC\n\n<!-- PageFooter: SYNTHETIC SAMPLE - NOT A REAL DOCUMENT -->\n",
+        "fields": {
+          "DocumentType": {
+            "type": "string",
+            "valueString": "appointment_letter",
+            "spans": [
+              {
+                "offset": 169,
+                "length": 54
+              },
+              {
+                "offset": 225,
+                "length": 88
+              },
+              {
+                "offset": 314,
+                "length": 92
+              },
+              {
+                "offset": 407,
+                "length": 9
+              },
+              {
+                "offset": 418,
+                "length": 90
+              },
+              {
+                "offset": 509,
+                "length": 93
+              },
+              {
+                "offset": 603,
+                "length": 22
+              }
+            ],
+            "confidence": 0.849,
+            "source": "D(1,0.7806,2.8853,5.0847,2.8809,5.0849,3.0736,0.7808,3.0780);D(1,0.7735,3.3612,6.9360,3.3640,6.9359,3.5505,0.7734,3.5477);D(1,0.7806,3.5727,6.8349,3.5767,6.8348,3.7567,0.7805,3.7527);D(1,0.7755,3.8029,1.4520,3.7917,1.4547,3.9524,0.7782,3.9636);D(1,0.7765,4.0769,6.9359,4.0680,6.9362,4.2516,0.7768,4.2605);D(1,0.7755,4.2846,6.6570,4.2799,6.6571,4.4626,0.7756,4.4673);D(1,0.7760,4.4950,2.2686,4.4874,2.2695,4.6608,0.7769,4.6684)"
+          },
+          "UnitNumber": {
+            "type": "string",
+            "valueString": "Unit B-21",
+            "spans": [
+              {
+                "offset": 214,
+                "length": 9
+              }
+            ],
+            "confidence": 0.385,
+            "source": "D(1,4.3618,2.8864,5.0847,2.8844,5.0852,3.0684,4.3623,3.0704)"
+          },
+          "TenantName": {
+            "type": "string",
+            "valueString": "Arcadia Sports Gear LLC",
+            "spans": [
+              {
+                "offset": 17,
+                "length": 23
+              }
+            ],
+            "confidence": 0.784,
+            "source": "D(1,0.7764,0.4971,3.7670,0.4891,3.7677,0.7622,0.7771,0.7701)"
+          },
+          "ContractorName": {
+            "type": "string",
+            "valueString": "Falcon Fit-Out Contracting LLC",
+            "spans": [
+              {
+                "offset": 314,
+                "length": 30
+              }
+            ],
+            "confidence": 0.725,
+            "source": "D(1,0.7806,3.5708,2.8891,3.5766,2.8886,3.7541,0.7801,3.7483)"
+          },
+          "DrawingNumber": {
+            "type": "string",
+            "valueString": "A-101",
+            "spans": [
+              {
+                "offset": 476,
+                "length": 5
+              }
+            ],
+            "confidence": 0.808,
+            "source": "D(1,4.7404,4.0713,5.1344,4.0706,5.1347,4.2541,4.7407,4.2548)"
+          },
+          "DrawingRevision": {
+            "type": "string",
+            "valueString": "Revision C",
+            "spans": [
+              {
+                "offset": 482,
+                "length": 10
+              }
+            ],
+            "confidence": 0.726,
+            "source": "D(1,5.2036,4.0710,5.9374,4.0699,5.9377,4.2524,5.2039,4.2535)"
+          },
+          "DocumentDate": {
+            "type": "date",
+            "valueDate": "2026-11-13",
+            "spans": [
+              {
+                "offset": 93,
+                "length": 16
+              }
+            ],
+            "confidence": 0.884,
+            "source": "D(1,1.1985,1.7508,2.5062,1.7521,2.5060,1.9139,1.1983,1.9126)"
+          }
+        },
+        "kind": "document",
+        "startPageNumber": 1,
+        "endPageNumber": 1,
+        "unit": "inch",
+        "pages": [
+          {
+            "pageNumber": 1,
+            "angle": -0.0065,
+            "width": 8.2778,
+            "height": 11.6944,
+            "spans": [
+              {
+                "offset": 0,
+                "length": 838
+              }
+            ],
+            "words": [
+              {
+                "content": "Arcadia",
+                "span": {
+                  "offset": 17,
+                  "length": 7
+                },
+                "confidence": 0.997,
+                "source": "D(1,0.7771,0.4971,1.6892,0.4955,1.6892,0.7673,0.7771,0.7647)"
+              },
+              {
+                "content": "Sports",
+                "span": {
+                  "offset": 25,
+                  "length": 6
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.7693,0.4953,2.5568,0.4937,2.5568,0.7649,1.7693,0.7675)"
+              },
+              {
+                "content": "Gear",
+                "span": {
+                  "offset": 32,
+                  "length": 4
+                },
+                "confidence": 0.996,
+                "source": "D(1,2.6324,0.4935,3.2064,0.4922,3.2064,0.76,2.6325,0.7646)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 37,
+                  "length": 3
+                },
+                "confidence": 0.995,
+                "source": "D(1,3.2821,0.492,3.767,0.4908,3.767,0.7547,3.2821,0.7593)"
+              },
+              {
+                "content": "Tenant",
+                "span": {
+                  "offset": 41,
+                  "length": 6
+                },
+                "confidence": 0.991,
+                "source": "D(1,0.7695,0.8712,1.1716,0.87,1.172,1.0217,0.77,1.0214)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 47,
+                  "length": 1
+                },
+                "confidence": 0.991,
+                "source": "D(1,1.1716,0.87,1.1968,0.8699,1.1973,1.0217,1.172,1.0217)"
+              },
+              {
+                "content": "Marina",
+                "span": {
+                  "offset": 49,
+                  "length": 6
+                },
+                "confidence": 0.992,
+                "source": "D(1,1.2398,0.8698,1.6141,0.8688,1.6144,1.022,1.2402,1.0217)"
+              },
+              {
+                "content": "Crescent",
+                "span": {
+                  "offset": 56,
+                  "length": 8
+                },
+                "confidence": 0.987,
+                "source": "D(1,1.6546,0.8688,2.1603,0.8681,2.1606,1.0216,1.6549,1.022)"
+              },
+              {
+                "content": "Mall",
+                "span": {
+                  "offset": 65,
+                  "length": 4
+                },
+                "confidence": 0.986,
+                "source": "D(1,2.1957,0.868,2.4208,0.8678,2.421,1.0214,2.196,1.0216)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 69,
+                  "length": 1
+                },
+                "confidence": 0.993,
+                "source": "D(1,2.4233,0.8678,2.4486,0.8678,2.4488,1.0213,2.4235,1.0214)"
+              },
+              {
+                "content": "Dubai",
+                "span": {
+                  "offset": 71,
+                  "length": 5
+                },
+                "confidence": 0.992,
+                "source": "D(1,2.4942,0.8678,2.8153,0.8679,2.8154,1.0205,2.4943,1.0212)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 76,
+                  "length": 1
+                },
+                "confidence": 0.997,
+                "source": "D(1,2.8229,0.8679,2.8507,0.8679,2.8508,1.0205,2.823,1.0205)"
+              },
+              {
+                "content": "UAE",
+                "span": {
+                  "offset": 78,
+                  "length": 3
+                },
+                "confidence": 0.991,
+                "source": "D(1,2.8937,0.8679,3.1567,0.868,3.1567,1.0198,2.8938,1.0204)"
+              },
+              {
+                "content": "Date",
+                "span": {
+                  "offset": 87,
+                  "length": 4
+                },
+                "confidence": 0.998,
+                "source": "D(1,0.7806,1.7515,1.1041,1.7513,1.1049,1.9121,0.7816,1.9117)"
+              },
+              {
+                "content": ":",
+                "span": {
+                  "offset": 91,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.1122,1.7513,1.1499,1.7513,1.1507,1.9122,1.113,1.9122)"
+              },
+              {
+                "content": "13",
+                "span": {
+                  "offset": 93,
+                  "length": 2
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.1985,1.7513,1.3575,1.7512,1.3582,1.9125,1.1992,1.9123)"
+              },
+              {
+                "content": "November",
+                "span": {
+                  "offset": 96,
+                  "length": 8
+                },
+                "confidence": 0.993,
+                "source": "D(1,1.4033,1.7512,2.1205,1.7517,2.1207,1.9134,1.404,1.9125)"
+              },
+              {
+                "content": "2026",
+                "span": {
+                  "offset": 105,
+                  "length": 4
+                },
+                "confidence": 0.998,
+                "source": "D(1,2.1501,1.7518,2.506,1.7522,2.506,1.9139,2.1503,1.9134)"
+              },
+              {
+                "content": "To",
+                "span": {
+                  "offset": 111,
+                  "length": 2
+                },
+                "confidence": 0.961,
+                "source": "D(1,0.7776,2.2237,0.9601,2.2238,0.961,2.3955,0.7786,2.3947)"
+              },
+              {
+                "content": ":",
+                "span": {
+                  "offset": 113,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,0.9601,2.2238,1,2.2238,1.0009,2.3957,0.961,2.3955)"
+              },
+              {
+                "content": "Fit",
+                "span": {
+                  "offset": 115,
+                  "length": 3
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.0542,2.2238,1.2196,2.2238,1.2203,2.3967,1.055,2.396)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 118,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.2196,2.2238,1.2681,2.2238,1.2688,2.3969,1.2203,2.3967)"
+              },
+              {
+                "content": "Out",
+                "span": {
+                  "offset": 119,
+                  "length": 3
+                },
+                "confidence": 0.995,
+                "source": "D(1,1.2652,2.2238,1.5219,2.2242,1.5224,2.3973,1.2659,2.3969)"
+              },
+              {
+                "content": "Department",
+                "span": {
+                  "offset": 123,
+                  "length": 10
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.559,2.2242,2.3746,2.2263,2.3746,2.3964,1.5595,2.3974)"
+              },
+              {
+                "content": "Marina",
+                "span": {
+                  "offset": 134,
+                  "length": 6
+                },
+                "confidence": 0.997,
+                "source": "D(1,0.7806,2.4257,1.2386,2.423,1.2394,2.5941,0.7816,2.5945)"
+              },
+              {
+                "content": "Crescent",
+                "span": {
+                  "offset": 141,
+                  "length": 8
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.2844,2.4227,1.9083,2.4205,1.9088,2.5937,1.2851,2.594)"
+              },
+              {
+                "content": "Properties",
+                "span": {
+                  "offset": 150,
+                  "length": 10
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.9513,2.4204,2.6411,2.4204,2.6413,2.5938,1.9518,2.5937)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 161,
+                  "length": 3
+                },
+                "confidence": 0.996,
+                "source": "D(1,2.6898,2.4205,2.9789,2.421,2.9789,2.5939,2.6899,2.5938)"
+              },
+              {
+                "content": "Subject",
+                "span": {
+                  "offset": 169,
+                  "length": 7
+                },
+                "confidence": 0.997,
+                "source": "D(1,0.7806,2.8853,1.3905,2.8861,1.3914,3.0765,0.7816,3.0762)"
+              },
+              {
+                "content": ":",
+                "span": {
+                  "offset": 176,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.3937,2.8861,1.4343,2.8862,1.4352,3.0765,1.3945,3.0765)"
+              },
+              {
+                "content": "Appointment",
+                "span": {
+                  "offset": 178,
+                  "length": 11
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.475,2.8862,2.5197,2.8872,2.5204,3.0762,1.4759,3.0765)"
+              },
+              {
+                "content": "of",
+                "span": {
+                  "offset": 190,
+                  "length": 2
+                },
+                "confidence": 0.998,
+                "source": "D(1,2.5604,2.8872,2.7231,2.8873,2.7236,3.0757,2.561,3.0761)"
+              },
+              {
+                "content": "Fit",
+                "span": {
+                  "offset": 193,
+                  "length": 3
+                },
+                "confidence": 0.996,
+                "source": "D(1,2.7669,2.8873,2.967,2.8873,2.9676,3.0752,2.7674,3.0756)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 196,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,2.9702,2.8873,3.0265,2.8873,3.027,3.0751,2.9707,3.0752)"
+              },
+              {
+                "content": "Out",
+                "span": {
+                  "offset": 197,
+                  "length": 3
+                },
+                "confidence": 0.994,
+                "source": "D(1,3.0202,2.8873,3.3111,2.8873,3.3116,3.0745,3.0207,3.0751)"
+              },
+              {
+                "content": "Contractor",
+                "span": {
+                  "offset": 201,
+                  "length": 10
+                },
+                "confidence": 0.991,
+                "source": "D(1,3.3549,2.8873,4.2182,2.8866,4.2184,3.0711,3.3553,3.0744)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 212,
+                  "length": 1
+                },
+                "confidence": 0.993,
+                "source": "D(1,4.2558,2.8865,4.3183,2.8864,4.3185,3.0706,4.256,3.0709)"
+              },
+              {
+                "content": "Unit",
+                "span": {
+                  "offset": 214,
+                  "length": 4
+                },
+                "confidence": 0.984,
+                "source": "D(1,4.3621,2.8864,4.6843,2.886,4.6844,3.0689,4.3623,3.0704)"
+              },
+              {
+                "content": "B",
+                "span": {
+                  "offset": 219,
+                  "length": 1
+                },
+                "confidence": 0.992,
+                "source": "D(1,4.7312,2.8859,4.8407,2.8858,4.8408,3.0682,4.7313,3.0687)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 220,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,4.8438,2.8858,4.9001,2.8857,4.9002,3.0679,4.8439,3.0682)"
+              },
+              {
+                "content": "21",
+                "span": {
+                  "offset": 221,
+                  "length": 2
+                },
+                "confidence": 0.994,
+                "source": "D(1,4.9001,2.8857,5.0847,2.8855,5.0847,3.0671,4.9002,3.0679)"
+              },
+              {
+                "content": "We",
+                "span": {
+                  "offset": 225,
+                  "length": 2
+                },
+                "confidence": 0.993,
+                "source": "D(1,0.7735,3.3681,1.0022,3.3675,1.0032,3.5459,0.7745,3.5462)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 227,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.0052,3.3675,1.0383,3.3674,1.0393,3.5459,1.0062,3.5459)"
+              },
+              {
+                "content": "Arcadia",
+                "span": {
+                  "offset": 229,
+                  "length": 7
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.0804,3.3673,1.604,3.3659,1.6049,3.5452,1.0814,3.5458)"
+              },
+              {
+                "content": "Sports",
+                "span": {
+                  "offset": 237,
+                  "length": 6
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.6521,3.3658,2.0944,3.3646,2.0952,3.5446,1.653,3.5451)"
+              },
+              {
+                "content": "Gear",
+                "span": {
+                  "offset": 244,
+                  "length": 4
+                },
+                "confidence": 0.998,
+                "source": "D(1,2.1366,3.3645,2.4796,3.3636,2.4803,3.5442,2.1374,3.5446)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 249,
+                  "length": 3
+                },
+                "confidence": 0.996,
+                "source": "D(1,2.5277,3.3635,2.7955,3.3628,2.7962,3.5438,2.5285,3.5441)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 252,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,2.8016,3.3628,2.8347,3.3627,2.8353,3.5438,2.8022,3.5438)"
+              },
+              {
+                "content": "tenant",
+                "span": {
+                  "offset": 254,
+                  "length": 6
+                },
+                "confidence": 0.994,
+                "source": "D(1,2.8798,3.3627,3.3161,3.3628,3.3167,3.5441,2.8805,3.5438)"
+              },
+              {
+                "content": "of",
+                "span": {
+                  "offset": 261,
+                  "length": 2
+                },
+                "confidence": 0.993,
+                "source": "D(1,3.3552,3.3628,3.4846,3.3628,3.4852,3.5442,3.3558,3.5441)"
+              },
+              {
+                "content": "Unit",
+                "span": {
+                  "offset": 264,
+                  "length": 4
+                },
+                "confidence": 0.99,
+                "source": "D(1,3.5207,3.3628,3.7975,3.3629,3.798,3.5444,3.5213,3.5442)"
+              },
+              {
+                "content": "B",
+                "span": {
+                  "offset": 269,
+                  "length": 1
+                },
+                "confidence": 0.986,
+                "source": "D(1,3.8457,3.3629,3.9359,3.3629,3.9364,3.5445,3.8462,3.5445)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 270,
+                  "length": 1
+                },
+                "confidence": 0.997,
+                "source": "D(1,3.942,3.3629,3.9871,3.3629,3.9876,3.5446,3.9424,3.5445)"
+              },
+              {
+                "content": "21",
+                "span": {
+                  "offset": 271,
+                  "length": 2
+                },
+                "confidence": 0.873,
+                "source": "D(1,3.9871,3.3629,4.1345,3.3629,4.135,3.5447,3.9876,3.5446)"
+              },
+              {
+                "content": "at",
+                "span": {
+                  "offset": 274,
+                  "length": 2
+                },
+                "confidence": 0.94,
+                "source": "D(1,4.2007,3.3629,4.3301,3.363,4.3305,3.5448,4.2012,3.5447)"
+              },
+              {
+                "content": "Marina",
+                "span": {
+                  "offset": 277,
+                  "length": 6
+                },
+                "confidence": 0.944,
+                "source": "D(1,4.3722,3.363,4.8356,3.3631,4.836,3.5452,4.3727,3.5448)"
+              },
+              {
+                "content": "Crescent",
+                "span": {
+                  "offset": 284,
+                  "length": 8
+                },
+                "confidence": 0.979,
+                "source": "D(1,4.8868,3.3631,5.5006,3.3649,5.5008,3.5468,4.8871,3.5452)"
+              },
+              {
+                "content": "Mall",
+                "span": {
+                  "offset": 293,
+                  "length": 4
+                },
+                "confidence": 0.99,
+                "source": "D(1,5.5397,3.365,5.8196,3.3659,5.8197,3.5476,5.5399,3.5469)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 297,
+                  "length": 1
+                },
+                "confidence": 0.997,
+                "source": "D(1,5.8256,3.3659,5.8557,3.366,5.8558,3.5477,5.8258,3.5476)"
+              },
+              {
+                "content": "hereby",
+                "span": {
+                  "offset": 299,
+                  "length": 6
+                },
+                "confidence": 0.988,
+                "source": "D(1,5.9038,3.3661,6.3732,3.3675,6.3733,3.549,5.904,3.5478)"
+              },
+              {
+                "content": "appoint",
+                "span": {
+                  "offset": 306,
+                  "length": 7
+                },
+                "confidence": 0.964,
+                "source": "D(1,6.4093,3.3677,6.9359,3.3692,6.9359,3.5505,6.4094,3.5491)"
+              },
+              {
+                "content": "Falcon",
+                "span": {
+                  "offset": 314,
+                  "length": 6
+                },
+                "confidence": 0.993,
+                "source": "D(1,0.7806,3.5727,1.2317,3.5736,1.2327,3.748,0.7816,3.7462)"
+              },
+              {
+                "content": "Fit",
+                "span": {
+                  "offset": 321,
+                  "length": 3
+                },
+                "confidence": 0.994,
+                "source": "D(1,1.287,3.5737,1.45,3.574,1.4509,3.7488,1.288,3.7482)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 324,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.4559,3.574,1.4995,3.5741,1.5004,3.749,1.4568,3.7489)"
+              },
+              {
+                "content": "Out",
+                "span": {
+                  "offset": 325,
+                  "length": 3
+                },
+                "confidence": 0.991,
+                "source": "D(1,1.4937,3.5741,1.7469,3.5745,1.7478,3.75,1.4946,3.749)"
+              },
+              {
+                "content": "Contracting",
+                "span": {
+                  "offset": 329,
+                  "length": 11
+                },
+                "confidence": 0.972,
+                "source": "D(1,1.7819,3.5746,2.5707,3.5761,2.5714,3.7532,1.7827,3.7501)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 341,
+                  "length": 3
+                },
+                "confidence": 0.955,
+                "source": "D(1,2.6172,3.5762,2.8879,3.5766,2.8886,3.7541,2.6179,3.7534)"
+              },
+              {
+                "content": "as",
+                "span": {
+                  "offset": 345,
+                  "length": 2
+                },
+                "confidence": 0.941,
+                "source": "D(1,2.9345,3.5766,3.0917,3.5767,3.0923,3.7542,2.9351,3.7541)"
+              },
+              {
+                "content": "our",
+                "span": {
+                  "offset": 348,
+                  "length": 3
+                },
+                "confidence": 0.969,
+                "source": "D(1,3.1353,3.5768,3.3653,3.577,3.3659,3.7543,3.1359,3.7542)"
+              },
+              {
+                "content": "fit",
+                "span": {
+                  "offset": 352,
+                  "length": 3
+                },
+                "confidence": 0.982,
+                "source": "D(1,3.4031,3.577,3.5254,3.5771,3.5259,3.7544,3.4037,3.7543)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 355,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,3.5254,3.5771,3.5719,3.5771,3.5725,3.7544,3.5259,3.7544)"
+              },
+              {
+                "content": "out",
+                "span": {
+                  "offset": 356,
+                  "length": 3
+                },
+                "confidence": 0.993,
+                "source": "D(1,3.5719,3.5771,3.7902,3.5773,3.7907,3.7545,3.5725,3.7544)"
+              },
+              {
+                "content": "contractor",
+                "span": {
+                  "offset": 360,
+                  "length": 10
+                },
+                "confidence": 0.946,
+                "source": "D(1,3.8281,3.5773,4.515,3.5779,4.5154,3.7548,3.8286,3.7545)"
+              },
+              {
+                "content": "for",
+                "span": {
+                  "offset": 371,
+                  "length": 3
+                },
+                "confidence": 0.78,
+                "source": "D(1,4.547,3.5779,4.7333,3.5781,4.7337,3.7549,4.5474,3.7548)"
+              },
+              {
+                "content": "the",
+                "span": {
+                  "offset": 375,
+                  "length": 3
+                },
+                "confidence": 0.716,
+                "source": "D(1,4.7653,3.5781,4.9807,3.5781,4.981,3.7544,4.7657,3.7549)"
+              },
+              {
+                "content": "interior",
+                "span": {
+                  "offset": 379,
+                  "length": 8
+                },
+                "confidence": 0.88,
+                "source": "D(1,5.0244,3.5781,5.4988,3.5779,5.499,3.7528,5.0247,3.7542)"
+              },
+              {
+                "content": "works",
+                "span": {
+                  "offset": 388,
+                  "length": 5
+                },
+                "confidence": 0.898,
+                "source": "D(1,5.5308,3.5779,5.9325,3.5778,5.9327,3.7514,5.5311,3.7527)"
+              },
+              {
+                "content": "at",
+                "span": {
+                  "offset": 394,
+                  "length": 2
+                },
+                "confidence": 0.773,
+                "source": "D(1,5.9733,3.5778,6.1072,3.5778,6.1073,3.7509,5.9734,3.7513)"
+              },
+              {
+                "content": "the",
+                "span": {
+                  "offset": 397,
+                  "length": 3
+                },
+                "confidence": 0.476,
+                "source": "D(1,6.1392,3.5778,6.3575,3.5777,6.3576,3.7501,6.1393,3.7508)"
+              },
+              {
+                "content": "above",
+                "span": {
+                  "offset": 401,
+                  "length": 5
+                },
+                "confidence": 0.476,
+                "source": "D(1,6.4011,3.5777,6.8348,3.5776,6.8348,3.7486,6.4012,3.75)"
+              },
+              {
+                "content": "premises",
+                "span": {
+                  "offset": 407,
+                  "length": 8
+                },
+                "confidence": 0.998,
+                "source": "D(1,0.7755,3.8029,1.4045,3.7925,1.4066,3.9531,0.7786,3.9636)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 415,
+                  "length": 1
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.4071,3.7925,1.452,3.7919,1.4541,3.9518,1.4092,3.953)"
+              },
+              {
+                "content": "The",
+                "span": {
+                  "offset": 418,
+                  "length": 3
+                },
+                "confidence": 0.998,
+                "source": "D(1,0.7765,4.0793,1.0442,4.0786,1.0452,4.2574,0.7776,4.2574)"
+              },
+              {
+                "content": "works",
+                "span": {
+                  "offset": 422,
+                  "length": 5
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.0833,4.0785,1.4863,4.0775,1.4872,4.2574,1.0843,4.2574)"
+              },
+              {
+                "content": "shall",
+                "span": {
+                  "offset": 428,
+                  "length": 5
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.5254,4.0774,1.8442,4.0765,1.845,4.2574,1.5263,4.2574)"
+              },
+              {
+                "content": "be",
+                "span": {
+                  "offset": 434,
+                  "length": 2
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.8863,4.0764,2.0547,4.076,2.0555,4.2574,1.8871,4.2574)"
+              },
+              {
+                "content": "carried",
+                "span": {
+                  "offset": 437,
+                  "length": 7
+                },
+                "confidence": 0.998,
+                "source": "D(1,2.0998,4.0759,2.56,4.0747,2.5607,4.2575,2.1006,4.2574)"
+              },
+              {
+                "content": "out",
+                "span": {
+                  "offset": 445,
+                  "length": 3
+                },
+                "confidence": 0.997,
+                "source": "D(1,2.6051,4.0745,2.8246,4.074,2.8253,4.2575,2.6058,4.2575)"
+              },
+              {
+                "content": "in",
+                "span": {
+                  "offset": 449,
+                  "length": 2
+                },
+                "confidence": 0.997,
+                "source": "D(1,2.8667,4.0739,2.981,4.0737,2.9817,4.2572,2.8674,4.2574)"
+              },
+              {
+                "content": "accordance",
+                "span": {
+                  "offset": 452,
+                  "length": 10
+                },
+                "confidence": 0.994,
+                "source": "D(1,3.0231,4.0737,3.8111,4.0726,3.8116,4.256,3.0238,4.2572)"
+              },
+              {
+                "content": "with",
+                "span": {
+                  "offset": 463,
+                  "length": 4
+                },
+                "confidence": 0.998,
+                "source": "D(1,3.8502,4.0725,4.1269,4.0721,4.1273,4.2556,3.8507,4.256)"
+              },
+              {
+                "content": "drawing",
+                "span": {
+                  "offset": 468,
+                  "length": 7
+                },
+                "confidence": 0.989,
+                "source": "D(1,4.169,4.0721,4.7013,4.0713,4.7017,4.2547,4.1694,4.2555)"
+              },
+              {
+                "content": "A",
+                "span": {
+                  "offset": 476,
+                  "length": 1
+                },
+                "confidence": 0.988,
+                "source": "D(1,4.7404,4.0713,4.8487,4.0711,4.849,4.2545,4.7408,4.2547)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 477,
+                  "length": 1
+                },
+                "confidence": 0.997,
+                "source": "D(1,4.8487,4.0711,4.8968,4.0711,4.8971,4.2545,4.849,4.2545)"
+              },
+              {
+                "content": "101",
+                "span": {
+                  "offset": 478,
+                  "length": 3
+                },
+                "confidence": 0.886,
+                "source": "D(1,4.9058,4.0711,5.1344,4.071,5.1347,4.2537,4.9062,4.2544)"
+              },
+              {
+                "content": "Revision",
+                "span": {
+                  "offset": 482,
+                  "length": 8
+                },
+                "confidence": 0.827,
+                "source": "D(1,5.2036,4.071,5.781,4.0709,5.7812,4.2518,5.2039,4.2535)"
+              },
+              {
+                "content": "C",
+                "span": {
+                  "offset": 491,
+                  "length": 1
+                },
+                "confidence": 0.971,
+                "source": "D(1,5.8291,4.0709,5.9374,4.0708,5.9376,4.2513,5.8293,4.2517)"
+              },
+              {
+                "content": "and",
+                "span": {
+                  "offset": 493,
+                  "length": 3
+                },
+                "confidence": 0.869,
+                "source": "D(1,5.9795,4.0708,6.2231,4.0708,6.2232,4.2505,5.9797,4.2512)"
+              },
+              {
+                "content": "the",
+                "span": {
+                  "offset": 497,
+                  "length": 3
+                },
+                "confidence": 0.941,
+                "source": "D(1,6.2682,4.0708,6.4878,4.0707,6.4878,4.2497,6.2683,4.2504)"
+              },
+              {
+                "content": "fit",
+                "span": {
+                  "offset": 501,
+                  "length": 3
+                },
+                "confidence": 0.988,
+                "source": "D(1,6.5329,4.0707,6.6562,4.0707,6.6562,4.2492,6.5329,4.2496)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 504,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,6.6532,4.0707,6.7013,4.0707,6.7013,4.2491,6.6532,4.2492)"
+              },
+              {
+                "content": "out",
+                "span": {
+                  "offset": 505,
+                  "length": 3
+                },
+                "confidence": 0.996,
+                "source": "D(1,6.6983,4.0707,6.9359,4.0706,6.9359,4.2484,6.6983,4.2491)"
+              },
+              {
+                "content": "guidelines",
+                "span": {
+                  "offset": 509,
+                  "length": 10
+                },
+                "confidence": 0.993,
+                "source": "D(1,0.7755,4.285,1.4629,4.2843,1.4651,4.4638,0.7781,4.4627)"
+              },
+              {
+                "content": "of",
+                "span": {
+                  "offset": 520,
+                  "length": 2
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.5077,4.2843,1.6452,4.2841,1.6474,4.4641,1.5099,4.4638)"
+              },
+              {
+                "content": "the",
+                "span": {
+                  "offset": 523,
+                  "length": 3
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.6751,4.2841,1.8843,4.2839,1.8863,4.4644,1.6772,4.4641)"
+              },
+              {
+                "content": "building",
+                "span": {
+                  "offset": 527,
+                  "length": 8
+                },
+                "confidence": 0.92,
+                "source": "D(1,1.9321,4.2838,2.4581,4.2833,2.4599,4.4653,1.9341,4.4645)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 535,
+                  "length": 1
+                },
+                "confidence": 0.965,
+                "source": "D(1,2.467,4.2833,2.4969,4.2833,2.4987,4.4654,2.4689,4.4653)"
+              },
+              {
+                "content": "The",
+                "span": {
+                  "offset": 537,
+                  "length": 3
+                },
+                "confidence": 0.958,
+                "source": "D(1,2.5448,4.2832,2.8077,4.283,2.8094,4.4657,2.5465,4.4655)"
+              },
+              {
+                "content": "contractor",
+                "span": {
+                  "offset": 541,
+                  "length": 10
+                },
+                "confidence": 0.985,
+                "source": "D(1,2.8496,4.283,3.5399,4.2825,3.5413,4.465,2.8512,4.4656)"
+              },
+              {
+                "content": "is",
+                "span": {
+                  "offset": 552,
+                  "length": 2
+                },
+                "confidence": 0.996,
+                "source": "D(1,3.5818,4.2825,3.6834,4.2824,3.6847,4.4648,3.5831,4.4649)"
+              },
+              {
+                "content": "authorised",
+                "span": {
+                  "offset": 555,
+                  "length": 10
+                },
+                "confidence": 0.983,
+                "source": "D(1,3.7252,4.2824,4.4365,4.282,4.4375,4.4641,3.7265,4.4648)"
+              },
+              {
+                "content": "to",
+                "span": {
+                  "offset": 566,
+                  "length": 2
+                },
+                "confidence": 0.988,
+                "source": "D(1,4.4783,4.2819,4.6098,4.2819,4.6107,4.4639,4.4793,4.464)"
+              },
+              {
+                "content": "apply",
+                "span": {
+                  "offset": 569,
+                  "length": 5
+                },
+                "confidence": 0.933,
+                "source": "D(1,4.6547,4.2818,5.0312,4.2817,5.0319,4.4626,4.6555,4.4638)"
+              },
+              {
+                "content": "for",
+                "span": {
+                  "offset": 575,
+                  "length": 3
+                },
+                "confidence": 0.971,
+                "source": "D(1,5.0641,4.2817,5.2464,4.2817,5.247,4.4619,5.0648,4.4625)"
+              },
+              {
+                "content": "and",
+                "span": {
+                  "offset": 579,
+                  "length": 3
+                },
+                "confidence": 0.986,
+                "source": "D(1,5.2823,4.2816,5.5333,4.2816,5.5338,4.4608,5.2828,4.4617)"
+              },
+              {
+                "content": "collect",
+                "span": {
+                  "offset": 583,
+                  "length": 7
+                },
+                "confidence": 0.985,
+                "source": "D(1,5.5841,4.2816,6.0174,4.2814,6.0177,4.4591,5.5846,4.4607)"
+              },
+              {
+                "content": "all",
+                "span": {
+                  "offset": 591,
+                  "length": 3
+                },
+                "confidence": 0.972,
+                "source": "D(1,6.0593,4.2814,6.2117,4.2814,6.2119,4.4584,6.0595,4.459)"
+              },
+              {
+                "content": "fit",
+                "span": {
+                  "offset": 595,
+                  "length": 3
+                },
+                "confidence": 0.971,
+                "source": "D(1,6.2595,4.2814,6.3731,4.2814,6.3732,4.4579,6.2597,4.4583)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 598,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,6.3731,4.2814,6.4179,4.2813,6.418,4.4577,6.3732,4.4579)"
+              },
+              {
+                "content": "out",
+                "span": {
+                  "offset": 599,
+                  "length": 3
+                },
+                "confidence": 0.993,
+                "source": "D(1,6.4179,4.2813,6.657,4.2813,6.657,4.4569,6.418,4.4577)"
+              },
+              {
+                "content": "permits",
+                "span": {
+                  "offset": 603,
+                  "length": 7
+                },
+                "confidence": 0.996,
+                "source": "D(1,0.776,4.495,1.2753,4.4941,1.2794,4.6658,0.7801,4.6645)"
+              },
+              {
+                "content": "on",
+                "span": {
+                  "offset": 611,
+                  "length": 2
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.3177,4.494,1.4841,4.4933,1.4882,4.6646,1.3217,4.6656)"
+              },
+              {
+                "content": "our",
+                "span": {
+                  "offset": 614,
+                  "length": 3
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.532,4.4931,1.7662,4.4921,1.7702,4.663,1.5361,4.6643)"
+              },
+              {
+                "content": "behalf",
+                "span": {
+                  "offset": 618,
+                  "length": 6
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.8057,4.4919,2.2316,4.4891,2.2357,4.6564,1.8097,4.6625)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 624,
+                  "length": 1
+                },
+                "confidence": 0.994,
+                "source": "D(1,2.2232,4.4892,2.2655,4.4889,2.2695,4.6559,2.2272,4.6565)"
+              },
+              {
+                "content": "Please",
+                "span": {
+                  "offset": 627,
+                  "length": 6
+                },
+                "confidence": 0.984,
+                "source": "D(1,0.7791,4.7798,1.2452,4.7792,1.2462,4.957,0.7801,4.9557)"
+              },
+              {
+                "content": "do",
+                "span": {
+                  "offset": 634,
+                  "length": 2
+                },
+                "confidence": 0.972,
+                "source": "D(1,1.2871,4.7792,1.4634,4.779,1.4643,4.9576,1.288,4.9571)"
+              },
+              {
+                "content": "not",
+                "span": {
+                  "offset": 637,
+                  "length": 3
+                },
+                "confidence": 0.943,
+                "source": "D(1,1.5052,4.7789,1.7234,4.7787,1.7242,4.9583,1.5061,4.9577)"
+              },
+              {
+                "content": "hesitate",
+                "span": {
+                  "offset": 641,
+                  "length": 8
+                },
+                "confidence": 0.974,
+                "source": "D(1,1.7622,4.7786,2.2971,4.778,2.2978,4.9599,1.763,4.9584)"
+              },
+              {
+                "content": "to",
+                "span": {
+                  "offset": 650,
+                  "length": 2
+                },
+                "confidence": 0.986,
+                "source": "D(1,2.333,4.778,2.4675,4.7778,2.4681,4.9603,2.3337,4.96)"
+              },
+              {
+                "content": "contact",
+                "span": {
+                  "offset": 653,
+                  "length": 7
+                },
+                "confidence": 0.914,
+                "source": "D(1,2.5033,4.7778,3.0054,4.7778,3.0059,4.9602,2.504,4.9603)"
+              },
+              {
+                "content": "us",
+                "span": {
+                  "offset": 661,
+                  "length": 2
+                },
+                "confidence": 0.934,
+                "source": "D(1,3.0502,4.7778,3.2056,4.7778,3.2061,4.9602,3.0507,4.9602)"
+              },
+              {
+                "content": "if",
+                "span": {
+                  "offset": 664,
+                  "length": 2
+                },
+                "confidence": 0.845,
+                "source": "D(1,3.2504,4.7777,3.3371,4.7777,3.3375,4.9602,3.2509,4.9602)"
+              },
+              {
+                "content": "you",
+                "span": {
+                  "offset": 667,
+                  "length": 3
+                },
+                "confidence": 0.841,
+                "source": "D(1,3.361,4.7777,3.609,4.7777,3.6094,4.9601,3.3614,4.9601)"
+              },
+              {
+                "content": "require",
+                "span": {
+                  "offset": 671,
+                  "length": 7
+                },
+                "confidence": 0.892,
+                "source": "D(1,3.6598,4.7777,4.1349,4.7777,4.1353,4.9599,3.6602,4.9601)"
+              },
+              {
+                "content": "any",
+                "span": {
+                  "offset": 679,
+                  "length": 3
+                },
+                "confidence": 0.946,
+                "source": "D(1,4.1708,4.7777,4.4248,4.778,4.4251,4.9591,4.1711,4.9598)"
+              },
+              {
+                "content": "further",
+                "span": {
+                  "offset": 683,
+                  "length": 7
+                },
+                "confidence": 0.845,
+                "source": "D(1,4.4607,4.778,4.9089,4.7784,4.9091,4.9576,4.4609,4.959)"
+              },
+              {
+                "content": "information",
+                "span": {
+                  "offset": 691,
+                  "length": 11
+                },
+                "confidence": 0.878,
+                "source": "D(1,4.9477,4.7785,5.7008,4.7792,5.7008,4.9553,4.9479,4.9575)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 702,
+                  "length": 1
+                },
+                "confidence": 0.99,
+                "source": "D(1,5.7068,4.7792,5.7516,4.7792,5.7516,4.9551,5.7068,4.9552)"
+              },
+              {
+                "content": "Yours",
+                "span": {
+                  "offset": 705,
+                  "length": 5
+                },
+                "confidence": 0.997,
+                "source": "D(1,0.7776,5.4654,1.1805,5.4689,1.1811,5.6457,0.7786,5.6418)"
+              },
+              {
+                "content": "faithfully",
+                "span": {
+                  "offset": 711,
+                  "length": 10
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.2226,5.4691,1.7939,5.4704,1.794,5.6474,1.2232,5.6459)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 721,
+                  "length": 1
+                },
+                "confidence": 0.991,
+                "source": "D(1,1.7909,5.4704,1.836,5.4704,1.836,5.6475,1.791,5.6474)"
+              },
+              {
+                "content": "J",
+                "span": {
+                  "offset": 724,
+                  "length": 1
+                },
+                "confidence": 0.835,
+                "source": "D(1,0.7765,6.1784,0.8614,6.1784,0.8618,6.3383,0.7771,6.3383)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 725,
+                  "length": 1
+                },
+                "confidence": 0.878,
+                "source": "D(1,0.8559,6.1784,0.897,6.1784,0.8974,6.3383,0.8564,6.3383)"
+              },
+              {
+                "content": "Lee",
+                "span": {
+                  "offset": 727,
+                  "length": 3
+                },
+                "confidence": 0.912,
+                "source": "D(1,0.9408,6.1784,1.2146,6.1784,1.2146,6.3383,0.9411,6.3383)"
+              },
+              {
+                "content": "Authorised",
+                "span": {
+                  "offset": 731,
+                  "length": 10
+                },
+                "confidence": 0.998,
+                "source": "D(1,0.772,6.3689,1.5024,6.3679,1.5032,6.5497,0.773,6.5489)"
+              },
+              {
+                "content": "Signatory",
+                "span": {
+                  "offset": 742,
+                  "length": 9
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.5537,6.3679,2.2057,6.3671,2.2062,6.5499,1.5545,6.5498)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 751,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,2.2026,6.3671,2.2358,6.367,2.2364,6.5498,2.2032,6.5499)"
+              },
+              {
+                "content": "Arcadia",
+                "span": {
+                  "offset": 753,
+                  "length": 7
+                },
+                "confidence": 0.998,
+                "source": "D(1,2.2751,6.367,2.8002,6.3663,2.8006,6.5495,2.2756,6.5498)"
+              },
+              {
+                "content": "Sports",
+                "span": {
+                  "offset": 761,
+                  "length": 6
+                },
+                "confidence": 0.993,
+                "source": "D(1,2.8455,6.3663,3.2922,6.3657,3.2924,6.5486,2.8459,6.5495)"
+              },
+              {
+                "content": "Gear",
+                "span": {
+                  "offset": 768,
+                  "length": 4
+                },
+                "confidence": 0.957,
+                "source": "D(1,3.3345,6.3657,3.6785,6.3653,3.6786,6.5477,3.3347,6.5485)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 773,
+                  "length": 3
+                },
+                "confidence": 0.983,
+                "source": "D(1,3.7238,6.3652,4.0075,6.3649,4.0075,6.5469,3.7239,6.5476)"
+              },
+              {
+                "content": "SYNTHETIC",
+                "span": {
+                  "offset": 795,
+                  "length": 9
+                },
+                "confidence": 0.995,
+                "source": "D(1,2.6757,11.2566,3.3842,11.2532,3.3842,11.3929,2.6757,11.3901)"
+              },
+              {
+                "content": "SAMPLE",
+                "span": {
+                  "offset": 805,
+                  "length": 6
+                },
+                "confidence": 0.993,
+                "source": "D(1,3.4216,11.253,3.9454,11.2513,3.9454,11.3942,3.4217,11.3931)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 812,
+                  "length": 1
+                },
+                "confidence": 0.993,
+                "source": "D(1,3.9782,11.2512,4.0249,11.2511,4.0249,11.3942,3.9782,11.3942)"
+              },
+              {
+                "content": "NOT",
+                "span": {
+                  "offset": 814,
+                  "length": 3
+                },
+                "confidence": 0.993,
+                "source": "D(1,4.0553,11.2511,4.3242,11.2505,4.3243,11.3944,4.0553,11.3943)"
+              },
+              {
+                "content": "A",
+                "span": {
+                  "offset": 818,
+                  "length": 1
+                },
+                "confidence": 0.992,
+                "source": "D(1,4.3523,11.2505,4.4482,11.2503,4.4482,11.3945,4.3523,11.3945)"
+              },
+              {
+                "content": "REAL",
+                "span": {
+                  "offset": 820,
+                  "length": 4
+                },
+                "confidence": 0.989,
+                "source": "D(1,4.4903,11.2502,4.8223,11.25,4.8223,11.3941,4.4903,11.3946)"
+              },
+              {
+                "content": "DOCUMENT",
+                "span": {
+                  "offset": 825,
+                  "length": 8
+                },
+                "confidence": 0.99,
+                "source": "D(1,4.8597,11.2501,5.594,11.2506,5.594,11.3921,4.8597,11.394)"
+              }
+            ],
+            "lines": [
+              {
+                "content": "Arcadia Sports Gear LLC",
+                "source": "D(1,0.7769,0.4971,3.767,0.4908,3.7676,0.7633,0.7771,0.7696)",
+                "span": {
+                  "offset": 17,
+                  "length": 23
+                }
+              },
+              {
+                "content": "Tenant, Marina Crescent Mall, Dubai, UAE",
+                "source": "D(1,0.7695,0.8688,3.1567,0.8673,3.1568,1.021,0.7696,1.0221)",
+                "span": {
+                  "offset": 41,
+                  "length": 40
+                }
+              },
+              {
+                "content": "Date: 13 November 2026",
+                "source": "D(1,0.7806,1.7501,2.5062,1.7522,2.506,1.9139,0.7804,1.9118)",
+                "span": {
+                  "offset": 87,
+                  "length": 22
+                }
+              },
+              {
+                "content": "To: Fit-Out Department",
+                "source": "D(1,0.7776,2.2233,2.3748,2.225,2.3746,2.3983,0.7774,2.3966)",
+                "span": {
+                  "offset": 111,
+                  "length": 22
+                }
+              },
+              {
+                "content": "Marina Crescent Properties LLC",
+                "source": "D(1,0.7806,2.4202,2.9789,2.4196,2.9789,2.5939,0.7806,2.5945)",
+                "span": {
+                  "offset": 134,
+                  "length": 30
+                }
+              },
+              {
+                "content": "Subject: Appointment of Fit-Out Contractor - Unit B-21",
+                "source": "D(1,0.7806,2.8853,5.0847,2.8855,5.0847,3.0769,0.7806,3.0767)",
+                "span": {
+                  "offset": 169,
+                  "length": 54
+                }
+              },
+              {
+                "content": "We, Arcadia Sports Gear LLC, tenant of Unit B-21 at Marina Crescent Mall, hereby appoint",
+                "source": "D(1,0.7735,3.3602,6.936,3.3645,6.9359,3.5505,0.7734,3.5462)",
+                "span": {
+                  "offset": 225,
+                  "length": 88
+                }
+              },
+              {
+                "content": "Falcon Fit-Out Contracting LLC as our fit-out contractor for the interior works at the above",
+                "source": "D(1,0.7806,3.5727,6.835,3.5776,6.8348,3.7573,0.7804,3.7525)",
+                "span": {
+                  "offset": 314,
+                  "length": 92
+                }
+              },
+              {
+                "content": "premises.",
+                "source": "D(1,0.7755,3.8024,1.452,3.7916,1.4549,3.954,0.7784,3.9659)",
+                "span": {
+                  "offset": 407,
+                  "length": 9
+                }
+              },
+              {
+                "content": "The works shall be carried out in accordance with drawing A-101 Revision C and the fit-out",
+                "source": "D(1,0.7765,4.0769,6.9359,4.0681,6.9361,4.2517,0.7768,4.2598)",
+                "span": {
+                  "offset": 418,
+                  "length": 90
+                }
+              },
+              {
+                "content": "guidelines of the building. The contractor is authorised to apply for and collect all fit-out",
+                "source": "D(1,0.7755,4.2843,6.657,4.2806,6.6571,4.4633,0.7757,4.467)",
+                "span": {
+                  "offset": 509,
+                  "length": 93
+                }
+              },
+              {
+                "content": "permits on our behalf.",
+                "source": "D(1,0.776,4.495,2.2688,4.4889,2.2695,4.6617,0.7768,4.6679)",
+                "span": {
+                  "offset": 603,
+                  "length": 22
+                }
+              },
+              {
+                "content": "Please do not hesitate to contact us if you require any further information.",
+                "source": "D(1,0.7791,4.778,5.7516,4.7775,5.7516,4.9599,0.7791,4.9604)",
+                "span": {
+                  "offset": 627,
+                  "length": 76
+                }
+              },
+              {
+                "content": "Yours faithfully,",
+                "source": "D(1,0.7776,5.4654,1.8369,5.4704,1.836,5.649,0.7769,5.644)",
+                "span": {
+                  "offset": 705,
+                  "length": 17
+                }
+              },
+              {
+                "content": "J. Lee",
+                "source": "D(1,0.7765,6.1784,1.2146,6.1784,1.2146,6.3383,0.7765,6.3383)",
+                "span": {
+                  "offset": 724,
+                  "length": 6
+                }
+              },
+              {
+                "content": "Authorised Signatory, Arcadia Sports Gear LLC",
+                "source": "D(1,0.772,6.3688,4.0075,6.3649,4.0078,6.5481,0.7722,6.5521)",
+                "span": {
+                  "offset": 731,
+                  "length": 45
+                }
+              },
+              {
+                "content": "SYNTHETIC SAMPLE - NOT A REAL DOCUMENT",
+                "source": "D(1,2.6757,11.2499,5.594,11.2499,5.594,11.3946,2.6757,11.3946)",
+                "span": {
+                  "offset": 795,
+                  "length": 38
+                }
+              }
+            ]
+          }
+        ],
+        "paragraphs": [
+          {
+            "role": "pageHeader",
+            "content": "Arcadia Sports Gear LLC Tenant, Marina Crescent Mall, Dubai, UAE",
+            "source": "D(1,0.7685,0.4971,3.767,0.4908,3.7681,1.0197,0.7696,1.026)",
+            "span": {
+              "offset": 0,
+              "length": 85
+            }
+          },
+          {
+            "content": "Date: 13 November 2026",
+            "source": "D(1,0.7806,1.7501,2.5062,1.7522,2.506,1.9139,0.7804,1.9118)",
+            "span": {
+              "offset": 87,
+              "length": 22
+            }
+          },
+          {
+            "content": "To: Fit-Out Department Marina Crescent Properties LLC",
+            "source": "D(1,0.7773,2.2233,2.9788,2.2227,2.9789,2.5939,0.7774,2.5945)",
+            "span": {
+              "offset": 111,
+              "length": 53
+            }
+          },
+          {
+            "role": "title",
+            "content": "Subject: Appointment of Fit-Out Contractor - Unit B-21",
+            "source": "D(1,0.7806,2.8853,5.0847,2.8855,5.0847,3.0769,0.7806,3.0767)",
+            "span": {
+              "offset": 167,
+              "length": 56
+            }
+          },
+          {
+            "content": "We, Arcadia Sports Gear LLC, tenant of Unit B-21 at Marina Crescent Mall, hereby appoint Falcon Fit-Out Contracting LLC as our fit-out contractor for the interior works at the above premises.",
+            "source": "D(1,0.7735,3.3602,6.936,3.3645,6.9356,3.9701,0.7731,3.9659)",
+            "span": {
+              "offset": 225,
+              "length": 191
+            }
+          },
+          {
+            "content": "The works shall be carried out in accordance with drawing A-101 Revision C and the fit-out guidelines of the building. The contractor is authorised to apply for and collect all fit-out permits on our behalf.",
+            "source": "D(1,0.7751,4.0769,6.9359,4.0681,6.9367,4.6592,0.7759,4.6679)",
+            "span": {
+              "offset": 418,
+              "length": 207
+            }
+          },
+          {
+            "content": "Please do not hesitate to contact us if you require any further information.",
+            "source": "D(1,0.7791,4.778,5.7516,4.7775,5.7516,4.9599,0.7791,4.9604)",
+            "span": {
+              "offset": 627,
+              "length": 76
+            }
+          },
+          {
+            "content": "Yours faithfully,",
+            "source": "D(1,0.7776,5.4654,1.8369,5.4704,1.836,5.649,0.7767,5.644)",
+            "span": {
+              "offset": 705,
+              "length": 17
+            }
+          },
+          {
+            "content": "J. Lee Authorised Signatory, Arcadia Sports Gear LLC",
+            "source": "D(1,0.7718,6.1784,4.0073,6.1744,4.0078,6.5481,0.7722,6.5521)",
+            "span": {
+              "offset": 724,
+              "length": 52
+            }
+          },
+          {
+            "role": "pageFooter",
+            "content": "SYNTHETIC SAMPLE - NOT A REAL DOCUMENT",
+            "source": "D(1,2.6757,11.2499,5.594,11.2499,5.594,11.3946,2.6757,11.3946)",
+            "span": {
+              "offset": 778,
+              "length": 59
+            }
+          }
+        ],
+        "sections": [
+          {
+            "span": {
+              "offset": 87,
+              "length": 689
+            },
+            "elements": [
+              "/sections/1",
+              "/sections/2"
+            ]
+          },
+          {
+            "span": {
+              "offset": 87,
+              "length": 77
+            },
+            "elements": [
+              "/paragraphs/1",
+              "/paragraphs/2"
+            ]
+          },
+          {
+            "span": {
+              "offset": 167,
+              "length": 609
+            },
+            "elements": [
+              "/paragraphs/3",
+              "/paragraphs/4",
+              "/paragraphs/5",
+              "/paragraphs/6",
+              "/paragraphs/7",
+              "/paragraphs/8"
+            ]
+          }
+        ],
+        "analyzerId": "fitoutPermitPackV1",
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  "usage": {
+    "documentPagesStandard": 1,
+    "contextualizationTokens": 1000,
+    "tokens": {
+      "gpt-5-mini-input": 3891,
+      "gpt-5-mini-cached-input": 3584,
+      "gpt-5-mini-output": 188
+    }
+  }
+}

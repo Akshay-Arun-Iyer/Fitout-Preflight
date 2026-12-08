@@ -1,0 +1,1482 @@
+{
+  "id": "a31dee5d-291f-49ee-b54a-2ec5b12dcd6f",
+  "status": "Succeeded",
+  "result": {
+    "analyzerId": "fitoutPermitPackV1",
+    "apiVersion": "2025-11-01",
+    "createdAt": "2026-12-08T16:19:50Z",
+    "stringEncoding": "codePoint",
+    "warnings": [],
+    "contents": [
+      {
+        "path": "input1",
+        "markdown": "# Tenancy Contract Registration Certificate\n\n\n## (Ejari - sample layout for testing)\n\n\n<table>\n<tr>\n<td>Contract Registration No.</td>\n<td>2026111462</td>\n</tr>\n<tr>\n<td>Registration Date</td>\n<td>07 November 2026</td>\n</tr>\n<tr>\n<td>Lessor</td>\n<td>Marina Crescent Properties LLC</td>\n</tr>\n<tr>\n<td>Tenant Name</td>\n<td>Nuvo Optics Retail LLC</td>\n</tr>\n<tr>\n<td>Property Usage</td>\n<td>Commercial - Retail</td>\n</tr>\n<tr>\n<td>Building</td>\n<td>Marina Crescent Mall</td>\n</tr>\n<tr>\n<td>Unit No.</td>\n<td>G-12</td>\n</tr>\n<tr>\n<td>Area (sq m)</td>\n<td>110</td>\n</tr>\n<tr>\n<td>Contract Period</td>\n<td>01 October 2026 to 30 September 2027</td>\n</tr>\n</table>\n\n\n<!-- PageFooter: SYNTHETIC SAMPLE - NOT A REAL DOCUMENT -->\n",
+        "fields": {
+          "DocumentType": {
+            "type": "string",
+            "valueString": "ejari",
+            "spans": [
+              {
+                "offset": 2,
+                "length": 41
+              },
+              {
+                "offset": 49,
+                "length": 35
+              },
+              {
+                "offset": 104,
+                "length": 25
+              },
+              {
+                "offset": 139,
+                "length": 10
+              },
+              {
+                "offset": 170,
+                "length": 17
+              },
+              {
+                "offset": 197,
+                "length": 16
+              },
+              {
+                "offset": 234,
+                "length": 6
+              },
+              {
+                "offset": 250,
+                "length": 30
+              },
+              {
+                "offset": 301,
+                "length": 11
+              },
+              {
+                "offset": 322,
+                "length": 22
+              },
+              {
+                "offset": 365,
+                "length": 14
+              },
+              {
+                "offset": 389,
+                "length": 19
+              },
+              {
+                "offset": 429,
+                "length": 8
+              },
+              {
+                "offset": 447,
+                "length": 20
+              },
+              {
+                "offset": 488,
+                "length": 8
+              },
+              {
+                "offset": 506,
+                "length": 4
+              },
+              {
+                "offset": 531,
+                "length": 11
+              },
+              {
+                "offset": 552,
+                "length": 3
+              },
+              {
+                "offset": 576,
+                "length": 15
+              },
+              {
+                "offset": 601,
+                "length": 36
+              }
+            ],
+            "confidence": 0.783,
+            "source": "D(1,1.9263,0.9946,6.3270,0.9860,6.3275,1.2276,1.9268,1.2362);D(1,3.1212,1.3265,5.1327,1.3265,5.1327,1.5009,3.1212,1.5009);D(1,1.0875,2.0335,2.7822,2.0295,2.7826,2.1942,1.0879,2.1982);D(1,3.4419,2.0384,4.2409,2.0374,4.2409,2.1814,3.4419,2.1819);D(1,1.0875,2.4702,2.2536,2.4642,2.2544,2.6284,1.0883,2.6344);D(1,3.4479,2.4657,4.6484,2.4651,4.6485,2.6172,3.4480,2.6178);D(1,1.0875,2.9143,1.5646,2.9076,1.5636,3.0499,1.0875,3.0533);D(1,3.4480,2.8965,5.4474,2.8967,5.4474,3.0585,3.4480,3.0583);D(1,1.0875,3.3272,1.9788,3.3305,1.9782,3.4864,1.0869,3.4830);D(1,3.4458,3.3325,4.9107,3.3304,4.9109,3.4943,3.4460,3.4964);D(1,1.0865,3.7678,2.1335,3.7738,2.1326,3.9403,1.0856,3.9342);D(1,3.4537,3.7696,4.6848,3.7671,4.6851,3.9167,3.4540,3.9192);D(1,1.0885,4.2091,1.6604,4.2091,1.6594,4.3701,1.0885,4.3691);D(1,3.4516,4.2026,4.7776,4.1994,4.7780,4.3505,3.4520,4.3537);D(1,1.0875,4.6345,1.6302,4.6337,1.6304,4.7793,1.0877,4.7800);D(1,3.4561,4.6299,3.7796,4.6362,3.7769,4.7766,3.4534,4.7703);D(1,1.0865,5.0610,1.8702,5.0698,1.8683,5.2338,1.0847,5.2249);D(1,3.4601,5.0780,3.7002,5.0749,3.7002,5.2118,3.4601,5.2149);D(1,1.0885,5.4890,2.1483,5.4999,2.1467,5.6554,1.0869,5.6445);D(1,3.4460,5.4929,5.9114,5.4929,5.9114,5.6595,3.4460,5.6595)"
+          },
+          "UnitNumber": {
+            "type": "string",
+            "valueString": "G-12",
+            "spans": [
+              {
+                "offset": 506,
+                "length": 4
+              }
+            ],
+            "confidence": 0.952,
+            "source": "D(1,3.4561,4.6299,3.7796,4.6362,3.7769,4.7766,3.4534,4.7703)"
+          },
+          "TenantName": {
+            "type": "string",
+            "valueString": "Nuvo Optics Retail LLC",
+            "spans": [
+              {
+                "offset": 322,
+                "length": 22
+              }
+            ],
+            "confidence": 0.892,
+            "source": "D(1,3.4458,3.3325,4.9107,3.3304,4.9109,3.4943,3.4460,3.4964)"
+          },
+          "ContractorName": {
+            "type": "string",
+            "confidence": 0.836
+          },
+          "DrawingNumber": {
+            "type": "string",
+            "confidence": 0.836
+          },
+          "DrawingRevision": {
+            "type": "string",
+            "confidence": 0.836
+          },
+          "DocumentDate": {
+            "type": "date",
+            "valueDate": "2026-11-07",
+            "spans": [
+              {
+                "offset": 197,
+                "length": 16
+              }
+            ],
+            "confidence": 0.884,
+            "source": "D(1,3.4479,2.4657,4.6484,2.4651,4.6485,2.6172,3.4480,2.6178)"
+          }
+        },
+        "kind": "document",
+        "startPageNumber": 1,
+        "endPageNumber": 1,
+        "unit": "inch",
+        "pages": [
+          {
+            "pageNumber": 1,
+            "angle": -0.03,
+            "width": 8.2639,
+            "height": 11.6806,
+            "spans": [
+              {
+                "offset": 0,
+                "length": 720
+              }
+            ],
+            "words": [
+              {
+                "content": "Tenancy",
+                "span": {
+                  "offset": 2,
+                  "length": 7
+                },
+                "confidence": 0.995,
+                "source": "D(1,1.9268,0.9954,2.8355,0.9928,2.8355,1.2343,1.9268,1.2351)"
+              },
+              {
+                "content": "Contract",
+                "span": {
+                  "offset": 10,
+                  "length": 8
+                },
+                "confidence": 0.993,
+                "source": "D(1,2.8913,0.9927,3.82,0.9909,3.82,1.2325,2.8913,1.2343)"
+              },
+              {
+                "content": "Registration",
+                "span": {
+                  "offset": 19,
+                  "length": 12
+                },
+                "confidence": 0.996,
+                "source": "D(1,3.8798,0.9909,5.1592,0.9905,5.1592,1.2276,3.8798,1.2323)"
+              },
+              {
+                "content": "Certificate",
+                "span": {
+                  "offset": 32,
+                  "length": 11
+                },
+                "confidence": 0.997,
+                "source": "D(1,5.231,0.9906,6.327,0.992,6.327,1.2212,5.231,1.2272)"
+              },
+              {
+                "content": "(",
+                "span": {
+                  "offset": 49,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,3.1212,1.3269,3.1754,1.3268,3.1754,1.5008,3.1212,1.5009)"
+              },
+              {
+                "content": "Ejari",
+                "span": {
+                  "offset": 50,
+                  "length": 5
+                },
+                "confidence": 0.987,
+                "source": "D(1,3.1726,1.3268,3.4412,1.3267,3.4412,1.5002,3.1726,1.5008)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 56,
+                  "length": 1
+                },
+                "confidence": 0.992,
+                "source": "D(1,3.484,1.3266,3.5326,1.3266,3.5326,1.5,3.484,1.5001)"
+              },
+              {
+                "content": "sample",
+                "span": {
+                  "offset": 58,
+                  "length": 6
+                },
+                "confidence": 0.992,
+                "source": "D(1,3.5697,1.3266,4.0212,1.3265,4.0212,1.4994,3.5697,1.4999)"
+              },
+              {
+                "content": "layout",
+                "span": {
+                  "offset": 65,
+                  "length": 6
+                },
+                "confidence": 0.985,
+                "source": "D(1,4.064,1.3265,4.4326,1.3266,4.4326,1.4993,4.064,1.4994)"
+              },
+              {
+                "content": "for",
+                "span": {
+                  "offset": 72,
+                  "length": 3
+                },
+                "confidence": 0.975,
+                "source": "D(1,4.4641,1.3266,4.6355,1.3268,4.6355,1.4997,4.4641,1.4993)"
+              },
+              {
+                "content": "testing",
+                "span": {
+                  "offset": 76,
+                  "length": 7
+                },
+                "confidence": 0.948,
+                "source": "D(1,4.6641,1.3268,5.0784,1.3274,5.0784,1.5006,4.6641,1.4997)"
+              },
+              {
+                "content": ")",
+                "span": {
+                  "offset": 83,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,5.0784,1.3274,5.1327,1.3274,5.1327,1.5007,5.0784,1.5006)"
+              },
+              {
+                "content": "Contract",
+                "span": {
+                  "offset": 104,
+                  "length": 8
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.0875,2.0335,1.6687,2.0344,1.6693,2.1968,1.0885,2.1954)"
+              },
+              {
+                "content": "Registration",
+                "span": {
+                  "offset": 113,
+                  "length": 12
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.7067,2.0343,2.5079,2.033,2.5081,2.1942,1.7073,2.1967)"
+              },
+              {
+                "content": "No",
+                "span": {
+                  "offset": 126,
+                  "length": 2
+                },
+                "confidence": 0.997,
+                "source": "D(1,2.5513,2.0328,2.7387,2.0322,2.7388,2.1928,2.5515,2.1939)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 128,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,2.7415,2.0322,2.7822,2.0321,2.7822,2.1926,2.7415,2.1928)"
+              },
+              {
+                "content": "2026111462",
+                "span": {
+                  "offset": 139,
+                  "length": 10
+                },
+                "confidence": 0.975,
+                "source": "D(1,3.4419,2.0384,4.2409,2.0374,4.2409,2.1814,3.4419,2.1819)"
+              },
+              {
+                "content": "Registration",
+                "span": {
+                  "offset": 170,
+                  "length": 12
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.0875,2.4702,1.8973,2.4676,1.8976,2.6287,1.0885,2.6344)"
+              },
+              {
+                "content": "Date",
+                "span": {
+                  "offset": 183,
+                  "length": 4
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.9432,2.4673,2.2536,2.4657,2.2536,2.6268,1.9434,2.6285)"
+              },
+              {
+                "content": "07",
+                "span": {
+                  "offset": 197,
+                  "length": 2
+                },
+                "confidence": 0.996,
+                "source": "D(1,3.448,2.467,3.6081,2.4674,3.6081,2.617,3.448,2.6172)"
+              },
+              {
+                "content": "November",
+                "span": {
+                  "offset": 200,
+                  "length": 8
+                },
+                "confidence": 0.994,
+                "source": "D(1,3.6506,2.4675,4.2958,2.4671,4.2958,2.6168,3.6506,2.617)"
+              },
+              {
+                "content": "2026",
+                "span": {
+                  "offset": 209,
+                  "length": 4
+                },
+                "confidence": 0.996,
+                "source": "D(1,4.3233,2.4669,4.6484,2.4651,4.6484,2.6172,4.3233,2.6169)"
+              },
+              {
+                "content": "Lessor",
+                "span": {
+                  "offset": 234,
+                  "length": 6
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.0875,2.9143,1.5646,2.9076,1.5636,3.0499,1.0875,3.0533)"
+              },
+              {
+                "content": "Marina",
+                "span": {
+                  "offset": 250,
+                  "length": 6
+                },
+                "confidence": 0.998,
+                "source": "D(1,3.448,2.8981,3.8707,2.8983,3.8707,3.0577,3.448,3.0576)"
+              },
+              {
+                "content": "Crescent",
+                "span": {
+                  "offset": 257,
+                  "length": 8
+                },
+                "confidence": 0.998,
+                "source": "D(1,3.9133,2.8984,4.4796,2.8982,4.4796,3.058,3.9133,3.0577)"
+              },
+              {
+                "content": "Properties",
+                "span": {
+                  "offset": 266,
+                  "length": 10
+                },
+                "confidence": 0.997,
+                "source": "D(1,4.5168,2.8982,5.1443,2.8973,5.1443,3.0583,4.5168,3.058)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 277,
+                  "length": 3
+                },
+                "confidence": 0.995,
+                "source": "D(1,5.1895,2.8972,5.4474,2.8967,5.4474,3.0585,5.1895,3.0584)"
+              },
+              {
+                "content": "Tenant",
+                "span": {
+                  "offset": 301,
+                  "length": 6
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.0875,3.3353,1.5546,3.3366,1.5546,3.4848,1.0875,3.4826)"
+              },
+              {
+                "content": "Name",
+                "span": {
+                  "offset": 308,
+                  "length": 4
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.5885,3.3364,1.9782,3.3305,1.9782,3.4787,1.5885,3.4847)"
+              },
+              {
+                "content": "Nuvo",
+                "span": {
+                  "offset": 322,
+                  "length": 4
+                },
+                "confidence": 0.997,
+                "source": "D(1,3.446,3.3367,3.7798,3.3339,3.7798,3.4936,3.446,3.4964)"
+              },
+              {
+                "content": "Optics",
+                "span": {
+                  "offset": 327,
+                  "length": 6
+                },
+                "confidence": 0.998,
+                "source": "D(1,3.8122,3.3336,4.208,3.3315,4.208,3.4912,3.8122,3.4933)"
+              },
+              {
+                "content": "Retail",
+                "span": {
+                  "offset": 334,
+                  "length": 6
+                },
+                "confidence": 0.997,
+                "source": "D(1,4.2537,3.3313,4.6038,3.3308,4.6038,3.4905,4.2537,3.491)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 341,
+                  "length": 3
+                },
+                "confidence": 0.996,
+                "source": "D(1,4.6495,3.3308,4.9107,3.331,4.9107,3.4907,4.6495,3.4905)"
+              },
+              {
+                "content": "Property",
+                "span": {
+                  "offset": 365,
+                  "length": 8
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.0865,3.7735,1.6667,3.7738,1.6667,3.9376,1.0865,3.9312)"
+              },
+              {
+                "content": "Usage",
+                "span": {
+                  "offset": 374,
+                  "length": 5
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.7048,3.7738,2.1326,3.7738,2.1326,3.9366,1.7048,3.9378)"
+              },
+              {
+                "content": "Commercial",
+                "span": {
+                  "offset": 389,
+                  "length": 10
+                },
+                "confidence": 0.995,
+                "source": "D(1,3.454,3.7696,4.1959,3.7699,4.1959,3.9177,3.454,3.9182)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 400,
+                  "length": 1
+                },
+                "confidence": 0.997,
+                "source": "D(1,4.2356,3.7699,4.2853,3.7698,4.2853,3.9175,4.2356,3.9176)"
+              },
+              {
+                "content": "Retail",
+                "span": {
+                  "offset": 402,
+                  "length": 6
+                },
+                "confidence": 0.997,
+                "source": "D(1,4.325,3.7697,4.6848,3.7686,4.6848,3.916,4.325,3.9174)"
+              },
+              {
+                "content": "Building",
+                "span": {
+                  "offset": 429,
+                  "length": 8
+                },
+                "confidence": 0.996,
+                "source": "D(1,1.0885,4.2091,1.6604,4.2091,1.6594,4.3701,1.0885,4.3691)"
+              },
+              {
+                "content": "Marina",
+                "span": {
+                  "offset": 447,
+                  "length": 6
+                },
+                "confidence": 0.998,
+                "source": "D(1,3.452,4.2026,3.8713,4.204,3.8713,4.3519,3.452,4.3514)"
+              },
+              {
+                "content": "Crescent",
+                "span": {
+                  "offset": 454,
+                  "length": 8
+                },
+                "confidence": 0.995,
+                "source": "D(1,3.919,4.204,4.4813,4.202,4.4813,4.3512,3.919,4.3519)"
+              },
+              {
+                "content": "Mall",
+                "span": {
+                  "offset": 463,
+                  "length": 4
+                },
+                "confidence": 0.996,
+                "source": "D(1,4.514,4.2017,4.7776,4.1998,4.7776,4.3504,4.514,4.3511)"
+              },
+              {
+                "content": "Unit",
+                "span": {
+                  "offset": 488,
+                  "length": 4
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.0875,4.6347,1.3637,4.6341,1.3647,4.7795,1.0895,4.7771)"
+              },
+              {
+                "content": "No",
+                "span": {
+                  "offset": 493,
+                  "length": 2
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.3976,4.6341,1.5841,4.634,1.5843,4.7792,1.3984,4.7796)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 495,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.589,4.634,1.6302,4.634,1.6302,4.779,1.5891,4.7792)"
+              },
+              {
+                "content": "G",
+                "span": {
+                  "offset": 506,
+                  "length": 1
+                },
+                "confidence": 0.995,
+                "source": "D(1,3.4561,4.6317,3.5608,4.6339,3.5608,4.7708,3.4561,4.7686)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 507,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,3.563,4.6339,3.612,4.6346,3.612,4.772,3.563,4.7708)"
+              },
+              {
+                "content": "12",
+                "span": {
+                  "offset": 508,
+                  "length": 2
+                },
+                "confidence": 0.993,
+                "source": "D(1,3.6164,4.6347,3.7769,4.6361,3.7769,4.7766,3.6165,4.7721)"
+              },
+              {
+                "content": "Area",
+                "span": {
+                  "offset": 531,
+                  "length": 4
+                },
+                "confidence": 0.997,
+                "source": "D(1,1.0865,5.0646,1.3959,5.0652,1.396,5.2248,1.0865,5.2247)"
+              },
+              {
+                "content": "(",
+                "span": {
+                  "offset": 536,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.4339,5.0655,1.4828,5.0659,1.4828,5.2258,1.434,5.2252)"
+              },
+              {
+                "content": "sq",
+                "span": {
+                  "offset": 537,
+                  "length": 2
+                },
+                "confidence": 0.988,
+                "source": "D(1,1.4828,5.0659,1.6375,5.0672,1.6376,5.228,1.4828,5.2258)"
+              },
+              {
+                "content": "m",
+                "span": {
+                  "offset": 540,
+                  "length": 1
+                },
+                "confidence": 0.986,
+                "source": "D(1,1.6837,5.0679,1.795,5.0694,1.795,5.232,1.6837,5.2292)"
+              },
+              {
+                "content": ")",
+                "span": {
+                  "offset": 541,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,1.8031,5.0695,1.8683,5.0705,1.8683,5.2338,1.8031,5.2322)"
+              },
+              {
+                "content": "110",
+                "span": {
+                  "offset": 552,
+                  "length": 3
+                },
+                "confidence": 0.998,
+                "source": "D(1,3.4601,5.078,3.7002,5.0749,3.7002,5.2118,3.4601,5.2149)"
+              },
+              {
+                "content": "Contract",
+                "span": {
+                  "offset": 576,
+                  "length": 8
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.0885,5.4933,1.671,5.4993,1.6719,5.6505,1.0905,5.6445)"
+              },
+              {
+                "content": "Period",
+                "span": {
+                  "offset": 585,
+                  "length": 6
+                },
+                "confidence": 0.998,
+                "source": "D(1,1.7066,5.4996,2.1467,5.4999,2.1467,5.651,1.7074,5.6507)"
+              },
+              {
+                "content": "01",
+                "span": {
+                  "offset": 601,
+                  "length": 2
+                },
+                "confidence": 0.995,
+                "source": "D(1,3.446,5.4948,3.5893,5.4949,3.5893,5.6554,3.446,5.6547)"
+              },
+              {
+                "content": "October",
+                "span": {
+                  "offset": 604,
+                  "length": 7
+                },
+                "confidence": 0.994,
+                "source": "D(1,3.6433,5.495,4.1488,5.4955,4.1488,5.6585,3.6433,5.6557)"
+              },
+              {
+                "content": "2026",
+                "span": {
+                  "offset": 612,
+                  "length": 4
+                },
+                "confidence": 0.992,
+                "source": "D(1,4.1786,5.4955,4.4895,5.4954,4.4895,5.6593,4.1786,5.6587)"
+              },
+              {
+                "content": "to",
+                "span": {
+                  "offset": 617,
+                  "length": 2
+                },
+                "confidence": 0.992,
+                "source": "D(1,4.5246,5.4954,4.6463,5.4953,4.6463,5.6594,4.5246,5.6593)"
+              },
+              {
+                "content": "30",
+                "span": {
+                  "offset": 620,
+                  "length": 2
+                },
+                "confidence": 0.992,
+                "source": "D(1,4.6841,5.4953,4.8328,5.4952,4.8328,5.6595,4.6841,5.6594)"
+              },
+              {
+                "content": "September",
+                "span": {
+                  "offset": 623,
+                  "length": 9
+                },
+                "confidence": 0.993,
+                "source": "D(1,4.876,5.4951,5.5654,5.4938,5.5654,5.6575,4.876,5.6595)"
+              },
+              {
+                "content": "2027",
+                "span": {
+                  "offset": 633,
+                  "length": 4
+                },
+                "confidence": 0.997,
+                "source": "D(1,5.5978,5.4937,5.9114,5.4929,5.9114,5.6559,5.5978,5.6573)"
+              },
+              {
+                "content": "SYNTHETIC",
+                "span": {
+                  "offset": 677,
+                  "length": 9
+                },
+                "confidence": 0.996,
+                "source": "D(1,2.6652,11.2471,3.3801,11.2471,3.3801,11.384,2.6652,11.384)"
+              },
+              {
+                "content": "SAMPLE",
+                "span": {
+                  "offset": 687,
+                  "length": 6
+                },
+                "confidence": 0.997,
+                "source": "D(1,3.4235,11.2471,3.9396,11.2471,3.9396,11.384,3.4235,11.384)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 694,
+                  "length": 1
+                },
+                "confidence": 0.997,
+                "source": "D(1,3.9762,11.2471,4.0264,11.2471,4.0264,11.384,3.9762,11.384)"
+              },
+              {
+                "content": "NOT",
+                "span": {
+                  "offset": 696,
+                  "length": 3
+                },
+                "confidence": 0.988,
+                "source": "D(1,4.0561,11.2471,4.3233,11.2471,4.3233,11.384,4.0561,11.384)"
+              },
+              {
+                "content": "A",
+                "span": {
+                  "offset": 700,
+                  "length": 1
+                },
+                "confidence": 0.989,
+                "source": "D(1,4.3484,11.2471,4.4421,11.2471,4.4421,11.384,4.3484,11.384)"
+              },
+              {
+                "content": "REAL",
+                "span": {
+                  "offset": 702,
+                  "length": 4
+                },
+                "confidence": 0.973,
+                "source": "D(1,4.4832,11.2471,4.8144,11.2471,4.8144,11.384,4.4832,11.384)"
+              },
+              {
+                "content": "DOCUMENT",
+                "span": {
+                  "offset": 707,
+                  "length": 8
+                },
+                "confidence": 0.997,
+                "source": "D(1,4.8532,11.2471,5.5886,11.2471,5.5886,11.384,4.8532,11.384)"
+              }
+            ],
+            "lines": [
+              {
+                "content": "Tenancy Contract Registration Certificate",
+                "source": "D(1,1.9266,0.9925,6.327,0.9888,6.3272,1.2314,1.9268,1.2351)",
+                "span": {
+                  "offset": 2,
+                  "length": 41
+                }
+              },
+              {
+                "content": "(Ejari - sample layout for testing)",
+                "source": "D(1,3.1211,1.3265,5.1326,1.3263,5.1327,1.5007,3.1212,1.5009)",
+                "span": {
+                  "offset": 49,
+                  "length": 35
+                }
+              },
+              {
+                "content": "Contract Registration No.",
+                "source": "D(1,1.0875,2.0335,2.7822,2.0321,2.7823,2.1958,1.0876,2.1973)",
+                "span": {
+                  "offset": 104,
+                  "length": 25
+                }
+              },
+              {
+                "content": "2026111462",
+                "source": "D(1,3.4419,2.0365,4.2409,2.0361,4.241,2.1814,3.4419,2.1819)",
+                "span": {
+                  "offset": 139,
+                  "length": 10
+                }
+              },
+              {
+                "content": "Registration Date",
+                "source": "D(1,1.0875,2.4702,2.2536,2.4657,2.2542,2.6298,1.0881,2.6344)",
+                "span": {
+                  "offset": 170,
+                  "length": 17
+                }
+              },
+              {
+                "content": "07 November 2026",
+                "source": "D(1,3.448,2.4651,4.6484,2.4651,4.6484,2.6172,3.448,2.6172)",
+                "span": {
+                  "offset": 197,
+                  "length": 16
+                }
+              },
+              {
+                "content": "Lessor",
+                "source": "D(1,1.0864,2.9067,1.5646,2.9032,1.5656,3.0499,1.0875,3.0533)",
+                "span": {
+                  "offset": 234,
+                  "length": 6
+                }
+              },
+              {
+                "content": "Marina Crescent Properties LLC",
+                "source": "D(1,3.448,2.8967,5.4474,2.8967,5.4474,3.0585,3.448,3.0585)",
+                "span": {
+                  "offset": 250,
+                  "length": 30
+                }
+              },
+              {
+                "content": "Tenant Name",
+                "source": "D(1,1.0867,3.3353,1.9782,3.3305,1.979,3.4827,1.0875,3.4874)",
+                "span": {
+                  "offset": 301,
+                  "length": 11
+                }
+              },
+              {
+                "content": "Nuvo Optics Retail LLC",
+                "source": "D(1,3.4453,3.3345,4.9107,3.3288,4.9113,3.4907,3.446,3.4964)",
+                "span": {
+                  "offset": 322,
+                  "length": 22
+                }
+              },
+              {
+                "content": "Property Usage",
+                "source": "D(1,1.0865,3.7735,2.1326,3.7738,2.1326,3.9383,1.0864,3.938)",
+                "span": {
+                  "offset": 365,
+                  "length": 14
+                }
+              },
+              {
+                "content": "Commercial - Retail",
+                "source": "D(1,3.4539,3.7696,4.6848,3.7686,4.6849,3.9176,3.454,3.9186)",
+                "span": {
+                  "offset": 389,
+                  "length": 19
+                }
+              },
+              {
+                "content": "Building",
+                "source": "D(1,1.0885,4.2091,1.6604,4.2091,1.6604,4.3701,1.0885,4.3701)",
+                "span": {
+                  "offset": 429,
+                  "length": 8
+                }
+              },
+              {
+                "content": "Marina Crescent Mall",
+                "source": "D(1,3.4517,4.2026,4.7776,4.1998,4.7779,4.3507,3.452,4.3535)",
+                "span": {
+                  "offset": 447,
+                  "length": 20
+                }
+              },
+              {
+                "content": "Unit No.",
+                "source": "D(1,1.0875,4.6341,1.6302,4.634,1.6302,4.7798,1.0875,4.7799)",
+                "span": {
+                  "offset": 488,
+                  "length": 8
+                }
+              },
+              {
+                "content": "G-12",
+                "source": "D(1,3.4561,4.6317,3.7781,4.6362,3.7769,4.7766,3.4541,4.7721)",
+                "span": {
+                  "offset": 506,
+                  "length": 4
+                }
+              },
+              {
+                "content": "Area (sq m)",
+                "source": "D(1,1.0865,5.0607,1.8702,5.0699,1.8683,5.2338,1.0846,5.2246)",
+                "span": {
+                  "offset": 531,
+                  "length": 11
+                }
+              },
+              {
+                "content": "110",
+                "source": "D(1,3.4585,5.073,3.7001,5.0703,3.7019,5.2118,3.4601,5.2149)",
+                "span": {
+                  "offset": 552,
+                  "length": 3
+                }
+              },
+              {
+                "content": "Contract Period",
+                "source": "D(1,1.0885,5.4933,2.1476,5.4999,2.1467,5.6521,1.0875,5.6469)",
+                "span": {
+                  "offset": 576,
+                  "length": 15
+                }
+              },
+              {
+                "content": "01 October 2026 to 30 September 2027",
+                "source": "D(1,3.4459,5.4948,5.9114,5.4929,5.9116,5.659,3.446,5.6608)",
+                "span": {
+                  "offset": 601,
+                  "length": 36
+                }
+              },
+              {
+                "content": "SYNTHETIC SAMPLE - NOT A REAL DOCUMENT",
+                "source": "D(1,2.6652,11.2471,5.5886,11.2471,5.5886,11.384,2.6652,11.384)",
+                "span": {
+                  "offset": 677,
+                  "length": 38
+                }
+              }
+            ]
+          }
+        ],
+        "paragraphs": [
+          {
+            "role": "title",
+            "content": "Tenancy Contract Registration Certificate",
+            "source": "D(1,1.9266,0.9925,6.327,0.9888,6.3272,1.2314,1.9268,1.2351)",
+            "span": {
+              "offset": 0,
+              "length": 43
+            }
+          },
+          {
+            "role": "sectionHeading",
+            "content": "(Ejari - sample layout for testing)",
+            "source": "D(1,3.1211,1.3265,5.1327,1.3263,5.1327,1.5007,3.1212,1.5009)",
+            "span": {
+              "offset": 46,
+              "length": 38
+            }
+          },
+          {
+            "content": "Contract Registration No.",
+            "source": "D(1,1.0875,2.0335,2.7822,2.0294,2.7826,2.1941,1.0879,2.1982)",
+            "span": {
+              "offset": 104,
+              "length": 25
+            }
+          },
+          {
+            "content": "2026111462",
+            "source": "D(1,3.4418,2.0381,4.2409,2.0374,4.241,2.1814,3.4419,2.1821)",
+            "span": {
+              "offset": 139,
+              "length": 10
+            }
+          },
+          {
+            "content": "Registration Date",
+            "source": "D(1,1.0875,2.4702,2.2536,2.4643,2.2544,2.6284,1.0883,2.6344)",
+            "span": {
+              "offset": 170,
+              "length": 17
+            }
+          },
+          {
+            "content": "07 November 2026",
+            "source": "D(1,3.4479,2.4656,4.6484,2.4651,4.6485,2.6172,3.448,2.6178)",
+            "span": {
+              "offset": 197,
+              "length": 16
+            }
+          },
+          {
+            "content": "Lessor",
+            "source": "D(1,1.086,2.9127,1.5646,2.9076,1.5661,3.0499,1.0875,3.0549)",
+            "span": {
+              "offset": 234,
+              "length": 6
+            }
+          },
+          {
+            "content": "Marina Crescent Properties LLC",
+            "source": "D(1,3.448,2.8965,5.4474,2.8967,5.4474,3.0585,3.448,3.0583)",
+            "span": {
+              "offset": 250,
+              "length": 30
+            }
+          },
+          {
+            "content": "Tenant Name",
+            "source": "D(1,1.0875,3.3271,1.9788,3.3305,1.9782,3.4865,1.0869,3.483)",
+            "span": {
+              "offset": 301,
+              "length": 11
+            }
+          },
+          {
+            "content": "Nuvo Optics Retail LLC",
+            "source": "D(1,3.4457,3.3326,4.9107,3.3303,4.911,3.4942,3.446,3.4964)",
+            "span": {
+              "offset": 322,
+              "length": 22
+            }
+          },
+          {
+            "content": "Property Usage",
+            "source": "D(1,1.0865,3.7678,2.1335,3.7738,2.1325,3.9403,1.0855,3.9343)",
+            "span": {
+              "offset": 365,
+              "length": 14
+            }
+          },
+          {
+            "content": "Commercial - Retail",
+            "source": "D(1,3.4538,3.7696,4.6848,3.7675,4.685,3.9168,3.454,3.919)",
+            "span": {
+              "offset": 389,
+              "length": 19
+            }
+          },
+          {
+            "content": "Building",
+            "source": "D(1,1.0885,4.2086,1.6604,4.2091,1.6603,4.3701,1.0883,4.3696)",
+            "span": {
+              "offset": 429,
+              "length": 8
+            }
+          },
+          {
+            "content": "Marina Crescent Mall",
+            "source": "D(1,3.4517,4.2026,4.7776,4.1994,4.7779,4.3505,3.452,4.3537)",
+            "span": {
+              "offset": 447,
+              "length": 20
+            }
+          },
+          {
+            "content": "Unit No.",
+            "source": "D(1,1.0875,4.6345,1.6302,4.6338,1.6304,4.7793,1.0877,4.7801)",
+            "span": {
+              "offset": 488,
+              "length": 8
+            }
+          },
+          {
+            "content": "G-12",
+            "source": "D(1,3.4561,4.6299,3.7796,4.6362,3.7769,4.7766,3.4534,4.7703)",
+            "span": {
+              "offset": 506,
+              "length": 4
+            }
+          },
+          {
+            "content": "Area (sq m)",
+            "source": "D(1,1.0865,5.0608,1.8701,5.0699,1.8683,5.2338,1.0846,5.2248)",
+            "span": {
+              "offset": 531,
+              "length": 11
+            }
+          },
+          {
+            "content": "110",
+            "source": "D(1,3.4584,5.078,3.7002,5.0749,3.7019,5.2118,3.4601,5.2149)",
+            "span": {
+              "offset": 552,
+              "length": 3
+            }
+          },
+          {
+            "content": "Contract Period",
+            "source": "D(1,1.0885,5.4889,2.1482,5.4999,2.1466,5.6554,1.0869,5.6444)",
+            "span": {
+              "offset": 576,
+              "length": 15
+            }
+          },
+          {
+            "content": "01 October 2026 to 30 September 2027",
+            "source": "D(1,3.446,5.4932,5.9114,5.4929,5.9114,5.6594,3.446,5.6597)",
+            "span": {
+              "offset": 601,
+              "length": 36
+            }
+          },
+          {
+            "role": "pageFooter",
+            "content": "SYNTHETIC SAMPLE - NOT A REAL DOCUMENT",
+            "source": "D(1,2.6652,11.2471,5.5886,11.2471,5.5886,11.384,2.6652,11.384)",
+            "span": {
+              "offset": 660,
+              "length": 59
+            }
+          }
+        ],
+        "sections": [
+          {
+            "span": {
+              "offset": 0,
+              "length": 657
+            },
+            "elements": [
+              "/paragraphs/0",
+              "/sections/1"
+            ]
+          },
+          {
+            "span": {
+              "offset": 46,
+              "length": 611
+            },
+            "elements": [
+              "/paragraphs/1",
+              "/tables/0"
+            ]
+          }
+        ],
+        "tables": [
+          {
+            "rowCount": 9,
+            "columnCount": 2,
+            "cells": [
+              {
+                "kind": "rowHeader",
+                "rowIndex": 0,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Contract Registration No.",
+                "source": "D(1,0.97,1.8822,3.3421,1.8828,3.3419,2.3164,0.9706,2.3161)",
+                "span": {
+                  "offset": 104,
+                  "length": 25
+                },
+                "elements": [
+                  "/paragraphs/2"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 0,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "2026111462",
+                "source": "D(1,3.3421,1.8828,7.2787,1.8832,7.2793,2.3163,3.3419,2.3164)",
+                "span": {
+                  "offset": 139,
+                  "length": 10
+                },
+                "elements": [
+                  "/paragraphs/3"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 1,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Registration Date",
+                "source": "D(1,0.9706,2.3161,3.3419,2.3164,3.3412,2.7457,0.9699,2.7453)",
+                "span": {
+                  "offset": 170,
+                  "length": 17
+                },
+                "elements": [
+                  "/paragraphs/4"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 1,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "07 November 2026",
+                "source": "D(1,3.3419,2.3164,7.2793,2.3163,7.2788,2.746,3.3412,2.7457)",
+                "span": {
+                  "offset": 197,
+                  "length": 16
+                },
+                "elements": [
+                  "/paragraphs/5"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 2,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Lessor",
+                "source": "D(1,0.9699,2.7453,3.3412,2.7457,3.3413,3.1802,0.9699,3.1796)",
+                "span": {
+                  "offset": 234,
+                  "length": 6
+                },
+                "elements": [
+                  "/paragraphs/6"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 2,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Marina Crescent Properties LLC",
+                "source": "D(1,3.3412,2.7457,7.2788,2.746,7.2788,3.1806,3.3413,3.1802)",
+                "span": {
+                  "offset": 250,
+                  "length": 30
+                },
+                "elements": [
+                  "/paragraphs/7"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 3,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Tenant Name",
+                "source": "D(1,0.9699,3.1796,3.3413,3.1802,3.3413,3.614,0.9702,3.6133)",
+                "span": {
+                  "offset": 301,
+                  "length": 11
+                },
+                "elements": [
+                  "/paragraphs/8"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 3,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Nuvo Optics Retail LLC",
+                "source": "D(1,3.3413,3.1802,7.2788,3.1806,7.2796,3.6139,3.3413,3.614)",
+                "span": {
+                  "offset": 322,
+                  "length": 22
+                },
+                "elements": [
+                  "/paragraphs/9"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 4,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Property Usage",
+                "source": "D(1,0.9702,3.6133,3.3413,3.614,3.3411,4.0471,0.9701,4.0463)",
+                "span": {
+                  "offset": 365,
+                  "length": 14
+                },
+                "elements": [
+                  "/paragraphs/10"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 4,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Commercial - Retail",
+                "source": "D(1,3.3413,3.614,7.2796,3.6139,7.2794,4.047,3.3411,4.0471)",
+                "span": {
+                  "offset": 389,
+                  "length": 19
+                },
+                "elements": [
+                  "/paragraphs/11"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 5,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Building",
+                "source": "D(1,0.9701,4.0463,3.3411,4.0471,3.3404,4.4834,0.9699,4.4831)",
+                "span": {
+                  "offset": 429,
+                  "length": 8
+                },
+                "elements": [
+                  "/paragraphs/12"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 5,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Marina Crescent Mall",
+                "source": "D(1,3.3411,4.0471,7.2794,4.047,7.2794,4.4834,3.3404,4.4834)",
+                "span": {
+                  "offset": 447,
+                  "length": 20
+                },
+                "elements": [
+                  "/paragraphs/13"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 6,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Unit No.",
+                "source": "D(1,0.9699,4.4831,3.3404,4.4834,3.3407,4.911,0.9702,4.9104)",
+                "span": {
+                  "offset": 488,
+                  "length": 8
+                },
+                "elements": [
+                  "/paragraphs/14"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 6,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "G-12",
+                "source": "D(1,3.3404,4.4834,7.2794,4.4834,7.2798,4.9113,3.3407,4.911)",
+                "span": {
+                  "offset": 506,
+                  "length": 4
+                },
+                "elements": [
+                  "/paragraphs/15"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 7,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Area (sq m)",
+                "source": "D(1,0.9702,4.9104,3.3407,4.911,3.341,5.3462,0.9705,5.3456)",
+                "span": {
+                  "offset": 531,
+                  "length": 11
+                },
+                "elements": [
+                  "/paragraphs/16"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 7,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "110",
+                "source": "D(1,3.3407,4.911,7.2798,4.9113,7.2808,5.3465,3.341,5.3462)",
+                "span": {
+                  "offset": 552,
+                  "length": 3
+                },
+                "elements": [
+                  "/paragraphs/17"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 8,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Contract Period",
+                "source": "D(1,0.9705,5.3456,3.341,5.3462,3.3423,5.7789,0.9699,5.7776)",
+                "span": {
+                  "offset": 576,
+                  "length": 15
+                },
+                "elements": [
+                  "/paragraphs/18"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 8,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "01 October 2026 to 30 September 2027",
+                "source": "D(1,3.341,5.3462,7.2808,5.3465,7.2807,5.7793,3.3423,5.7789)",
+                "span": {
+                  "offset": 601,
+                  "length": 36
+                },
+                "elements": [
+                  "/paragraphs/19"
+                ]
+              }
+            ],
+            "source": "D(1,0.9614,1.865,7.2672,1.8593,7.2713,5.7747,0.9583,5.7804)",
+            "span": {
+              "offset": 87,
+              "length": 570
+            }
+          }
+        ],
+        "analyzerId": "fitoutPermitPackV1",
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  "usage": {
+    "documentPagesStandard": 1,
+    "contextualizationTokens": 1000,
+    "tokens": {
+      "gpt-5-mini-input": 3938,
+      "gpt-5-mini-cached-input": 3584,
+      "gpt-5-mini-output": 192
+    }
+  }
+}

@@ -1,10 +1,10 @@
 {
-  "id": "923a01c2-fa3c-4c4b-8019-6a4911e80cef",
+  "id": "2c49b6d7-f1c1-4a39-a1ca-0247d00a420f",
   "status": "Succeeded",
   "result": {
     "analyzerId": "fitoutPermitPackV1",
     "apiVersion": "2025-11-01",
-    "createdAt": "2026-12-08T16:15:52Z",
+    "createdAt": "2026-12-08T16:22:37Z",
     "stringEncoding": "codePoint",
     "warnings": [],
     "contents": [
@@ -93,7 +93,7 @@
                 "length": 1
               }
             ],
-            "confidence": 0.808,
+            "confidence": 0.874,
             "source": "D(1,12.6622,10.3517,12.7671,10.3517,12.7671,10.4657,12.6622,10.4657)"
           },
           "DocumentDate": {
@@ -105,7 +105,7 @@
                 "length": 10
               }
             ],
-            "confidence": 0.919,
+            "confidence": 0.961,
             "source": "D(1,12.6622,10.7102,13.2674,10.7050,13.2674,10.8322,12.6622,10.8251)"
           }
         },
@@ -1552,7 +1552,7 @@
     "contextualizationTokens": 1000,
     "tokens": {
       "gpt-5-mini-input": 3974,
-      "gpt-5-mini-cached-input": 3584,
+      "gpt-5-mini-cached-input": 3968,
       "gpt-5-mini-output": 174
     }
   }

@@ -1,10 +1,10 @@
 {
-  "id": "b91a3935-285c-4a9b-9244-1f22b1ca0fdd",
+  "id": "7f9b61d0-6ae5-42b7-b497-4f8579054fee",
   "status": "Succeeded",
   "result": {
     "analyzerId": "fitoutPermitPackV1",
     "apiVersion": "2025-11-01",
-    "createdAt": "2026-12-08T16:12:27Z",
+    "createdAt": "2026-12-08T16:22:26Z",
     "stringEncoding": "codePoint",
     "warnings": [],
     "contents": [
@@ -33,7 +33,7 @@
                 "length": 15
               }
             ],
-            "confidence": 0.553,
+            "confidence": 0.846,
             "source": "D(1,0.7752,2.8833,5.0156,2.8689,5.0162,3.0601,0.7759,3.0745);D(1,0.7682,3.3518,6.5653,3.3585,6.5651,3.5447,0.7680,3.5380);D(1,0.7702,3.5693,6.9081,3.5599,6.9084,3.7391,0.7705,3.7485);D(1,0.7717,3.7812,1.9041,3.7846,1.9036,3.9621,0.7712,3.9588)"
           },
           "UnitNumber": {
@@ -45,7 +45,7 @@
                 "length": 8
               }
             ],
-            "confidence": 0.869,
+            "confidence": 0.904,
             "source": "D(1,3.7765,3.3553,4.3473,3.3560,4.3471,3.5363,3.7763,3.5356)"
           },
           "TenantName": {
@@ -57,7 +57,7 @@
                 "length": 26
               }
             ],
-            "confidence": 0.861,
+            "confidence": 0.896,
             "source": "D(1,1.0978,3.3581,3.0492,3.3537,3.0496,3.5346,1.0982,3.5391)"
           },
           "ContractorName": {
@@ -69,7 +69,7 @@
                 "length": 30
               }
             ],
-            "confidence": 0.862,
+            "confidence": 0.892,
             "source": "D(1,1.3295,3.5676,3.4360,3.5655,3.4362,3.7446,1.3297,3.7467)"
           },
           "DrawingNumber": {
@@ -81,7 +81,7 @@
                 "length": 5
               }
             ],
-            "confidence": 0.898,
+            "confidence": 0.927,
             "source": "D(1,4.7304,4.0669,5.1339,4.0664,5.1341,4.2493,4.7306,4.2498)"
           },
           "DrawingRevision": {
@@ -93,7 +93,7 @@
                 "length": 10
               }
             ],
-            "confidence": 0.892,
+            "confidence": 0.92,
             "source": "D(1,5.1936,4.0663,5.9306,4.0646,5.9310,4.2467,5.1940,4.2484)"
           },
           "DocumentDate": {
@@ -105,7 +105,7 @@
                 "length": 16
               }
             ],
-            "confidence": 0.885,
+            "confidence": 0.904,
             "source": "D(1,1.2009,1.7481,2.4977,1.7479,2.4977,1.9119,1.2009,1.9121)"
           }
         },
@@ -1793,7 +1793,8 @@
     "contextualizationTokens": 1000,
     "tokens": {
       "gpt-5-mini-input": 3885,
-      "gpt-5-mini-output": 177
+      "gpt-5-mini-cached-input": 3840,
+      "gpt-5-mini-output": 175
     }
   }
 }
