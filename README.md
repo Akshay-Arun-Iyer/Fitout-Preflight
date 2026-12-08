@@ -26,13 +26,13 @@ These documents are revised many times. When one changes, the others often still
 **Who uses it:** a permit coordinator at a fit-out contractor.
 
 1. **Upload:** the coordinator uploads every PDF in the pack.
-2. **Read:** Azure AI Content Understanding pulls the key facts from each file (unit number, tenant name, contractor name, drawing number and revision, date), with a confidence score and the exact page location for each one.
+2. **Read:** Azure AI Content Understanding pulls the key facts from each file (unit number, tenant name, contractor name, drawing number and revision, date), with a confidence score and the exact page location for each one. Low-confidence values are flagged for the coordinator to confirm.
 3. **Check:** Python rules compare those facts across documents and flag:
    - a **missing document** (for example, no NOC)
    - a **mismatch** (for example, *"NOC says Unit 240, Ejari says Unit 204"*)
    - an **outdated drawing revision** (for example, the drawing is Rev B but the NOC approves Rev C)
 4. **Explain:** every issue shows evidence (the page and spot it came from) plus a plain explanation that cites the relevant DDA guideline.
-5. **Re-check:** when the coordinator replaces a file, only the documents it affects are checked again. A corrected NOC clears its issue live, and a new drawing with the wrong tenant reopens one.
+5. **Re-check:** when the coordinator replaces a file, only that file is read again and the checks re-run. A corrected NOC clears its issue live, and a new drawing with the wrong tenant reopens one.
 6. **Act:** an agent drafts a correction email. The coordinator approves it or marks the issue resolved. Nothing is sent without approval.
 
 ### Design principle: AI reads, rules decide
@@ -56,14 +56,14 @@ Each stage does one job. **Reading** is the AI part, **checking** is pure rules,
 | # | Component | Service | Role |
 |---|---|---|---|
 | 1 | File storage | **Azure Blob Storage** | Keeps every uploaded file and each new version of it |
-| 2 | Document reading | **Azure AI Content Understanding** (Microsoft Foundry) | Extracts the fields, with confidence scores and page locations |
+| 2 | Document reading | **Azure AI Content Understanding** (Microsoft Foundry, `gpt-5-mini`) | Extracts the fields, with confidence scores and page locations |
 | 3 | Rule engine | **Python + Pydantic** | Exact, repeatable checks. No AI involved |
 | 4 | Guideline search | **Azure AI Search** | Finds the relevant passage in the indexed DDA guidelines |
 | 5 | Explanations | **Azure OpenAI** | Turns that passage into a short explanation with a citation |
 | 6 | Correction drafts | **Foundry Agent Service** | Drafts the correction email and waits for human approval |
 | 7 | Audit log | **SQLite / Azure Cosmos DB** | Stores findings and reviewer decisions |
-| â€“ | Monitoring | **Application Insights / Foundry tracing** | Latency, token cost and traces for every request |
-| â€“ | App | **Streamlit + FastAPI on Azure App Service** | Coordinator interface and backend API |
+| – | Monitoring | **Application Insights / Foundry tracing** | Latency, token cost and traces for every request |
+| – | App | **Streamlit + FastAPI on Azure App Service** | Coordinator interface and backend API |
 
 ---
 
@@ -83,24 +83,38 @@ Each stage does one job. **Reading** is the AI part, **checking** is pure rules,
 
 ---
 
+## Results so far
+
+Document extraction, measured against the known correct values for every sample document:
+
+| Test set | Documents | Fields correct | Flagged for review |
+|---|---|---|---|
+| Sample packs | 26 | **182 / 182 (100%)** | 21 |
+| Replacement files | 3 | **21 / 21 (100%)** | 6 |
+| Held-out pack (unseen layout) | 4 | **28 / 28 (100%)** | 3 |
+
+These are synthetic documents, so real permit packs may score lower. Full details and limitations: [`docs/extraction-accuracy.md`](docs/extraction-accuracy.md).
+
+---
+
 ## Sample data
 
-All testing and demos use **synthetic permit packs**, so no real client documents are ever used. Every company, name and number is invented, and every page is stamped *"SYNTHETIC SAMPLE â€“ NOT A REAL DOCUMENT"*.
+All testing and demos use **synthetic permit packs**, so no real client documents are ever used. Every company, name and number is invented, and every page is stamped *"SYNTHETIC SAMPLE – NOT A REAL DOCUMENT"*.
 
 | Pack | Planted problem | Used for |
 |---|---|---|
-| `pack_01_clean` | None (should pass) | Testing |
-| `pack_02_unit_mismatch` | NOC has a different unit number | Testing, demo |
-| `pack_03_missing_noc` | NOC missing | Testing |
-| `pack_04_old_revision` | Drawing is an older revision than the NOC approves | Testing, demo |
-| `pack_05_tenant_mismatch` | Drawing shows the previous tenant | Testing |
-| `pack_06_scanned_contractor_mismatch` | Scanned, image-only pack with a contractor mismatch | Testing |
-| `holdout_unseen_layout` | Different layout and labels; unit mismatch | **Held-out final test only** |
-| `pack_07_demo_three_issues` | Missing NOC + unit mismatch + old revision | Demo opener |
+| `pack_01_clean` | None (should pass) | Building, testing, demo |
+| `pack_02_unit_mismatch` | NOC has a different unit number | Building, testing, demo |
+| `pack_03_missing_noc` | NOC missing | Building, testing |
+| `pack_04_old_revision` | Drawing is an older revision than the NOC approves | Building, testing, demo |
+| `pack_05_tenant_mismatch` | Drawing shows the previous tenant | Building, testing |
+| `pack_06_scanned_contractor_mismatch` | Scanned, image-only pack with a contractor mismatch | Building, testing |
+| `pack_07_demo_three_issues` | Missing NOC + unit mismatch + old revision | Building, testing, demo opener |
+| `holdout_unseen_layout` (in `samples/holdout/`) | Different layout and labels; unit mismatch | Held-out extraction test only. **Don't build or tune on it** |
 
-Each pack includes `ground_truth.json` (the correct values and expected issues) and `mock_extraction.json` (sample extraction output, so the rest of the app can be built before Azure is connected).
+Each pack includes `ground_truth.json` (the correct values and expected issues). `samples/replacements/` holds corrected or changed files for the live re-check demo. See [`samples/README.md`](samples/README.md) for details.
 
-`samples/replacements/` holds corrected or changed files for the live re-check demo. See [`samples/README.md`](samples/README.md) for details.
+**Real extraction results** for every pack are in `data/extracted/`, with replacements in `data/extracted_replacements/`. Use these instead of the older `mock_extraction.json` files. See [`extraction/README.md`](extraction/README.md) for the format.
 
 ---
 
@@ -108,13 +122,21 @@ Each pack includes `ground_truth.json` (the correct values and expected issues) 
 
 ```
 Fitout-Preflight/
-â”œâ”€â”€ extraction/          # Azure AI Content Understanding: analyzer + extraction code
-â”œâ”€â”€ samples/             # Synthetic permit packs, ground truth, replacement files
-â”‚   â”œâ”€â”€ packs/
-â”‚   â”œâ”€â”€ replacements/
-â”‚   â””â”€â”€ generate_packs.py
-â”œâ”€â”€ docs/images/         # Diagrams used in this README
-â””â”€â”€ README.md
+├── extraction/                  # Azure AI Content Understanding: analyzer + extraction code
+├── samples/
+│   ├── packs/                   # Synthetic permit packs for building and testing
+│   ├── holdout/                 # Held-out pack (unseen layout)
+│   ├── replacements/            # Files for the live re-check demo
+│   └── generate_packs.py
+├── data/
+│   ├── raw/                     # Raw Azure results (+ raw_replacements/, raw_holdout/)
+│   └── extracted/               # Handover files the team builds on (+ extracted_replacements/, extracted_holdout/)
+├── docs/
+│   ├── extraction-accuracy.md   # Extraction accuracy report
+│   └── images/                  # Diagrams used in this README
+├── requirements.txt
+├── .env.example
+└── README.md
 ```
 
 Folders for the rule engine, DDA guidance (RAG), the Streamlit interface and the FastAPI backend will be added as they are built.
@@ -135,9 +157,13 @@ git clone https://github.com/Dev-AbrarMulla/Fitout-Preflight.git
 cd Fitout-Preflight
 python -m venv .venv
 .venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+copy .env.example .env
 ```
 
-Azure keys go in a local `.env` file, which is git-ignored and must **never** be committed.
+Then fill in your Azure endpoint and key in `.env`. It is git-ignored and must **never** be committed.
+
+Run all scripts from the repo root. See [`extraction/README.md`](extraction/README.md) for the extraction commands.
 
 ### Regenerating the sample packs (optional)
 
@@ -154,11 +180,12 @@ python samples/generate_packs.py
 
 We measure whether the tool actually helps, not just whether it runs:
 
-- **Extraction accuracy:** extracted fields compared against `ground_truth.json` for every pack
+- **Extraction accuracy:** extracted fields compared against `ground_truth.json` for every pack ([report](docs/extraction-accuracy.md))
 - **Issue recall:** how many planted problems are caught
 - **False flags:** issues raised on documents that were actually fine
 - **Review time:** classmates check labelled packs twice, once by hand with a checklist and once with the app, and we compare the time taken
-- **Unseen layout:** `holdout_unseen_layout` is kept out of development entirely and run once at the end
+- **Unseen layout:** `holdout_unseen_layout` was run once with the final extraction analyzer. Its details were known while building, so it counts as a held-out layout rather than a blind test
+- **Final end-to-end test:** a separate test pack, made by hand by one team member in their own style and not used while building, is run once through the whole system at the end
 
 ---
 
@@ -166,15 +193,17 @@ We measure whether the tool actually helps, not just whether it runs:
 
 | Part | Status |
 |---|---|
-| Proposal and architecture | Done |
+| Proposal and architecture | Done (reviewed by mentor) |
 | Synthetic permit packs and ground truth | Done |
-| Azure resources (Foundry, models) | Waiting on subscription access |
-| Content Understanding analyzer and extraction | Next |
-| Rule engine | Planned |
-| DDA guideline index and cited explanations | Planned |
-| Correction-email agent | Planned |
-| Streamlit interface and FastAPI backend | Planned |
+| Azure resources (Foundry, models) | Done (temporary lab subscription) |
+| Content Understanding analyzer and extraction | Done |
+| Rule engine | In progress |
+| DDA guideline index and cited explanations | In progress |
+| Correction-email agent | In progress |
+| Streamlit interface and FastAPI backend | In progress |
 | Deployment and monitoring | Planned |
+| Verify current DDA requirements | Planned |
+| Final end-to-end test pack | Planned |
 
 ---
 
