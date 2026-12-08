@@ -11,7 +11,7 @@ Review threshold: fields below **0.7** confidence are flagged `needs_review`.
 | Replacement files (`samples/replacements/`) | 3 | **21 / 21 (100%)** | 6 |
 | **Held-out pack, unseen layout** (`samples/holdout/`) | 4 | **28 / 28 (100%)** | 3 |
 
-No wrong values were returned without being flagged (0 silent errors).
+Only one wrong value was ever returned (in the first run, since fixed), and it had **96% confidence**, so the review flag would **not** have caught it. So far the flag has only flagged values that were correct. Its ability to catch real errors is **not yet proven**.
 
 ## Sample packs
 
@@ -21,8 +21,7 @@ Generated 2026-12-08 from `data/extracted/` against each pack's `ground_truth.js
 |---|---|
 | Fields correct | **182 / 182 (100.0%)** |
 | Fields flagged for review | 21 (11.5%) |
-| Wrong values caught by the review flag | 0 |
-| Wrong values NOT flagged (silent errors) | 0 |
+| Wrong values in the final run | 0 (so the flag had nothing to catch) |
 
 ### By field
 
@@ -64,7 +63,9 @@ The Rev D drawing lists three older revisions in its history table, and confiden
 
 ## Held-out pack (unseen layout)
 
-Run **once**, with the final analyzer, after all tuning was finished. The layout uses different fonts and labels ("Lessee", "Premises No.", "Shop No.") and a strip-style title block that was never seen during development.
+Run **once**, with the final analyzer, after all tuning was finished. This is a **held-out layout, not a blind test**: its labels and planted error were known while the analyzer was being built. The team's final end-to-end test should use a new pack made independently.
+
+The layout uses different fonts and labels ("Lessee", "Premises No.", "Shop No.") and a strip-style title block that was never seen during development.
 
 | Document | Correct | Flagged for review |
 |---|---|---|
@@ -76,7 +77,7 @@ Run **once**, with the final analyzer, after all tuning was finished. The layout
 
 ## Known limitations
 
-- **Values are returned as written.** Examples: `Shop No. G-118` vs `G-118`, `Revision C` vs `C`, `Bluepoint Interiors LLC.` with a trailing full stop. The checks must normalise values before comparing.
+- **Values are returned as written** (e.g. `Unit 215`, `Revision C`, a trailing full stop after a company name). `build_handover.py` adds a `normalized` value to every field for comparing, so the checks should use that instead of `value`.
 - **`document_type` confidence is the weakest signal.** It was correct on every document, but confidence was often low (0.26–0.86), especially on the unseen layout.
 - **The date fix is only partly tested.** Every held-out date is 15/11/2026, which cannot be read the wrong way round.
-- **All documents are synthetic.** Real permit packs (handwriting, stamps, poor scans, multi-page drawings) may score lower.
+- **All documents are synthetic.** Real permit packs (Arabic text, handwriting, stamps, poor scans, multi-page drawings) may score lower.
