@@ -1,0 +1,1672 @@
+{
+  "id": "7a5cea21-e861-457d-b699-421ae153d395",
+  "status": "Succeeded",
+  "result": {
+    "analyzerId": "fitoutPermitPackV1",
+    "apiVersion": "2025-11-01",
+    "createdAt": "2026-12-08T16:59:10Z",
+    "stringEncoding": "codePoint",
+    "warnings": [],
+    "contents": [
+      {
+        "path": "input1",
+        "markdown": "# SYNTHETIC SAMPLE - NOT A REAL DOCUMENT\n\n\n![FITTING ROOMS STOCK / BOH SALES FLOOR](figures/1.1)\n\n\nFLOOR PLAN 1:50\n\n\n## REVISION HISTORY\n\nA First issue for landlord review\n\nB Updated per landlord comments\n\nC Issued for permit\n\n\n<table>\n<tr>\n<td>PROJECT</td>\n<td>Retail Fit-Out, Marina Crescent Mall</td>\n</tr>\n<tr>\n<td>CLIENT / TENANT</td>\n<td>Saffron Lane General Trading LLC</td>\n</tr>\n<tr>\n<td>UNIT</td>\n<td>Unit 117</td>\n</tr>\n<tr>\n<td>CONTRACTOR</td>\n<td>Bluepoint Interiors LLC</td>\n</tr>\n<tr>\n<td>DRAWING TITLE</td>\n<td>Proposed Floor Plan</td>\n</tr>\n<tr>\n<td>DRAWING NO.</td>\n<td>A-101</td>\n</tr>\n<tr>\n<td>REV</td>\n<td>D</td>\n</tr>\n<tr>\n<td>DATE</td>\n<td>03/11/2026</td>\n</tr>\n<tr>\n<td>SCALE</td>\n<td>1:50 @ A3</td>\n</tr>\n</table>\n",
+        "fields": {
+          "DocumentType": {
+            "type": "string",
+            "valueString": "drawing",
+            "spans": [
+              {
+                "offset": 245,
+                "length": 7
+              },
+              {
+                "offset": 262,
+                "length": 36
+              },
+              {
+                "offset": 319,
+                "length": 15
+              },
+              {
+                "offset": 344,
+                "length": 32
+              },
+              {
+                "offset": 504,
+                "length": 13
+              },
+              {
+                "offset": 527,
+                "length": 19
+              },
+              {
+                "offset": 567,
+                "length": 11
+              },
+              {
+                "offset": 588,
+                "length": 5
+              }
+            ],
+            "confidence": 0.727,
+            "source": "D(1,11.0804,8.2377,11.5565,8.2430,11.5565,8.3456,11.0804,8.3404);D(1,12.6460,8.2258,14.5506,8.2263,14.5506,8.3602,12.6460,8.3597);D(1,11.0720,8.5845,11.9278,8.5825,11.9281,8.6977,11.0723,8.6997);D(1,12.6372,8.5812,14.4860,8.5724,14.4867,8.7209,12.6379,8.7297);D(1,11.0724,9.6367,11.8803,9.6440,11.8793,9.7552,11.0714,9.7478);D(1,12.6459,9.6444,13.7516,9.6438,13.7517,9.7703,12.6460,9.7709);D(1,11.0712,10.0039,11.7664,9.9967,11.7676,10.1112,11.0724,10.1184);D(1,12.6463,9.9875,12.9802,9.9967,12.9766,10.1273,12.6427,10.1181)"
+          },
+          "UnitNumber": {
+            "type": "string",
+            "valueString": "Unit 117",
+            "spans": [
+              {
+                "offset": 411,
+                "length": 8
+              }
+            ],
+            "confidence": 0.418,
+            "source": "D(1,12.6541,8.9405,13.1147,8.9428,13.1141,9.0596,12.6535,9.0573)"
+          },
+          "TenantName": {
+            "type": "string",
+            "valueString": "Saffron Lane General Trading LLC",
+            "spans": [
+              {
+                "offset": 344,
+                "length": 32
+              }
+            ],
+            "confidence": 0.418,
+            "source": "D(1,12.6372,8.5812,14.4860,8.5724,14.4867,8.7209,12.6379,8.7297)"
+          },
+          "ContractorName": {
+            "type": "string",
+            "valueString": "Bluepoint Interiors LLC",
+            "spans": [
+              {
+                "offset": 460,
+                "length": 23
+              }
+            ],
+            "confidence": 0.418,
+            "source": "D(1,12.6460,9.2847,13.8729,9.2867,13.8727,9.4187,12.6458,9.4166)"
+          },
+          "DrawingNumber": {
+            "type": "string",
+            "valueString": "A-101",
+            "spans": [
+              {
+                "offset": 588,
+                "length": 5
+              }
+            ],
+            "confidence": 0.404,
+            "source": "D(1,12.6463,9.9875,12.9802,9.9967,12.9766,10.1273,12.6427,10.1181)"
+          },
+          "DrawingRevision": {
+            "type": "string",
+            "valueString": "D",
+            "spans": [
+              {
+                "offset": 627,
+                "length": 1
+              }
+            ],
+            "confidence": 0.46,
+            "source": "D(1,12.6622,10.3451,12.7671,10.3405,12.7671,10.4644,12.6622,10.4711)"
+          },
+          "DocumentDate": {
+            "type": "date",
+            "valueDate": "2026-11-03",
+            "spans": [
+              {
+                "offset": 663,
+                "length": 10
+              }
+            ],
+            "confidence": 0.612,
+            "source": "D(1,12.6541,10.7115,13.2674,10.7184,13.2674,10.8446,12.6541,10.8237)"
+          }
+        },
+        "kind": "document",
+        "startPageNumber": 1,
+        "endPageNumber": 1,
+        "unit": "inch",
+        "pages": [
+          {
+            "pageNumber": 1,
+            "angle": 0,
+            "width": 16.5278,
+            "height": 11.6806,
+            "spans": [
+              {
+                "offset": 0,
+                "length": 739
+              }
+            ],
+            "words": [
+              {
+                "content": "SYNTHETIC",
+                "span": {
+                  "offset": 2,
+                  "length": 9
+                },
+                "confidence": 0.995,
+                "source": "D(1,6.787,0.5121,7.5125,0.5108,7.5125,0.6493,6.787,0.6485)"
+              },
+              {
+                "content": "SAMPLE",
+                "span": {
+                  "offset": 12,
+                  "length": 6
+                },
+                "confidence": 0.997,
+                "source": "D(1,7.5565,0.5107,8.0733,0.5101,8.0733,0.6495,7.5565,0.6493)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 19,
+                  "length": 1
+                },
+                "confidence": 0.996,
+                "source": "D(1,8.1058,0.51,8.1568,0.51,8.1568,0.6495,8.1058,0.6495)"
+              },
+              {
+                "content": "NOT",
+                "span": {
+                  "offset": 21,
+                  "length": 3
+                },
+                "confidence": 0.983,
+                "source": "D(1,8.1846,0.51,8.4511,0.5098,8.4511,0.6495,8.1846,0.6495)"
+              },
+              {
+                "content": "A",
+                "span": {
+                  "offset": 25,
+                  "length": 1
+                },
+                "confidence": 0.987,
+                "source": "D(1,8.4743,0.5098,8.5693,0.5097,8.5693,0.6495,8.4743,0.6495)"
+              },
+              {
+                "content": "REAL",
+                "span": {
+                  "offset": 27,
+                  "length": 4
+                },
+                "confidence": 0.975,
+                "source": "D(1,8.6087,0.5097,8.9424,0.5097,8.9424,0.6492,8.6087,0.6495)"
+              },
+              {
+                "content": "DOCUMENT",
+                "span": {
+                  "offset": 32,
+                  "length": 8
+                },
+                "confidence": 0.997,
+                "source": "D(1,8.9795,0.5097,9.7165,0.51,9.7165,0.6483,8.9795,0.6492)"
+              },
+              {
+                "content": "FITTING",
+                "span": {
+                  "offset": 45,
+                  "length": 7
+                },
+                "confidence": 0.996,
+                "source": "D(1,7.8483,3.3052,8.3438,3.3058,8.3438,3.4344,7.8483,3.4335)"
+              },
+              {
+                "content": "ROOMS",
+                "span": {
+                  "offset": 53,
+                  "length": 5
+                },
+                "confidence": 0.998,
+                "source": "D(1,8.3864,3.3059,8.8692,3.3081,8.8692,3.4361,8.3864,3.4346)"
+              },
+              {
+                "content": "STOCK",
+                "span": {
+                  "offset": 59,
+                  "length": 5
+                },
+                "confidence": 0.998,
+                "source": "D(1,7.8442,6.85,8.2933,6.8491,8.2933,6.9746,7.8442,6.9755)"
+              },
+              {
+                "content": "/",
+                "span": {
+                  "offset": 65,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,8.3101,6.8491,8.3667,6.8491,8.3667,6.9746,8.3101,6.9746)"
+              },
+              {
+                "content": "BOH",
+                "span": {
+                  "offset": 67,
+                  "length": 3
+                },
+                "confidence": 0.996,
+                "source": "D(1,8.3919,6.8491,8.6835,6.8503,8.6835,6.9758,8.3919,6.9746)"
+              },
+              {
+                "content": "SALES",
+                "span": {
+                  "offset": 71,
+                  "length": 5
+                },
+                "confidence": 0.994,
+                "source": "D(1,3.1232,7.6307,3.5389,7.6299,3.5389,7.7668,3.1232,7.7676)"
+              },
+              {
+                "content": "FLOOR",
+                "span": {
+                  "offset": 77,
+                  "length": 5
+                },
+                "confidence": 0.997,
+                "source": "D(1,3.5774,7.63,4.027,7.6321,4.027,7.769,3.5774,7.7668)"
+              },
+              {
+                "content": "FLOOR",
+                "span": {
+                  "offset": 99,
+                  "length": 5
+                },
+                "confidence": 0.993,
+                "source": "D(1,1.5525,9.1259,1.994,9.125,1.9952,9.2618,1.5545,9.2581)"
+              },
+              {
+                "content": "PLAN",
+                "span": {
+                  "offset": 105,
+                  "length": 4
+                },
+                "confidence": 0.99,
+                "source": "D(1,2.0327,9.1249,2.3491,9.1248,2.3496,9.2616,2.0339,9.2618)"
+              },
+              {
+                "content": "1",
+                "span": {
+                  "offset": 110,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,2.4287,9.1248,2.4879,9.1249,2.4882,9.2604,2.4292,9.2609)"
+              },
+              {
+                "content": ":",
+                "span": {
+                  "offset": 111,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,2.4947,9.1249,2.5266,9.1249,2.5268,9.2601,2.495,9.2603)"
+              },
+              {
+                "content": "50",
+                "span": {
+                  "offset": 112,
+                  "length": 2
+                },
+                "confidence": 0.999,
+                "source": "D(1,2.5266,9.1249,2.6813,9.125,2.6813,9.2587,2.5268,9.2601)"
+              },
+              {
+                "content": "REVISION",
+                "span": {
+                  "offset": 120,
+                  "length": 8
+                },
+                "confidence": 0.997,
+                "source": "D(1,10.9997,7.0737,11.4664,7.0677,11.4664,7.1749,10.9997,7.1749)"
+              },
+              {
+                "content": "HISTORY",
+                "span": {
+                  "offset": 129,
+                  "length": 7
+                },
+                "confidence": 0.998,
+                "source": "D(1,11.5022,7.0674,11.9439,7.0666,11.9439,7.1749,11.5022,7.1749)"
+              },
+              {
+                "content": "A",
+                "span": {
+                  "offset": 138,
+                  "length": 1
+                },
+                "confidence": 0.938,
+                "source": "D(1,10.9916,7.3875,11.0869,7.3868,11.0869,7.4881,10.9916,7.4871)"
+              },
+              {
+                "content": "First",
+                "span": {
+                  "offset": 140,
+                  "length": 5
+                },
+                "confidence": 0.842,
+                "source": "D(1,11.184,7.386,11.3765,7.3846,11.3765,7.4909,11.184,7.489)"
+              },
+              {
+                "content": "issue",
+                "span": {
+                  "offset": 146,
+                  "length": 5
+                },
+                "confidence": 0.993,
+                "source": "D(1,11.3994,7.3844,11.6254,7.384,11.6254,7.4925,11.3994,7.4912)"
+              },
+              {
+                "content": "for",
+                "span": {
+                  "offset": 152,
+                  "length": 3
+                },
+                "confidence": 0.99,
+                "source": "D(1,11.6483,7.384,11.7754,7.3842,11.7754,7.4931,11.6483,7.4926)"
+              },
+              {
+                "content": "landlord",
+                "span": {
+                  "offset": 156,
+                  "length": 8
+                },
+                "confidence": 0.964,
+                "source": "D(1,11.7966,7.3843,12.1409,7.3864,12.1409,7.4934,11.7966,7.4932)"
+              },
+              {
+                "content": "review",
+                "span": {
+                  "offset": 165,
+                  "length": 6
+                },
+                "confidence": 0.987,
+                "source": "D(1,12.1673,7.3866,12.4604,7.3898,12.4604,7.4926,12.1673,7.4933)"
+              },
+              {
+                "content": "B",
+                "span": {
+                  "offset": 173,
+                  "length": 1
+                },
+                "confidence": 0.949,
+                "source": "D(1,10.9916,7.6197,11.0795,7.6197,11.0795,7.7338,10.9916,7.7338)"
+              },
+              {
+                "content": "Updated",
+                "span": {
+                  "offset": 175,
+                  "length": 7
+                },
+                "confidence": 0.946,
+                "source": "D(1,11.1865,7.6197,11.5515,7.6197,11.5515,7.7338,11.1865,7.7338)"
+              },
+              {
+                "content": "per",
+                "span": {
+                  "offset": 183,
+                  "length": 3
+                },
+                "confidence": 0.993,
+                "source": "D(1,11.5782,7.6197,11.7273,7.6197,11.7273,7.7338,11.5782,7.7338)"
+              },
+              {
+                "content": "landlord",
+                "span": {
+                  "offset": 187,
+                  "length": 8
+                },
+                "confidence": 0.99,
+                "source": "D(1,11.7464,7.6197,12.0904,7.6197,12.0904,7.7338,11.7464,7.7338)"
+              },
+              {
+                "content": "comments",
+                "span": {
+                  "offset": 196,
+                  "length": 8
+                },
+                "confidence": 0.997,
+                "source": "D(1,12.1171,7.6197,12.5814,7.6197,12.5814,7.7338,12.1171,7.7338)"
+              },
+              {
+                "content": "C",
+                "span": {
+                  "offset": 206,
+                  "length": 1
+                },
+                "confidence": 0.979,
+                "source": "D(1,10.9997,7.8479,11.0846,7.8479,11.0846,7.9619,10.9997,7.9619)"
+              },
+              {
+                "content": "Issued",
+                "span": {
+                  "offset": 208,
+                  "length": 6
+                },
+                "confidence": 0.983,
+                "source": "D(1,11.1903,7.8479,11.4715,7.8479,11.4715,7.9619,11.1903,7.9619)"
+              },
+              {
+                "content": "for",
+                "span": {
+                  "offset": 215,
+                  "length": 3
+                },
+                "confidence": 0.998,
+                "source": "D(1,11.4961,7.8479,11.6244,7.8479,11.6244,7.9619,11.4961,7.9619)"
+              },
+              {
+                "content": "permit",
+                "span": {
+                  "offset": 219,
+                  "length": 6
+                },
+                "confidence": 0.998,
+                "source": "D(1,11.6433,7.8479,11.9358,7.8479,11.9358,7.9619,11.6433,7.9619)"
+              },
+              {
+                "content": "PROJECT",
+                "span": {
+                  "offset": 245,
+                  "length": 7
+                },
+                "confidence": 0.996,
+                "source": "D(1,11.0804,8.2377,11.5565,8.243,11.5565,8.3456,11.0804,8.3404)"
+              },
+              {
+                "content": "Retail",
+                "span": {
+                  "offset": 262,
+                  "length": 6
+                },
+                "confidence": 0.995,
+                "source": "D(1,12.646,8.2299,12.9649,8.2279,12.9649,8.3576,12.646,8.3552)"
+              },
+              {
+                "content": "Fit",
+                "span": {
+                  "offset": 269,
+                  "length": 3
+                },
+                "confidence": 0.997,
+                "source": "D(1,13.0031,8.2276,13.1349,8.2268,13.1349,8.3589,13.0031,8.3579)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 272,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,13.137,8.2268,13.1732,8.2266,13.1732,8.3592,13.137,8.3589)"
+              },
+              {
+                "content": "Out",
+                "span": {
+                  "offset": 273,
+                  "length": 3
+                },
+                "confidence": 0.995,
+                "source": "D(1,13.171,8.2266,13.3624,8.226,13.3623,8.3599,13.171,8.3592)"
+              },
+              {
+                "content": ",",
+                "span": {
+                  "offset": 276,
+                  "length": 1
+                },
+                "confidence": 0.995,
+                "source": "D(1,13.3624,8.226,13.3879,8.226,13.3879,8.3599,13.3623,8.3599)"
+              },
+              {
+                "content": "Marina",
+                "span": {
+                  "offset": 278,
+                  "length": 6
+                },
+                "confidence": 0.994,
+                "source": "D(1,13.4261,8.2261,13.7811,8.2265,13.7811,8.3596,13.4261,8.3599)"
+              },
+              {
+                "content": "Crescent",
+                "span": {
+                  "offset": 285,
+                  "length": 8
+                },
+                "confidence": 0.984,
+                "source": "D(1,13.8151,8.2265,14.2976,8.2299,14.2976,8.3561,13.8151,8.3596)"
+              },
+              {
+                "content": "Mall",
+                "span": {
+                  "offset": 294,
+                  "length": 4
+                },
+                "confidence": 0.982,
+                "source": "D(1,14.3231,8.2301,14.5506,8.2321,14.5506,8.3538,14.3231,8.3559)"
+              },
+              {
+                "content": "CLIENT",
+                "span": {
+                  "offset": 319,
+                  "length": 6
+                },
+                "confidence": 0.99,
+                "source": "D(1,11.0723,8.5883,11.4351,8.5838,11.4351,8.6977,11.0723,8.6977)"
+              },
+              {
+                "content": "/",
+                "span": {
+                  "offset": 326,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,11.4542,8.5837,11.4962,8.5835,11.4962,8.6977,11.4542,8.6977)"
+              },
+              {
+                "content": "TENANT",
+                "span": {
+                  "offset": 328,
+                  "length": 6
+                },
+                "confidence": 0.99,
+                "source": "D(1,11.5115,8.5835,11.9278,8.5845,11.9278,8.6977,11.5115,8.6977)"
+              },
+              {
+                "content": "Saffron",
+                "span": {
+                  "offset": 344,
+                  "length": 7
+                },
+                "confidence": 0.996,
+                "source": "D(1,12.6379,8.5829,13.0434,8.5837,13.0434,8.7244,12.6379,8.7209)"
+              },
+              {
+                "content": "Lane",
+                "span": {
+                  "offset": 352,
+                  "length": 4
+                },
+                "confidence": 0.997,
+                "source": "D(1,13.0835,8.5838,13.3404,8.5837,13.3404,8.7259,13.0835,8.7247)"
+              },
+              {
+                "content": "General",
+                "span": {
+                  "offset": 357,
+                  "length": 7
+                },
+                "confidence": 0.997,
+                "source": "D(1,13.3711,8.5835,13.793,8.5811,13.793,8.7242,13.3711,8.7258)"
+              },
+              {
+                "content": "Trading",
+                "span": {
+                  "offset": 365,
+                  "length": 7
+                },
+                "confidence": 0.985,
+                "source": "D(1,13.8213,8.5809,14.2244,8.5759,14.2244,8.7183,13.8213,8.7241)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 373,
+                  "length": 3
+                },
+                "confidence": 0.995,
+                "source": "D(1,14.2621,8.5754,14.486,8.5724,14.486,8.7141,14.2621,8.7177)"
+              },
+              {
+                "content": "UNIT",
+                "span": {
+                  "offset": 397,
+                  "length": 4
+                },
+                "confidence": 0.997,
+                "source": "D(1,11.0804,8.9486,11.3306,8.9486,11.3306,9.0513,11.0804,9.0513)"
+              },
+              {
+                "content": "Unit",
+                "span": {
+                  "offset": 411,
+                  "length": 4
+                },
+                "confidence": 0.985,
+                "source": "D(1,12.6541,8.9426,12.8783,8.9441,12.8783,9.058,12.6541,9.0573)"
+              },
+              {
+                "content": "117",
+                "span": {
+                  "offset": 416,
+                  "length": 3
+                },
+                "confidence": 0.994,
+                "source": "D(1,12.9071,8.9442,13.1141,8.9428,13.1141,9.0595,12.9071,9.0581)"
+              },
+              {
+                "content": "CONTRACTOR",
+                "span": {
+                  "offset": 440,
+                  "length": 10
+                },
+                "confidence": 0.998,
+                "source": "D(1,11.0723,9.2952,11.7906,9.2907,11.7906,9.405,11.0723,9.4005)"
+              },
+              {
+                "content": "Bluepoint",
+                "span": {
+                  "offset": 460,
+                  "length": 9
+                },
+                "confidence": 0.997,
+                "source": "D(1,12.646,9.2901,13.1593,9.2856,13.1593,9.416,12.646,9.4166)"
+              },
+              {
+                "content": "Interiors",
+                "span": {
+                  "offset": 470,
+                  "length": 9
+                },
+                "confidence": 0.994,
+                "source": "D(1,13.1912,9.2856,13.6086,9.2873,13.6086,9.4156,13.1912,9.4159)"
+              },
+              {
+                "content": "LLC",
+                "span": {
+                  "offset": 480,
+                  "length": 3
+                },
+                "confidence": 0.997,
+                "source": "D(1,13.6491,9.2878,13.8727,9.2904,13.8727,9.4155,13.6491,9.4156)"
+              },
+              {
+                "content": "DRAWING",
+                "span": {
+                  "offset": 504,
+                  "length": 7
+                },
+                "confidence": 0.998,
+                "source": "D(1,11.0723,9.644,11.5558,9.6463,11.5558,9.7522,11.0723,9.7457)"
+              },
+              {
+                "content": "TITLE",
+                "span": {
+                  "offset": 512,
+                  "length": 5
+                },
+                "confidence": 0.998,
+                "source": "D(1,11.5837,9.6463,11.8793,9.644,11.8793,9.7537,11.5836,9.7525)"
+              },
+              {
+                "content": "Proposed",
+                "span": {
+                  "offset": 527,
+                  "length": 8
+                },
+                "confidence": 0.996,
+                "source": "D(1,12.646,9.6444,13.1611,9.6444,13.1611,9.7706,12.646,9.7695)"
+              },
+              {
+                "content": "Floor",
+                "span": {
+                  "offset": 536,
+                  "length": 5
+                },
+                "confidence": 0.996,
+                "source": "D(1,13.203,9.6444,13.4794,9.6444,13.4794,9.7703,13.203,9.7706)"
+              },
+              {
+                "content": "Plan",
+                "span": {
+                  "offset": 542,
+                  "length": 4
+                },
+                "confidence": 0.992,
+                "source": "D(1,13.5045,9.6444,13.7516,9.6444,13.7516,9.7695,13.5045,9.7703)"
+              },
+              {
+                "content": "DRAWING",
+                "span": {
+                  "offset": 567,
+                  "length": 7
+                },
+                "confidence": 0.998,
+                "source": "D(1,11.0723,10.0046,11.5567,9.9997,11.5567,10.1127,11.0723,10.1074)"
+              },
+              {
+                "content": "NO",
+                "span": {
+                  "offset": 575,
+                  "length": 2
+                },
+                "confidence": 0.999,
+                "source": "D(1,11.5874,9.9993,11.7338,9.9972,11.7338,10.1115,11.5874,10.1125)"
+              },
+              {
+                "content": ".",
+                "span": {
+                  "offset": 577,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,11.7374,9.9971,11.7664,9.9967,11.7664,10.1112,11.7374,10.1114)"
+              },
+              {
+                "content": "A",
+                "span": {
+                  "offset": 588,
+                  "length": 1
+                },
+                "confidence": 0.925,
+                "source": "D(1,12.646,9.9974,12.7411,10,12.741,10.1206,12.646,10.1138)"
+              },
+              {
+                "content": "-",
+                "span": {
+                  "offset": 589,
+                  "length": 1
+                },
+                "confidence": 0.998,
+                "source": "D(1,12.7308,9.9997,12.7763,10.0003,12.7762,10.1218,12.7307,10.1199)"
+              },
+              {
+                "content": "101",
+                "span": {
+                  "offset": 590,
+                  "length": 3
+                },
+                "confidence": 0.997,
+                "source": "D(1,12.7804,10.0003,12.9769,9.9966,12.9769,10.1157,12.7803,10.1219)"
+              },
+              {
+                "content": "REV",
+                "span": {
+                  "offset": 614,
+                  "length": 3
+                },
+                "confidence": 0.996,
+                "source": "D(1,11.0804,10.3618,11.3064,10.357,11.3064,10.4596,11.0804,10.4645)"
+              },
+              {
+                "content": "D",
+                "span": {
+                  "offset": 627,
+                  "length": 1
+                },
+                "confidence": 0.992,
+                "source": "D(1,12.6622,10.3451,12.7671,10.3405,12.7671,10.4644,12.6622,10.4711)"
+              },
+              {
+                "content": "DATE",
+                "span": {
+                  "offset": 649,
+                  "length": 4
+                },
+                "confidence": 0.997,
+                "source": "D(1,11.0804,10.7167,11.3709,10.7167,11.3709,10.8193,11.0804,10.8193)"
+              },
+              {
+                "content": "03/11/2026",
+                "span": {
+                  "offset": 663,
+                  "length": 10
+                },
+                "confidence": 0.965,
+                "source": "D(1,12.6541,10.7115,13.2674,10.7184,13.2674,10.8446,12.6541,10.8237)"
+              },
+              {
+                "content": "SCALE",
+                "span": {
+                  "offset": 694,
+                  "length": 5
+                },
+                "confidence": 0.997,
+                "source": "D(1,11.0723,11.0703,11.4355,11.0703,11.4355,11.173,11.0723,11.173)"
+              },
+              {
+                "content": "1",
+                "span": {
+                  "offset": 709,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,12.6622,11.0692,12.7136,11.0681,12.7136,11.198,12.6622,11.1969)"
+              },
+              {
+                "content": ":",
+                "span": {
+                  "offset": 710,
+                  "length": 1
+                },
+                "confidence": 0.999,
+                "source": "D(1,12.7248,11.0678,12.7584,11.0671,12.7584,11.199,12.7248,11.1982)"
+              },
+              {
+                "content": "50",
+                "span": {
+                  "offset": 711,
+                  "length": 2
+                },
+                "confidence": 0.995,
+                "source": "D(1,12.7539,11.0672,12.8904,11.0648,12.8904,11.2012,12.7539,11.1989)"
+              },
+              {
+                "content": "@",
+                "span": {
+                  "offset": 714,
+                  "length": 1
+                },
+                "confidence": 0.996,
+                "source": "D(1,12.9218,11.0646,13.0404,11.0639,13.0404,11.2022,12.9218,11.2014)"
+              },
+              {
+                "content": "A3",
+                "span": {
+                  "offset": 716,
+                  "length": 2
+                },
+                "confidence": 0.983,
+                "source": "D(1,13.0673,11.0641,13.2351,11.0655,13.2351,11.2005,13.0673,11.202)"
+              }
+            ],
+            "lines": [
+              {
+                "content": "SYNTHETIC SAMPLE - NOT A REAL DOCUMENT",
+                "source": "D(1,6.787,0.5097,9.7165,0.5095,9.7165,0.6494,6.787,0.6496)",
+                "span": {
+                  "offset": 2,
+                  "length": 38
+                }
+              },
+              {
+                "content": "FITTING ROOMS",
+                "source": "D(1,7.8483,3.3045,8.8692,3.3071,8.8692,3.4361,7.848,3.4335)",
+                "span": {
+                  "offset": 45,
+                  "length": 13
+                }
+              },
+              {
+                "content": "STOCK / BOH",
+                "source": "D(1,7.8442,6.8489,8.6835,6.8492,8.6835,6.9758,7.8442,6.9755)",
+                "span": {
+                  "offset": 59,
+                  "length": 11
+                }
+              },
+              {
+                "content": "SALES FLOOR",
+                "source": "D(1,3.1232,7.6292,4.027,7.6307,4.027,7.769,3.1232,7.7676)",
+                "span": {
+                  "offset": 71,
+                  "length": 11
+                }
+              },
+              {
+                "content": "FLOOR PLAN 1:50",
+                "source": "D(1,1.5525,9.1247,2.6813,9.1247,2.6813,9.2619,1.5525,9.2619)",
+                "span": {
+                  "offset": 99,
+                  "length": 15
+                }
+              },
+              {
+                "content": "REVISION HISTORY",
+                "source": "D(1,10.9997,7.0665,11.9439,7.0665,11.9439,7.1749,10.9997,7.1749)",
+                "span": {
+                  "offset": 120,
+                  "length": 16
+                }
+              },
+              {
+                "content": "A First issue for landlord review",
+                "source": "D(1,10.9916,7.383,12.4604,7.3853,12.4604,7.4946,10.9916,7.4923)",
+                "span": {
+                  "offset": 138,
+                  "length": 33
+                }
+              },
+              {
+                "content": "B Updated per landlord comments",
+                "source": "D(1,10.9916,7.6197,12.5814,7.6197,12.5814,7.7338,10.9916,7.7338)",
+                "span": {
+                  "offset": 173,
+                  "length": 31
+                }
+              },
+              {
+                "content": "C Issued for permit",
+                "source": "D(1,10.9997,7.8479,11.9358,7.8479,11.9358,7.9619,10.9997,7.9619)",
+                "span": {
+                  "offset": 206,
+                  "length": 19
+                }
+              },
+              {
+                "content": "PROJECT",
+                "source": "D(1,11.0804,8.2365,11.5565,8.2418,11.5565,8.3456,11.0804,8.3404)",
+                "span": {
+                  "offset": 245,
+                  "length": 7
+                }
+              },
+              {
+                "content": "Retail Fit-Out, Marina Crescent Mall",
+                "source": "D(1,12.646,8.2259,14.5506,8.2259,14.5506,8.36,12.646,8.36)",
+                "span": {
+                  "offset": 262,
+                  "length": 36
+                }
+              },
+              {
+                "content": "CLIENT / TENANT",
+                "source": "D(1,11.0723,8.5829,11.9278,8.5829,11.9278,8.6977,11.0723,8.6977)",
+                "span": {
+                  "offset": 319,
+                  "length": 15
+                }
+              },
+              {
+                "content": "Saffron Lane General Trading LLC",
+                "source": "D(1,12.6379,8.583,14.486,8.5724,14.486,8.7204,12.638,8.731)",
+                "span": {
+                  "offset": 344,
+                  "length": 32
+                }
+              },
+              {
+                "content": "UNIT",
+                "source": "D(1,11.0804,8.9486,11.3306,8.9486,11.3306,9.0513,11.0804,9.0513)",
+                "span": {
+                  "offset": 397,
+                  "length": 4
+                }
+              },
+              {
+                "content": "Unit 117",
+                "source": "D(1,12.6541,8.9426,13.1141,8.9428,13.1141,9.0595,12.6541,9.0593)",
+                "span": {
+                  "offset": 411,
+                  "length": 8
+                }
+              },
+              {
+                "content": "CONTRACTOR",
+                "source": "D(1,11.0723,9.2907,11.7906,9.2907,11.7906,9.405,11.0723,9.405)",
+                "span": {
+                  "offset": 440,
+                  "length": 10
+                }
+              },
+              {
+                "content": "Bluepoint Interiors LLC",
+                "source": "D(1,12.646,9.2859,13.8727,9.2848,13.8727,9.4155,12.646,9.4166)",
+                "span": {
+                  "offset": 460,
+                  "length": 23
+                }
+              },
+              {
+                "content": "DRAWING TITLE",
+                "source": "D(1,11.0723,9.644,11.8793,9.644,11.8793,9.7537,11.0723,9.7537)",
+                "span": {
+                  "offset": 504,
+                  "length": 13
+                }
+              },
+              {
+                "content": "Proposed Floor Plan",
+                "source": "D(1,12.646,9.6444,13.7516,9.6444,13.7516,9.7706,12.646,9.7706)",
+                "span": {
+                  "offset": 527,
+                  "length": 19
+                }
+              },
+              {
+                "content": "DRAWING NO.",
+                "source": "D(1,11.0723,10.0015,11.7664,9.9967,11.7664,10.1112,11.0724,10.1145)",
+                "span": {
+                  "offset": 567,
+                  "length": 11
+                }
+              },
+              {
+                "content": "A-101",
+                "source": "D(1,12.646,9.9974,12.9769,9.9966,12.9769,10.1221,12.646,10.1226)",
+                "span": {
+                  "offset": 588,
+                  "length": 5
+                }
+              },
+              {
+                "content": "REV",
+                "source": "D(1,11.0804,10.3619,11.3064,10.357,11.3064,10.4616,11.0804,10.4665)",
+                "span": {
+                  "offset": 614,
+                  "length": 3
+                }
+              },
+              {
+                "content": "D",
+                "source": "D(1,12.6622,10.3405,12.7671,10.3405,12.7671,10.4718,12.6622,10.4718)",
+                "span": {
+                  "offset": 627,
+                  "length": 1
+                }
+              },
+              {
+                "content": "DATE",
+                "source": "D(1,11.0804,10.7167,11.3709,10.7167,11.3709,10.8193,11.0804,10.8193)",
+                "span": {
+                  "offset": 649,
+                  "length": 4
+                }
+              },
+              {
+                "content": "03/11/2026",
+                "source": "D(1,12.6544,10.7038,13.2674,10.7185,13.2674,10.8446,12.6541,10.827)",
+                "span": {
+                  "offset": 663,
+                  "length": 10
+                }
+              },
+              {
+                "content": "SCALE",
+                "source": "D(1,11.0723,11.0703,11.4355,11.0703,11.4355,11.173,11.0723,11.173)",
+                "span": {
+                  "offset": 694,
+                  "length": 5
+                }
+              },
+              {
+                "content": "1:50 @ A3",
+                "source": "D(1,12.6622,11.0639,13.2351,11.0639,13.2351,11.2022,12.6622,11.2022)",
+                "span": {
+                  "offset": 709,
+                  "length": 9
+                }
+              }
+            ]
+          }
+        ],
+        "paragraphs": [
+          {
+            "role": "title",
+            "content": "SYNTHETIC SAMPLE - NOT A REAL DOCUMENT",
+            "source": "D(1,6.787,0.5097,9.7165,0.5095,9.7165,0.6494,6.787,0.6496)",
+            "span": {
+              "offset": 0,
+              "length": 40
+            }
+          },
+          {
+            "content": "FITTING ROOMS",
+            "source": "D(1,7.8483,3.3045,8.8695,3.3071,8.8692,3.4361,7.848,3.4335)",
+            "span": {
+              "offset": 45,
+              "length": 13
+            }
+          },
+          {
+            "content": "STOCK / BOH",
+            "source": "D(1,7.8442,6.8489,8.6836,6.8492,8.6835,6.9758,7.8442,6.9755)",
+            "span": {
+              "offset": 59,
+              "length": 11
+            }
+          },
+          {
+            "content": "SALES FLOOR",
+            "source": "D(1,3.1232,7.6292,4.0273,7.6307,4.027,7.769,3.1229,7.7676)",
+            "span": {
+              "offset": 71,
+              "length": 11
+            }
+          },
+          {
+            "content": "FLOOR PLAN 1:50",
+            "source": "D(1,1.5525,9.1247,2.6813,9.1247,2.6813,9.2619,1.5525,9.2619)",
+            "span": {
+              "offset": 99,
+              "length": 15
+            }
+          },
+          {
+            "role": "sectionHeading",
+            "content": "REVISION HISTORY",
+            "source": "D(1,10.9997,7.0665,11.9439,7.0665,11.9439,7.1749,10.9997,7.1749)",
+            "span": {
+              "offset": 117,
+              "length": 19
+            }
+          },
+          {
+            "content": "A First issue for landlord review",
+            "source": "D(1,10.9916,7.383,12.4606,7.3853,12.4604,7.4946,10.9915,7.4923)",
+            "span": {
+              "offset": 138,
+              "length": 33
+            }
+          },
+          {
+            "content": "B Updated per landlord comments",
+            "source": "D(1,10.9916,7.6197,12.5814,7.6197,12.5814,7.7338,10.9916,7.7338)",
+            "span": {
+              "offset": 173,
+              "length": 31
+            }
+          },
+          {
+            "content": "C Issued for permit",
+            "source": "D(1,10.9997,7.8479,11.9358,7.8479,11.9358,7.9619,10.9997,7.9619)",
+            "span": {
+              "offset": 206,
+              "length": 19
+            }
+          },
+          {
+            "content": "PROJECT",
+            "source": "D(1,11.0804,8.2377,11.5577,8.243,11.5565,8.3456,11.0793,8.3404)",
+            "span": {
+              "offset": 245,
+              "length": 7
+            }
+          },
+          {
+            "content": "Retail Fit-Out, Marina Crescent Mall",
+            "source": "D(1,12.646,8.2257,14.5506,8.2266,14.5506,8.3605,12.6459,8.3596)",
+            "span": {
+              "offset": 262,
+              "length": 36
+            }
+          },
+          {
+            "content": "CLIENT / TENANT",
+            "source": "D(1,11.0721,8.5844,11.9278,8.5825,11.928,8.6977,11.0723,8.6996)",
+            "span": {
+              "offset": 319,
+              "length": 15
+            }
+          },
+          {
+            "content": "Saffron Lane General Trading LLC",
+            "source": "D(1,12.6373,8.5811,14.486,8.5724,14.4867,8.721,12.638,8.7297)",
+            "span": {
+              "offset": 344,
+              "length": 32
+            }
+          },
+          {
+            "content": "UNIT",
+            "source": "D(1,11.0804,8.9486,11.3306,8.9486,11.3306,9.0513,11.0804,9.0513)",
+            "span": {
+              "offset": 397,
+              "length": 4
+            }
+          },
+          {
+            "content": "Unit 117",
+            "source": "D(1,12.6541,8.9405,13.1147,8.9428,13.1141,9.0596,12.6535,9.0572)",
+            "span": {
+              "offset": 411,
+              "length": 8
+            }
+          },
+          {
+            "content": "CONTRACTOR",
+            "source": "D(1,11.0723,9.2907,11.7906,9.2907,11.7906,9.405,11.0723,9.405)",
+            "span": {
+              "offset": 440,
+              "length": 10
+            }
+          },
+          {
+            "content": "Bluepoint Interiors LLC",
+            "source": "D(1,12.646,9.2847,13.8729,9.2867,13.8727,9.4186,12.6458,9.4166)",
+            "span": {
+              "offset": 460,
+              "length": 23
+            }
+          },
+          {
+            "content": "DRAWING TITLE",
+            "source": "D(1,11.0724,9.6366,11.8803,9.644,11.8793,9.7552,11.0714,9.7478)",
+            "span": {
+              "offset": 504,
+              "length": 13
+            }
+          },
+          {
+            "content": "Proposed Floor Plan",
+            "source": "D(1,12.6459,9.6444,13.7516,9.6439,13.7517,9.7703,12.646,9.7709)",
+            "span": {
+              "offset": 527,
+              "length": 19
+            }
+          },
+          {
+            "content": "DRAWING NO.",
+            "source": "D(1,11.0712,10.0042,11.7664,9.9967,11.7676,10.1112,11.0724,10.1187)",
+            "span": {
+              "offset": 567,
+              "length": 11
+            }
+          },
+          {
+            "content": "A-101",
+            "source": "D(1,12.6463,9.9872,12.9803,9.9967,12.9766,10.1275,12.6426,10.118)",
+            "span": {
+              "offset": 588,
+              "length": 5
+            }
+          },
+          {
+            "content": "REV",
+            "source": "D(1,11.0782,10.3619,11.3064,10.357,11.3086,10.4596,11.0804,10.4645)",
+            "span": {
+              "offset": 614,
+              "length": 3
+            }
+          },
+          {
+            "content": "D",
+            "source": "D(1,12.6554,10.3455,12.767,10.3395,12.7738,10.4651,12.6622,10.4711)",
+            "span": {
+              "offset": 627,
+              "length": 1
+            }
+          },
+          {
+            "content": "DATE",
+            "source": "D(1,11.0804,10.7167,11.3709,10.7167,11.3709,10.8193,11.0804,10.8193)",
+            "span": {
+              "offset": 649,
+              "length": 4
+            }
+          },
+          {
+            "content": "03/11/2026",
+            "source": "D(1,12.6542,10.7045,13.2703,10.7185,13.2674,10.8446,12.6514,10.8306)",
+            "span": {
+              "offset": 663,
+              "length": 10
+            }
+          },
+          {
+            "content": "SCALE",
+            "source": "D(1,11.0723,11.0703,11.4355,11.0703,11.4355,11.173,11.0723,11.173)",
+            "span": {
+              "offset": 694,
+              "length": 5
+            }
+          },
+          {
+            "content": "1:50 @ A3",
+            "source": "D(1,12.6622,11.0639,13.2351,11.0639,13.2351,11.2022,12.6622,11.2022)",
+            "span": {
+              "offset": 709,
+              "length": 9
+            }
+          }
+        ],
+        "sections": [
+          {
+            "span": {
+              "offset": 0,
+              "length": 738
+            },
+            "elements": [
+              "/paragraphs/0",
+              "/figures/0",
+              "/paragraphs/4",
+              "/sections/1"
+            ]
+          },
+          {
+            "span": {
+              "offset": 117,
+              "length": 621
+            },
+            "elements": [
+              "/paragraphs/5",
+              "/paragraphs/6",
+              "/paragraphs/7",
+              "/paragraphs/8",
+              "/tables/0"
+            ]
+          }
+        ],
+        "tables": [
+          {
+            "rowCount": 9,
+            "columnCount": 2,
+            "cells": [
+              {
+                "kind": "rowHeader",
+                "rowIndex": 0,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "PROJECT",
+                "source": "D(1,11.0055,8.0999,12.5867,8.1004,12.5848,8.4516,11.0051,8.451)",
+                "span": {
+                  "offset": 245,
+                  "length": 7
+                },
+                "elements": [
+                  "/paragraphs/9"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 0,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Retail Fit-Out, Marina Crescent Mall",
+                "source": "D(1,12.5867,8.1004,16.1297,8.1002,16.1293,8.4516,12.5848,8.4516)",
+                "span": {
+                  "offset": 262,
+                  "length": 36
+                },
+                "elements": [
+                  "/paragraphs/10"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 1,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "CLIENT / TENANT",
+                "source": "D(1,11.0051,8.451,12.5848,8.4516,12.5849,8.8041,11.0051,8.8038)",
+                "span": {
+                  "offset": 319,
+                  "length": 15
+                },
+                "elements": [
+                  "/paragraphs/11"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 1,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Saffron Lane General Trading LLC",
+                "source": "D(1,12.5848,8.4516,16.1293,8.4516,16.1295,8.8044,12.5849,8.8041)",
+                "span": {
+                  "offset": 344,
+                  "length": 32
+                },
+                "elements": [
+                  "/paragraphs/12"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 2,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "UNIT",
+                "source": "D(1,11.0051,8.8038,12.5849,8.8041,12.5845,9.1567,11.005,9.1562)",
+                "span": {
+                  "offset": 397,
+                  "length": 4
+                },
+                "elements": [
+                  "/paragraphs/13"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 2,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Unit 117",
+                "source": "D(1,12.5849,8.8041,16.1295,8.8044,16.1297,9.1568,12.5845,9.1567)",
+                "span": {
+                  "offset": 411,
+                  "length": 8
+                },
+                "elements": [
+                  "/paragraphs/14"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 3,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "CONTRACTOR",
+                "source": "D(1,11.005,9.1562,12.5845,9.1567,12.5844,9.5137,11.0043,9.5133)",
+                "span": {
+                  "offset": 440,
+                  "length": 10
+                },
+                "elements": [
+                  "/paragraphs/15"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 3,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Bluepoint Interiors LLC",
+                "source": "D(1,12.5845,9.1567,16.1297,9.1568,16.1298,9.5135,12.5844,9.5137)",
+                "span": {
+                  "offset": 460,
+                  "length": 23
+                },
+                "elements": [
+                  "/paragraphs/16"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 4,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "DRAWING TITLE",
+                "source": "D(1,11.0043,9.5133,12.5844,9.5137,12.584,9.8673,11.0046,9.867)",
+                "span": {
+                  "offset": 504,
+                  "length": 13
+                },
+                "elements": [
+                  "/paragraphs/17"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 4,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "Proposed Floor Plan",
+                "source": "D(1,12.5844,9.5137,16.1298,9.5135,16.1301,9.8674,12.584,9.8673)",
+                "span": {
+                  "offset": 527,
+                  "length": 19
+                },
+                "elements": [
+                  "/paragraphs/18"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 5,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "DRAWING NO.",
+                "source": "D(1,11.0046,9.867,12.584,9.8673,12.5841,10.2245,11.0041,10.224)",
+                "span": {
+                  "offset": 567,
+                  "length": 11
+                },
+                "elements": [
+                  "/paragraphs/19"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 5,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "A-101",
+                "source": "D(1,12.584,9.8673,16.1301,9.8674,16.13,10.2245,12.5841,10.2245)",
+                "span": {
+                  "offset": 588,
+                  "length": 5
+                },
+                "elements": [
+                  "/paragraphs/20"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 6,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "REV",
+                "source": "D(1,11.0041,10.224,12.5841,10.2245,12.5837,10.5761,11.0043,10.5754)",
+                "span": {
+                  "offset": 614,
+                  "length": 3
+                },
+                "elements": [
+                  "/paragraphs/21"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 6,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "D",
+                "source": "D(1,12.5841,10.2245,16.13,10.2245,16.1301,10.5763,12.5837,10.5761)",
+                "span": {
+                  "offset": 627,
+                  "length": 1
+                },
+                "elements": [
+                  "/paragraphs/22"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 7,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "DATE",
+                "source": "D(1,11.0043,10.5754,12.5837,10.5761,12.5842,10.9265,11.0044,10.9257)",
+                "span": {
+                  "offset": 649,
+                  "length": 4
+                },
+                "elements": [
+                  "/paragraphs/23"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 7,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "03/11/2026",
+                "source": "D(1,12.5837,10.5761,16.1301,10.5763,16.1314,10.9271,12.5842,10.9265)",
+                "span": {
+                  "offset": 663,
+                  "length": 10
+                },
+                "elements": [
+                  "/paragraphs/24"
+                ]
+              },
+              {
+                "kind": "rowHeader",
+                "rowIndex": 8,
+                "columnIndex": 0,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "SCALE",
+                "source": "D(1,11.0044,10.9257,12.5842,10.9265,12.584,11.2814,11.0028,11.2802)",
+                "span": {
+                  "offset": 694,
+                  "length": 5
+                },
+                "elements": [
+                  "/paragraphs/25"
+                ]
+              },
+              {
+                "kind": "content",
+                "rowIndex": 8,
+                "columnIndex": 1,
+                "rowSpan": 1,
+                "columnSpan": 1,
+                "content": "1:50 @ A3",
+                "source": "D(1,12.5842,10.9265,16.1314,10.9271,16.1315,11.2817,12.584,11.2814)",
+                "span": {
+                  "offset": 709,
+                  "length": 9
+                },
+                "elements": [
+                  "/paragraphs/26"
+                ]
+              }
+            ],
+            "source": "D(1,11.0078,8.0874,16.1243,8.0874,16.1243,11.2528,10.9593,11.2642)",
+            "span": {
+              "offset": 228,
+              "length": 510
+            }
+          }
+        ],
+        "figures": [
+          {
+            "source": "D(1,1.5182,2.1844,10.6285,2.1801,10.6042,8.9201,1.5243,8.9201)",
+            "span": {
+              "offset": 43,
+              "length": 53
+            },
+            "elements": [
+              "/paragraphs/1",
+              "/paragraphs/2",
+              "/paragraphs/3"
+            ],
+            "id": "1.1"
+          }
+        ],
+        "analyzerId": "fitoutPermitPackV1",
+        "mimeType": "application/pdf"
+      }
+    ]
+  },
+  "usage": {
+    "documentPagesStandard": 1,
+    "contextualizationTokens": 1000,
+    "tokens": {
+      "gpt-5-mini-input": 4021,
+      "gpt-5-mini-cached-input": 3712,
+      "gpt-5-mini-output": 190
+    }
+  }
+}

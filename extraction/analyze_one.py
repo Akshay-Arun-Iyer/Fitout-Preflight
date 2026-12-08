@@ -35,8 +35,15 @@ while True:
         break
     time.sleep(3)
 
-# 3. Save the full result, so we keep it after the lab ends
-out_file = Path("data/raw") / pdf_path.parent.name / f"{pdf_path.stem}.json"
+# Keep replacement and holdout results apart from the main packs
+parts = pdf_path.resolve().parts
+if "replacements" in parts:
+    base = Path("data/raw_replacements")
+elif "holdout" in parts:
+    base = Path("data/raw_holdout")
+else:
+    base = Path("data/raw")
+out_file = base / pdf_path.parent.name / f"{pdf_path.stem}.json"
 out_file.parent.mkdir(parents=True, exist_ok=True)
 out_file.write_text(json.dumps(result, indent=2), encoding="utf-8")
 print("Saved full result to", out_file)
