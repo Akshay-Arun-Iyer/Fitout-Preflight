@@ -1,9 +1,21 @@
 # Extraction accuracy
 
-Generated 2026-12-08 from `data/extracted/` against each pack's `ground_truth.json`.
-The held-out pack (`samples/holdout/`) is not included.
+Model: `gpt-5-mini` (analyzer `fitoutPermitPackV1`, Azure AI Content Understanding, API 2025-11-01).
+Review threshold: fields below **0.7** confidence are flagged `needs_review`.
 
 ## Summary
+
+| Test set | Documents | Fields correct | Flagged for review |
+|---|---|---|---|
+| Sample packs (`samples/packs/`, 7 packs) | 26 | **182 / 182 (100%)** | 21 (11.5%) |
+| Replacement files (`samples/replacements/`) | 3 | **21 / 21 (100%)** | 6 |
+| **Held-out pack, unseen layout** (`samples/holdout/`) | 4 | **28 / 28 (100%)** | 3 |
+
+No wrong values were returned without being flagged (0 silent errors).
+
+## Sample packs
+
+Generated 2026-12-08 from `data/extracted/` against each pack's `ground_truth.json`.
 
 | Measure | Result |
 |---|---|
@@ -12,7 +24,7 @@ The held-out pack (`samples/holdout/`) is not included.
 | Wrong values caught by the review flag | 0 |
 | Wrong values NOT flagged (silent errors) | 0 |
 
-## By field
+### By field
 
 | Field | Correct |
 |---|---|
@@ -24,7 +36,7 @@ The held-out pack (`samples/holdout/`) is not included.
 | `drawing_number` | 26 / 26 |
 | `drawing_revision` | 26 / 26 |
 
-## By pack
+### By pack
 
 | Pack | Correct |
 |---|---|
@@ -36,6 +48,35 @@ The held-out pack (`samples/holdout/`) is not included.
 | `pack_06_scanned_contractor_mismatch` | 28 / 28 |
 | `pack_07_demo_three_issues` | 21 / 21 |
 
-## Mistakes
+### What changed between runs
 
-None.
+The first run scored **181 / 182 (99.5%)**. The drawing in `pack_04_old_revision` shows the date `09/11/2026`, which was read as 11 September instead of 9 November, with 96% confidence. Adding "dates use the UAE day/month/year format" to the `DocumentDate` field description fixed it. This also shows that high confidence does not guarantee a correct value.
+
+## Replacement files (live re-check demo)
+
+| File | Key result | Correct | Flagged |
+|---|---|---|---|
+| `pack_02_unit_mismatch/noc.pdf` (corrected NOC) | Unit 204 | 7 / 7 | 0 |
+| `pack_04_old_revision/drawing_A-101.pdf` (reissued) | Rev C | 7 / 7 | 0 |
+| `pack_01_clean/drawing_A-101.pdf` (wrong tenant, Rev D) | Saffron Lane General Trading LLC, Rev D | 7 / 7 | 6 |
+
+The Rev D drawing lists three older revisions in its history table, and confidence dropped to 0.40–0.61 on most fields. Every value was still correct, and the review flag sends it to the coordinator.
+
+## Held-out pack (unseen layout)
+
+Run **once**, with the final analyzer, after all tuning was finished. The layout uses different fonts and labels ("Lessee", "Premises No.", "Shop No.") and a strip-style title block that was never seen during development.
+
+| Document | Correct | Flagged for review |
+|---|---|---|
+| Appointment letter | 7 / 7 | `document_type` (0.38) |
+| Drawing | 7 / 7 | `document_type` (0.26) |
+| Ejari | 7 / 7 | none |
+| NOC (planted unit G-181) | 7 / 7 | `document_type` (0.58) |
+| **Total** | **28 / 28 (100%)** | **3** |
+
+## Known limitations
+
+- **Values are returned as written.** Examples: `Shop No. G-118` vs `G-118`, `Revision C` vs `C`, `Bluepoint Interiors LLC.` with a trailing full stop. The checks must normalise values before comparing.
+- **`document_type` confidence is the weakest signal.** It was correct on every document, but confidence was often low (0.26–0.86), especially on the unseen layout.
+- **The date fix is only partly tested.** Every held-out date is 15/11/2026, which cannot be read the wrong way round.
+- **All documents are synthetic.** Real permit packs (handwriting, stamps, poor scans, multi-page drawings) may score lower.
