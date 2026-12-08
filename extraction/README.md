@@ -64,9 +64,25 @@ Full report: [`docs/extraction-accuracy.md`](../docs/extraction-accuracy.md).
 |---|---|---|
 | `analyzer.json` | Field definitions for the Content Understanding analyzer (model: `gpt-5-mini`) | – |
 | `create_analyzer.py` | Creates the analyzer `fitoutPermitPackV1` in Azure | Yes |
-| `analyze_one.py` | Sends one PDF to Azure and saves the raw result to `data/raw/` (replacements go to `data/raw_replacements/`, holdout to `data/raw_holdout/`) | Yes |
-| `build_handover.py` | Turns `data/raw/` into `data/extracted/`, adding normalized values and the needs-review flag | No |
+| `analyze_one.py` | `analyze_file(path)`: sends one PDF to Azure. As a script, it also saves the raw result to `data/raw/` (replacements go to `data/raw_replacements/`, holdout to `data/raw_holdout/`) | Yes |
+| `build_handover.py` | `convert_result(raw, file_name)`: turns one Azure result into one handover document. As a script, it converts all saved results into `data/extracted/`, `data/extracted_replacements/` and `data/extracted_holdout/` | No |
+| `extract.py` | `extract_file(path)`: one call, PDF in, handover document out. **This is what the backend calls** | Yes |
 | `evaluate.py` | Scores `data/extracted/` against ground truth and writes `docs/extraction-accuracy.md` | No |
+
+## Using it from the backend
+
+```python
+from extraction.extract import extract_file
+
+doc = extract_file("uploads/noc.pdf")      # calls Azure, takes ~10-20 seconds
+doc["document_type"]                        # "noc"
+doc["fields"]["unit_number"]["normalized"]  # "204"
+doc["fields"]["unit_number"]["needs_review"]  # False
+```
+
+`doc` has the same shape as one entry in `"documents"` in `data/extracted/<pack_id>.json`. When a coordinator **replaces** a file, call `extract_file()` on the new file only and swap that one entry. The other documents don't need to be read again.
+
+Run the backend from the repo root so `extraction` can be imported, and make sure `.env` is set.
 
 ## How to run (Windows, PowerShell, from the repo root)
 

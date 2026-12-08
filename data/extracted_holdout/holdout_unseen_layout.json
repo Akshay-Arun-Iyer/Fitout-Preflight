@@ -1,0 +1,543 @@
+{
+  "pack_id": "holdout_unseen_layout",
+  "analyzer_id": "fitoutPermitPackV1",
+  "extracted_at": "2026-12-08T17:37:43.162259+00:00",
+  "review_threshold": 0.7,
+  "documents": [
+    {
+      "file_name": "appointment_letter.pdf",
+      "document_type": "appointment_letter",
+      "document_type_confidence": 0.382,
+      "document_type_needs_review": true,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "Shop No. G-118",
+          "normalized": "G-118",
+          "confidence": 0.734,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.0893,
+                2.7622,
+                5.2335,
+                2.7607,
+                5.2338,
+                2.9516,
+                4.0896,
+                2.9531
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Pearl Bay Cosmetics LLC",
+          "normalized": "PEARL BAY COSMETICS LLC",
+          "confidence": 0.781,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.0639,
+                3.2459,
+                2.6641,
+                3.2397,
+                2.6648,
+                3.4279,
+                1.0646,
+                3.4341
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": "Bluepoint Interiors LLC",
+          "normalized": "BLUEPOINT INTERIORS LLC",
+          "confidence": 0.821,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                0.7717,
+                3.456,
+                2.274,
+                3.4573,
+                2.2738,
+                3.6374,
+                0.7715,
+                3.6361
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "normalized": "A-101",
+          "confidence": 0.823,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.3917,
+                3.7416,
+                4.7761,
+                3.742,
+                4.7759,
+                3.9252,
+                4.3915,
+                3.9248
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": "Revision C",
+          "normalized": "C",
+          "confidence": 0.751,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.83,
+                3.7424,
+                5.5136,
+                3.7434,
+                5.5133,
+                3.9261,
+                4.8297,
+                3.9251
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-15",
+          "normalized": "2026-11-15",
+          "confidence": 0.883,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.154,
+                1.6328,
+                1.8582,
+                1.6305,
+                1.8582,
+                1.7938,
+                1.1547,
+                1.793
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file_name": "drawing_A-101.pdf",
+      "document_type": "drawing",
+      "document_type_confidence": 0.257,
+      "document_type_needs_review": true,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "G-118",
+          "normalized": "G-118",
+          "confidence": 0.904,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                6.7507,
+                11.0133,
+                7.1381,
+                11.0133,
+                7.1381,
+                11.1387,
+                6.7507,
+                11.1387
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Pearl Bay Cosmetics LLC",
+          "normalized": "PEARL BAY COSMETICS LLC",
+          "confidence": 0.874,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.797,
+                10.9997,
+                5.3628,
+                11.001,
+                5.3627,
+                11.1523,
+                3.7969,
+                11.151
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": "Bluepoint Interiors LLC",
+          "normalized": "BLUEPOINT INTERIORS LLC",
+          "confidence": 0.882,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                7.9277,
+                11.0119,
+                9.4179,
+                10.9994,
+                9.4192,
+                11.152,
+                7.929,
+                11.1644
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "normalized": "A-101",
+          "confidence": 0.892,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                10.6849,
+                11.0105,
+                11.0568,
+                11.0123,
+                11.0562,
+                11.1412,
+                10.6843,
+                11.1395
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": "C",
+          "normalized": "C",
+          "confidence": 0.892,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                11.8067,
+                11.019,
+                11.9116,
+                11.019,
+                11.9116,
+                11.133,
+                11.8067,
+                11.133
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-15",
+          "normalized": "2026-11-15",
+          "confidence": 0.952,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6622,
+                11.0133,
+                13.3078,
+                11.0133,
+                13.3078,
+                11.1387,
+                12.6622,
+                11.1387
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file_name": "ejari.pdf",
+      "document_type": "ejari",
+      "document_type_confidence": 0.781,
+      "document_type_needs_review": false,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "G-118",
+          "normalized": "G-118",
+          "confidence": 0.95,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.451,
+                4.6368,
+                3.8515,
+                4.6338,
+                3.8525,
+                4.7762,
+                3.452,
+                4.7791
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Pearl Bay Cosmetics LLC",
+          "normalized": "PEARL BAY COSMETICS LLC",
+          "confidence": 0.892,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.4453,
+                3.3365,
+                5.0479,
+                3.3292,
+                5.0486,
+                3.4906,
+                3.446,
+                3.4979
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": null,
+          "normalized": null,
+          "confidence": 0.836,
+          "page": null,
+          "regions": [],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": null,
+          "normalized": null,
+          "confidence": 0.836,
+          "page": null,
+          "regions": [],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": null,
+          "normalized": null,
+          "confidence": 0.836,
+          "page": null,
+          "regions": [],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-15",
+          "normalized": "2026-11-15",
+          "confidence": 0.973,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.4601,
+                2.4695,
+                4.1602,
+                2.4701,
+                4.1602,
+                2.6134,
+                3.4601,
+                2.612
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file_name": "noc.pdf",
+      "document_type": "noc",
+      "document_type_confidence": 0.579,
+      "document_type_needs_review": true,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "Shop No. G-181",
+          "normalized": "G-181",
+          "confidence": 0.881,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.5442,
+                3.8072,
+                4.5403,
+                3.8083,
+                4.5401,
+                3.9907,
+                3.544,
+                3.9896
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Pearl Bay Cosmetics LLC",
+          "normalized": "PEARL BAY COSMETICS LLC",
+          "confidence": 0.848,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                6.2156,
+                3.6022,
+                6.8276,
+                3.6028,
+                6.8274,
+                3.7849,
+                6.2154,
+                3.7843
+              ]
+            },
+            {
+              "page": 1,
+              "polygon": [
+                0.7732,
+                3.8083,
+                1.7462,
+                3.8085,
+                1.7462,
+                3.9862,
+                0.7732,
+                3.986
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": "Bluepoint Interiors LLC.",
+          "normalized": "BLUEPOINT INTERIORS LLC",
+          "confidence": 0.864,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                0.7702,
+                4.0183,
+                2.31,
+                4.0068,
+                2.3114,
+                4.1879,
+                0.7716,
+                4.1994
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "normalized": "A-101",
+          "confidence": 0.914,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.9696,
+                4.3039,
+                4.3491,
+                4.3042,
+                4.3489,
+                4.4857,
+                3.9694,
+                4.4854
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": "Revision C",
+          "normalized": "C",
+          "confidence": 0.892,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.3988,
+                4.3043,
+                5.0892,
+                4.3053,
+                5.0889,
+                4.4868,
+                4.3985,
+                4.4858
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-15",
+          "normalized": "2026-11-15",
+          "confidence": 0.928,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.1567,
+                2.7357,
+                1.8602,
+                2.7346,
+                1.8602,
+                2.8962,
+                1.1573,
+                2.8954
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    }
+  ]
+}

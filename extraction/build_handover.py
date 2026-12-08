@@ -1,10 +1,21 @@
+"""Turn the saved Azure results into the team's handover format.
+
+    data/raw/              -> data/extracted/
+    data/raw_replacements/ -> data/extracted_replacements/
+    data/raw_holdout/      -> data/extracted_holdout/
+
+From code:  from extraction.build_handover import convert_result
+"""
 import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-RAW_DIR = Path("data/raw")
-OUT_DIR = Path("data/extracted")
+FOLDERS = [
+    (Path("data/raw"), Path("data/extracted")),
+    (Path("data/raw_replacements"), Path("data/extracted_replacements")),
+    (Path("data/raw_holdout"), Path("data/extracted_holdout")),
+]
 REVIEW_THRESHOLD = 0.7  # fields below this confidence get flagged for a person to check
 
 # Azure field name -> the name the rest of the team uses
@@ -32,6 +43,7 @@ def get_regions(source):
         regions.append({"page": int(page), "polygon": [float(c) for c in coords.split(",")]})
     return regions
 
+
 def normalise(value, field):
     """A clean version of the value for comparing across documents.
     'Unit 215' -> '215', 'Revision C' -> 'C', 'Bluepoint Interiors LLC.' -> 'BLUEPOINT INTERIORS LLC'."""
@@ -46,11 +58,13 @@ def normalise(value, field):
         text = re.sub(r"^rev(ision)?\.?\s*", "", text, flags=re.IGNORECASE)
     return text.rstrip(".,;: ").upper()
 
+
 def needs_review(confidence):
     return confidence is not None and confidence < REVIEW_THRESHOLD
 
-def convert_document(raw_file):
-    raw = json.loads(raw_file.read_text(encoding="utf-8"))
+
+def convert_result(raw, file_name):
+    """Turn one Azure result (dict) into one handover document (dict)."""
     content = raw["result"]["contents"][0]
     azure_fields = content.get("fields", {})
 
@@ -73,23 +87,24 @@ def convert_document(raw_file):
         }
 
     return {
-        "file_name": raw_file.stem + ".pdf",
+        "file_name": file_name,
         "document_type": get_value(doc_type_field) or "other",
         "document_type_confidence": doc_type_conf,
         "document_type_needs_review": needs_review(doc_type_conf),
         "page_count": content.get("endPageNumber", 1) - content.get("startPageNumber", 1) + 1,
         "fields": fields,
-    }, raw["result"].get("analyzerId")
+    }
 
 
-def main():
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    for pack_dir in sorted(p for p in RAW_DIR.iterdir() if p.is_dir()):
+def build_folder(raw_dir, out_dir):
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for pack_dir in sorted(p for p in raw_dir.iterdir() if p.is_dir()):
         documents = []
         analyzer_id = None
         for raw_file in sorted(pack_dir.glob("*.json")):
-            doc, analyzer_id = convert_document(raw_file)
-            documents.append(doc)
+            raw = json.loads(raw_file.read_text(encoding="utf-8"))
+            documents.append(convert_result(raw, raw_file.stem + ".pdf"))
+            analyzer_id = raw["result"].get("analyzerId")
 
         pack = {
             "pack_id": pack_dir.name,
@@ -98,12 +113,19 @@ def main():
             "review_threshold": REVIEW_THRESHOLD,
             "documents": documents,
         }
-        out_file = OUT_DIR / f"{pack_dir.name}.json"
+        out_file = out_dir / f"{pack_dir.name}.json"
         out_file.write_text(json.dumps(pack, indent=2), encoding="utf-8")
 
         flags = sum(f["needs_review"] for d in documents for f in d["fields"].values())
         flags += sum(d["document_type_needs_review"] for d in documents)
         print(f"{pack_dir.name}: {len(documents)} documents, {flags} fields need review -> {out_file}")
+
+
+def main():
+    for raw_dir, out_dir in FOLDERS:
+        if raw_dir.exists():
+            print(f"--- {raw_dir} -> {out_dir}")
+            build_folder(raw_dir, out_dir)
 
 
 if __name__ == "__main__":

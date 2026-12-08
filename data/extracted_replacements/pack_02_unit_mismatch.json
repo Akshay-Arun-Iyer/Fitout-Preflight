@@ -1,0 +1,149 @@
+{
+  "pack_id": "pack_02_unit_mismatch",
+  "analyzer_id": "fitoutPermitPackV1",
+  "extracted_at": "2026-12-08T17:37:43.045509+00:00",
+  "review_threshold": 0.7,
+  "documents": [
+    {
+      "file_name": "noc.pdf",
+      "document_type": "noc",
+      "document_type_confidence": 0.782,
+      "document_type_needs_review": false,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "Unit 204",
+          "normalized": "204",
+          "confidence": 0.904,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.694,
+                3.9118,
+                5.2607,
+                3.9126,
+                5.2604,
+                4.1029,
+                4.6937,
+                4.1021
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Cedar & Thread Fashion LLC",
+          "normalized": "CEDAR & THREAD FASHION LLC",
+          "confidence": 0.892,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                0.7752,
+                3.9136,
+                2.7715,
+                3.9117,
+                2.7717,
+                4.1012,
+                0.7754,
+                4.1031
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": "Falcon Fit-Out Contracting LLC",
+          "normalized": "FALCON FIT-OUT CONTRACTING LLC",
+          "confidence": 0.892,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.547,
+                4.129,
+                3.6542,
+                4.1284,
+                3.6543,
+                4.3127,
+                1.5471,
+                4.3133
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "normalized": "A-101",
+          "confidence": 0.927,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.2566,
+                4.4188,
+                4.6557,
+                4.4189,
+                4.6557,
+                4.6098,
+                4.2566,
+                4.6097
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": "Revision C",
+          "normalized": "C",
+          "confidence": 0.918,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.7177,
+                4.4188,
+                5.4501,
+                4.4191,
+                5.45,
+                4.6104,
+                4.7176,
+                4.61
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-08",
+          "normalized": "2026-11-08",
+          "confidence": 0.918,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.1809,
+                2.8446,
+                2.4977,
+                2.8448,
+                2.4977,
+                3.0153,
+                1.1809,
+                3.0151
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    }
+  ]
+}

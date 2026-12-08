@@ -1,0 +1,149 @@
+{
+  "pack_id": "pack_01_clean",
+  "analyzer_id": "fitoutPermitPackV1",
+  "extracted_at": "2026-12-08T17:37:43.020639+00:00",
+  "review_threshold": 0.7,
+  "documents": [
+    {
+      "file_name": "drawing_A-101.pdf",
+      "document_type": "drawing",
+      "document_type_confidence": 0.727,
+      "document_type_needs_review": false,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "Unit 117",
+          "normalized": "117",
+          "confidence": 0.418,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6541,
+                8.9405,
+                13.1147,
+                8.9428,
+                13.1141,
+                9.0596,
+                12.6535,
+                9.0573
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "tenant_name": {
+          "value": "Saffron Lane General Trading LLC",
+          "normalized": "SAFFRON LANE GENERAL TRADING LLC",
+          "confidence": 0.418,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6372,
+                8.5812,
+                14.486,
+                8.5724,
+                14.4867,
+                8.7209,
+                12.6379,
+                8.7297
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "contractor_name": {
+          "value": "Bluepoint Interiors LLC",
+          "normalized": "BLUEPOINT INTERIORS LLC",
+          "confidence": 0.418,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.646,
+                9.2847,
+                13.8729,
+                9.2867,
+                13.8727,
+                9.4187,
+                12.6458,
+                9.4166
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "normalized": "A-101",
+          "confidence": 0.404,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6463,
+                9.9875,
+                12.9802,
+                9.9967,
+                12.9766,
+                10.1273,
+                12.6427,
+                10.1181
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "drawing_revision": {
+          "value": "D",
+          "normalized": "D",
+          "confidence": 0.46,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6622,
+                10.3451,
+                12.7671,
+                10.3405,
+                12.7671,
+                10.4644,
+                12.6622,
+                10.4711
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "document_date": {
+          "value": "2026-11-03",
+          "normalized": "2026-11-03",
+          "confidence": 0.612,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6541,
+                10.7115,
+                13.2674,
+                10.7184,
+                13.2674,
+                10.8446,
+                12.6541,
+                10.8237
+              ]
+            }
+          ],
+          "needs_review": true
+        }
+      }
+    }
+  ]
+}
