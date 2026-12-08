@@ -89,9 +89,8 @@ Document extraction, measured against the known correct values for every sample 
 
 | Test set | Documents | Fields correct | Flagged for review |
 |---|---|---|---|
-| Sample packs | 26 | **182 / 182 (100%)** | 21 |
+| Sample packs (pack_01–pack_08) | 30 | **210 / 210 (100%)** | 24 |
 | Replacement files | 3 | **21 / 21 (100%)** | 6 |
-| Held-out pack, unseen layout (now `pack_08_alt_layout`) | 4 | **28 / 28 (100%)** | 3 |
 
 These are synthetic documents, so real permit packs may score lower. Full details and limitations: [`docs/extraction-accuracy.md`](docs/extraction-accuracy.md).
 
@@ -110,7 +109,7 @@ All testing and demos use **synthetic permit packs**, so no real client document
 | `pack_05_tenant_mismatch` | Drawing shows the previous tenant | Building, testing |
 | `pack_06_scanned_contractor_mismatch` | Scanned, image-only pack with a contractor mismatch | Building, testing |
 | `pack_07_demo_three_issues` | Missing NOC + unit mismatch + old revision | Building, testing, demo opener |
-| `pack_08_alt_layout` | Different layout and labels; NOC has the wrong unit | Building, testing (was the held-out extraction test) |
+| `pack_08_alt_layout` | Different layout and labels; NOC has the wrong unit | Building, testing |
 
 Each pack includes `ground_truth.json` (the correct values and expected issues). `samples/replacements/` holds corrected or changed files for the live re-check demo. See [`samples/README.md`](samples/README.md) for details.
 
@@ -184,7 +183,6 @@ We measure whether the tool actually helps, not just whether it runs:
 - **Issue recall:** how many planted problems are caught
 - **False flags:** issues raised on documents that were actually fine
 - **Review time:** classmates check labelled packs twice, once by hand with a checklist and once with the app, and we compare the time taken
-- **Unseen layout:** the extraction was tested once on a pack with a new layout (now `pack_08_alt_layout`) before it was used for building. Its details were known while building, so it counts as a held-out layout rather than a blind test
 - **Final end-to-end test:** a separate test pack, made by hand by one team member in their own style and not used while building, is run once through the whole system at the end
 
 ---

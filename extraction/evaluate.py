@@ -83,7 +83,7 @@ def main():
         "# Extraction accuracy",
         "",
         f"Generated {date.today().isoformat()} from `data/extracted/` against each pack's `ground_truth.json`.",
-        "The held-out pack (`samples/holdout/`) is not included.",
+        "The final test pack (`samples/holdout/`) is not included.",
         "",
         "## Summary",
         "",

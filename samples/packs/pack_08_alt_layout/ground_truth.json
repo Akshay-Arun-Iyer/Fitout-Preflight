@@ -1,6 +1,6 @@
 {
   "pack_id": "pack_08_alt_layout",
-  "description": "Different layout and labels (Lessee, Shop No., title block as a strip). NOC has the wrong unit. Was the held-out extraction test (run once, result in docs/extraction-accuracy.md); now used for building.",
+  "description": "Different layout and labels (Lessee, Shop No., title block as a strip). NOC has the wrong unit.",
   "layout": "B",
   "scanned": false,
   "documents": [

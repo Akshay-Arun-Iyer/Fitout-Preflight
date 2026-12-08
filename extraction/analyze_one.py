@@ -44,7 +44,7 @@ def analyze_file(pdf_path):
 
 
 def raw_output_path(pdf_path):
-    """Where to save the raw result. Replacement and holdout files go in their own folders."""
+    """Where to save the raw result. Replacement files and the final test pack go in their own folders."""
     pdf_path = Path(pdf_path)
     parts = pdf_path.resolve().parts
     if "replacements" in parts:

@@ -26,7 +26,7 @@ Each pack has up to 4 documents:
 | `pack_07_demo_three_issues` | **Demo opener.** NOC missing, Ejari says Unit 251 (others say 215), drawing is Rev B (letter says Rev C) | All three: missing document, unit mismatch, outdated revision |
 | `pack_08_alt_layout` | **Different layout and labels** ("Lessee", "Shop No.", title block as a strip); NOC says G-181 instead of G-118 | Unit number mismatch on the NOC |
 
-`pack_08_alt_layout` was the held-out extraction test (run once; result in `docs/extraction-accuracy.md`). It's now a normal building pack, so the checks and UI are tested on a second layout.
+`pack_08_alt_layout` uses a different layout from the other packs, so the checks and UI are tested on a second layout.
 
 ## Files in each pack
 

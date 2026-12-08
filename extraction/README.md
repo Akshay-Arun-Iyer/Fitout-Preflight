@@ -47,16 +47,15 @@ Example field:
 
 | Test set | Fields correct | Flagged for review |
 |---|---|---|
-| Sample packs (`samples/packs/`, 26 documents) | **182 / 182 (100%)** | 21 |
+| Sample packs pack_01–pack_08 (30 documents) | **210 / 210 (100%)** | 24 |
 | Replacement files (3 documents) | **21 / 21 (100%)** | 6 |
-| Held-out pack, unseen layout (4 documents, now `pack_08_alt_layout`) | **28 / 28 (100%)** | 3 |
 
 Full report: [`docs/extraction-accuracy.md`](../docs/extraction-accuracy.md).
 
 - The first run scored 99.5%. A drawing date written `09/11/2026` was read as 11 September, with 96% confidence. Adding the UAE day/month rule to the field description fixed it.
 - That one error had **high** confidence, so the review flag would not have caught it. So far, the flag has only flagged values that were correct. Its ability to catch errors is **not yet proven**.
 - All documents are synthetic and come from the same generator. Real permit packs (Arabic text, stamps, poor scans, multi-page drawings) may score lower.
-- The held-out pack was run once with the final analyzer, but its details were known while building, so treat it as a **held-out layout, not a blind test**. The team's final test should use a new pack made independently.
+- The team's final end-to-end test will use a separate pack made by hand, not used while building.
 
 ## Files
 
@@ -64,7 +63,7 @@ Full report: [`docs/extraction-accuracy.md`](../docs/extraction-accuracy.md).
 |---|---|---|
 | `analyzer.json` | Field definitions for the Content Understanding analyzer (model: `gpt-5-mini`) | – |
 | `create_analyzer.py` | Creates the analyzer `fitoutPermitPackV1` in Azure | Yes |
-| `analyze_one.py` | `analyze_file(path)`: sends one PDF to Azure. As a script, it also saves the raw result to `data/raw/` (replacements go to `data/raw_replacements/`, holdout to `data/raw_holdout/`) | Yes |
+| `analyze_one.py` | `analyze_file(path)`: sends one PDF to Azure. As a script, it also saves the raw result to `data/raw/` (replacements go to `data/raw_replacements/`, the final test pack to `data/raw_holdout/`) | Yes |
 | `build_handover.py` | `convert_result(raw, file_name)`: turns one Azure result into one handover document. As a script, it converts all saved results into `data/extracted/`, `data/extracted_replacements/` and `data/extracted_holdout/` | No |
 | `extract.py` | `extract_file(path)`: one call, PDF in, handover document out. **This is what the backend calls** | Yes |
 | `evaluate.py` | Scores `data/extracted/` against ground truth and writes `docs/extraction-accuracy.md` | No |
@@ -116,5 +115,5 @@ python extraction\build_handover.py
 - We use temporary lab subscriptions, so the Foundry resource name, endpoint and key change each session. Only `.env` needs updating; the code stays the same.
 - Analyzer IDs can't contain hyphens, hence `fitoutPermitPackV1`.
 - Run every script from the **repo root**, not from inside `extraction/`.
-- **Don't re-run `evaluate.py`.** It rewrites `docs/extraction-accuracy.md` and would erase the held-out and replacement sections that were added by hand.
+- **Don't re-run `evaluate.py`.** It rewrites `docs/extraction-accuracy.md` and would erase the replacement section that was added by hand.
 - `samples/holdout/` is reserved for the final test pack. Files placed there go to `data/raw_holdout/` and `data/extracted_holdout/`, kept apart from the building packs.
