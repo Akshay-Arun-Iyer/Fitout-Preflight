@@ -1,0 +1,506 @@
+{
+  "pack_id": "pack_06_scanned_contractor_mismatch",
+  "analyzer_id": "fitoutPermitPackV1",
+  "extracted_at": "2026-12-08T16:44:12.778627+00:00",
+  "review_threshold": 0.7,
+  "documents": [
+    {
+      "file_name": "appointment_letter.pdf",
+      "document_type": "appointment_letter",
+      "document_type_confidence": 0.849,
+      "document_type_needs_review": false,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "Unit B-21",
+          "confidence": 0.385,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.3618,
+                2.8864,
+                5.0847,
+                2.8844,
+                5.0852,
+                3.0684,
+                4.3623,
+                3.0704
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "tenant_name": {
+          "value": "Arcadia Sports Gear LLC",
+          "confidence": 0.784,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                0.7764,
+                0.4971,
+                3.767,
+                0.4891,
+                3.7677,
+                0.7622,
+                0.7771,
+                0.7701
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": "Falcon Fit-Out Contracting LLC",
+          "confidence": 0.725,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                0.7806,
+                3.5708,
+                2.8891,
+                3.5766,
+                2.8886,
+                3.7541,
+                0.7801,
+                3.7483
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "confidence": 0.808,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.7404,
+                4.0713,
+                5.1344,
+                4.0706,
+                5.1347,
+                4.2541,
+                4.7407,
+                4.2548
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": "Revision C",
+          "confidence": 0.726,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                5.2036,
+                4.071,
+                5.9374,
+                4.0699,
+                5.9377,
+                4.2524,
+                5.2039,
+                4.2535
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-13",
+          "confidence": 0.884,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.1985,
+                1.7508,
+                2.5062,
+                1.7521,
+                2.506,
+                1.9139,
+                1.1983,
+                1.9126
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file_name": "drawing_A-101.pdf",
+      "document_type": "drawing",
+      "document_type_confidence": 0.652,
+      "document_type_needs_review": true,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "Unit B-21",
+          "confidence": 0.923,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.7072,
+                8.9641,
+                13.2115,
+                8.9722,
+                13.2097,
+                9.088,
+                12.7053,
+                9.0799
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Arcadia Sports Gear LLC",
+          "confidence": 0.923,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6991,
+                8.6046,
+                14.0446,
+                8.6066,
+                14.0444,
+                8.7466,
+                12.6989,
+                8.7446
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": "Meridian Interior Works LLC",
+          "confidence": 0.781,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.7072,
+                9.3107,
+                14.2065,
+                9.3107,
+                14.2065,
+                9.4372,
+                12.7072,
+                9.4372
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "confidence": 0.823,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.713,
+                10.0413,
+                13.0393,
+                10.0346,
+                13.0418,
+                10.1571,
+                12.7155,
+                10.1637
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": "C",
+          "confidence": 0.855,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.7154,
+                10.3803,
+                12.8207,
+                10.3803,
+                12.8207,
+                10.4953,
+                12.7154,
+                10.4953
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-13",
+          "confidence": 0.983,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.7235,
+                10.7431,
+                13.3313,
+                10.7285,
+                13.3313,
+                10.8576,
+                12.7235,
+                10.8576
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file_name": "ejari.pdf",
+      "document_type": "ejari",
+      "document_type_confidence": 0.775,
+      "document_type_needs_review": false,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "B-21",
+          "confidence": 0.785,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.5367,
+                4.6841,
+                3.8321,
+                4.6841,
+                3.8321,
+                4.8164,
+                3.5367,
+                4.8164
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Arcadia Sports Gear LLC",
+          "confidence": 0.701,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.5429,
+                3.3783,
+                5.1176,
+                3.3912,
+                5.1163,
+                3.5525,
+                3.5416,
+                3.5396
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": null,
+          "confidence": 0.836,
+          "page": null,
+          "regions": [],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": null,
+          "confidence": 0.836,
+          "page": null,
+          "regions": [],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": null,
+          "confidence": 0.836,
+          "page": null,
+          "regions": [],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-13",
+          "confidence": 0.859,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.5613,
+                2.5131,
+                4.7523,
+                2.5219,
+                4.7512,
+                2.6733,
+                3.5602,
+                2.6644
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file_name": "noc.pdf",
+      "document_type": "noc",
+      "document_type_confidence": 0.858,
+      "document_type_needs_review": false,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "Unit B-21",
+          "confidence": 0.506,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.478,
+                4.0063,
+                5.0944,
+                3.9941,
+                5.098,
+                4.1753,
+                4.4816,
+                4.1874
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "tenant_name": {
+          "value": "Arcadia Sports Gear LLC",
+          "confidence": 0.414,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                0.8555,
+                4.081,
+                2.5597,
+                4.0452,
+                2.5635,
+                4.2261,
+                0.8593,
+                4.2619
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "contractor_name": {
+          "value": "Meridian Interior Works LLC.",
+          "confidence": 0.414,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.6169,
+                4.2811,
+                3.5754,
+                4.2243,
+                3.5803,
+                4.3925,
+                1.6218,
+                4.4493
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "confidence": 0.534,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.343,
+                4.5098,
+                4.741,
+                4.5023,
+                4.7444,
+                4.6813,
+                4.3464,
+                4.6888
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "drawing_revision": {
+          "value": "Revision C",
+          "confidence": 0.495,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.805,
+                4.5011,
+                5.5389,
+                4.4877,
+                5.5422,
+                4.6668,
+                4.8083,
+                4.6802
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "document_date": {
+          "value": "2026-11-13",
+          "confidence": 0.617,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.2471,
+                3.0017,
+                2.556,
+                2.9791,
+                2.5587,
+                3.1356,
+                1.2498,
+                3.1583
+              ]
+            }
+          ],
+          "needs_review": true
+        }
+      }
+    }
+  ]
+}

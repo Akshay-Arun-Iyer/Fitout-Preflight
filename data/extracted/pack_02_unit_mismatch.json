@@ -1,0 +1,506 @@
+{
+  "pack_id": "pack_02_unit_mismatch",
+  "analyzer_id": "fitoutPermitPackV1",
+  "extracted_at": "2026-12-08T16:44:12.324700+00:00",
+  "review_threshold": 0.7,
+  "documents": [
+    {
+      "file_name": "appointment_letter.pdf",
+      "document_type": "appointment_letter",
+      "document_type_confidence": 0.856,
+      "document_type_needs_review": false,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "Unit 204",
+          "confidence": 0.414,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.3527,
+                2.8758,
+                5.0197,
+                2.8725,
+                5.0206,
+                3.0559,
+                4.3536,
+                3.0592
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "tenant_name": {
+          "value": "Cedar & Thread Fashion LLC",
+          "confidence": 0.609,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                0.7818,
+                0.4937,
+                4.2249,
+                0.4949,
+                4.2248,
+                0.7351,
+                0.7817,
+                0.7339
+              ]
+            }
+          ],
+          "needs_review": true
+        },
+        "contractor_name": {
+          "value": "Falcon Fit-Out Contracting LLC",
+          "confidence": 0.719,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.3282,
+                3.567,
+                3.439,
+                3.5647,
+                3.4392,
+                3.7435,
+                1.3284,
+                3.7458
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "confidence": 0.806,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.7325,
+                4.0666,
+                5.1325,
+                4.0658,
+                5.1329,
+                4.2468,
+                4.7329,
+                4.2476
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": "Revision C",
+          "confidence": 0.734,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                5.195,
+                4.066,
+                5.9264,
+                4.0637,
+                5.927,
+                4.2436,
+                5.1956,
+                4.2459
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-05",
+          "confidence": 0.884,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.1925,
+                1.7464,
+                2.4979,
+                1.7477,
+                2.4977,
+                1.9149,
+                1.1923,
+                1.9136
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file_name": "drawing_A-101.pdf",
+      "document_type": "drawing",
+      "document_type_confidence": 0.494,
+      "document_type_needs_review": true,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "Unit 204",
+          "confidence": 0.892,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6541,
+                8.9486,
+                13.1141,
+                8.9486,
+                13.1141,
+                9.0627,
+                12.6541,
+                9.0627
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Cedar & Thread Fashion LLC",
+          "confidence": 0.884,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6541,
+                8.5893,
+                14.2197,
+                8.5893,
+                14.2197,
+                8.7148,
+                12.6541,
+                8.7148
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": "Falcon Fit-Out Contracting LLC",
+          "confidence": 0.881,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6541,
+                9.2767,
+                14.3092,
+                9.2849,
+                14.3085,
+                9.4265,
+                12.6534,
+                9.4183
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "confidence": 0.816,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6463,
+                9.9848,
+                12.9799,
+                9.9933,
+                12.9766,
+                10.1262,
+                12.6429,
+                10.1177
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": "C",
+          "confidence": 0.846,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6622,
+                10.3461,
+                12.7671,
+                10.3582,
+                12.7671,
+                10.4723,
+                12.6622,
+                10.4602
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-05",
+          "confidence": 0.959,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6541,
+                10.7116,
+                13.2674,
+                10.7202,
+                13.2674,
+                10.8446,
+                12.6541,
+                10.8237
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file_name": "ejari.pdf",
+      "document_type": "ejari",
+      "document_type_confidence": 0.494,
+      "document_type_needs_review": true,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "204",
+          "confidence": 0.934,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.448,
+                4.6397,
+                3.6962,
+                4.6397,
+                3.6962,
+                4.7737,
+                3.448,
+                4.7737
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Cedar & Thread Fashion LLC",
+          "confidence": 0.848,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.4519,
+                3.3333,
+                5.2819,
+                3.3318,
+                5.282,
+                3.4856,
+                3.452,
+                3.4871
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": null,
+          "confidence": 0.836,
+          "page": null,
+          "regions": [],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": null,
+          "confidence": 0.836,
+          "page": null,
+          "regions": [],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": null,
+          "confidence": 0.836,
+          "page": null,
+          "regions": [],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-05",
+          "confidence": 0.847,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.4479,
+                2.4658,
+                4.6444,
+                2.4652,
+                4.6445,
+                2.6168,
+                3.448,
+                2.6174
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file_name": "noc.pdf",
+      "document_type": "noc",
+      "document_type_confidence": 0.86,
+      "document_type_needs_review": false,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "Unit 240",
+          "confidence": 0.904,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.693,
+                3.9106,
+                5.264,
+                3.9113,
+                5.2638,
+                4.1046,
+                4.6928,
+                4.1039
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Cedar & Thread Fashion LLC",
+          "confidence": 0.892,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                0.7752,
+                3.9123,
+                2.7777,
+                3.9108,
+                2.7778,
+                4.1026,
+                0.7753,
+                4.1041
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": "Falcon Fit-Out Contracting LLC.",
+          "confidence": 0.721,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.5485,
+                4.1282,
+                3.7062,
+                4.1278,
+                3.7062,
+                4.3141,
+                1.5485,
+                4.3145
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "confidence": 0.797,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.2547,
+                4.418,
+                4.6538,
+                4.4181,
+                4.6538,
+                4.6106,
+                4.2547,
+                4.6105
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": "Revision C",
+          "confidence": 0.783,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.7163,
+                4.4179,
+                5.4482,
+                4.418,
+                5.4482,
+                4.6109,
+                4.7163,
+                4.6108
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-05",
+          "confidence": 0.922,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.1816,
+                2.8446,
+                2.4957,
+                2.8434,
+                2.4959,
+                3.0158,
+                1.1818,
+                3.017
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    }
+  ]
+}

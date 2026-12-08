@@ -1,0 +1,371 @@
+{
+  "pack_id": "pack_07_demo_three_issues",
+  "analyzer_id": "fitoutPermitPackV1",
+  "extracted_at": "2026-12-08T16:44:12.864939+00:00",
+  "review_threshold": 0.7,
+  "documents": [
+    {
+      "file_name": "appointment_letter.pdf",
+      "document_type": "appointment_letter",
+      "document_type_confidence": 0.846,
+      "document_type_needs_review": false,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "Unit 215",
+          "confidence": 0.904,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.7765,
+                3.3553,
+                4.3473,
+                3.356,
+                4.3471,
+                3.5363,
+                3.7763,
+                3.5356
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Lumen Lane Electronics LLC",
+          "confidence": 0.896,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.0978,
+                3.3581,
+                3.0492,
+                3.3537,
+                3.0496,
+                3.5346,
+                1.0982,
+                3.5391
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": "Falcon Fit-Out Contracting LLC",
+          "confidence": 0.892,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.3295,
+                3.5676,
+                3.436,
+                3.5655,
+                3.4362,
+                3.7446,
+                1.3297,
+                3.7467
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "confidence": 0.927,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                4.7304,
+                4.0669,
+                5.1339,
+                4.0664,
+                5.1341,
+                4.2493,
+                4.7306,
+                4.2498
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": "Revision C",
+          "confidence": 0.92,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                5.1936,
+                4.0663,
+                5.9306,
+                4.0646,
+                5.931,
+                4.2467,
+                5.194,
+                4.2484
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-17",
+          "confidence": 0.904,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                1.2009,
+                1.7481,
+                2.4977,
+                1.7479,
+                2.4977,
+                1.9119,
+                1.2009,
+                1.9121
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file_name": "drawing_A-101.pdf",
+      "document_type": "drawing",
+      "document_type_confidence": 0.345,
+      "document_type_needs_review": true,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "Unit 215",
+          "confidence": 0.892,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6541,
+                8.9414,
+                13.1147,
+                8.9438,
+                13.1141,
+                9.0666,
+                12.6535,
+                9.0642
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Lumen Lane Electronics LLC",
+          "confidence": 0.883,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.646,
+                8.5893,
+                14.1874,
+                8.5893,
+                14.1874,
+                8.7148,
+                12.646,
+                8.7148
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": "Falcon Fit-Out Contracting LLC",
+          "confidence": 0.881,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6541,
+                9.2772,
+                14.3091,
+                9.2849,
+                14.3085,
+                9.4262,
+                12.6535,
+                9.4184
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": "A-101",
+          "confidence": 0.816,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6461,
+                9.989,
+                12.9786,
+                9.9937,
+                12.9767,
+                10.1242,
+                12.6443,
+                10.1194
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": "B",
+          "confidence": 0.874,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6622,
+                10.3517,
+                12.7671,
+                10.3517,
+                12.7671,
+                10.4657,
+                12.6622,
+                10.4657
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-17",
+          "confidence": 0.961,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                12.6622,
+                10.7102,
+                13.2674,
+                10.705,
+                13.2674,
+                10.8322,
+                12.6622,
+                10.8251
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    },
+    {
+      "file_name": "ejari.pdf",
+      "document_type": "ejari",
+      "document_type_confidence": 0.856,
+      "document_type_needs_review": false,
+      "page_count": 1,
+      "fields": {
+        "unit_number": {
+          "value": "251",
+          "confidence": 0.972,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.448,
+                4.6397,
+                3.6881,
+                4.64,
+                3.6881,
+                4.7742,
+                3.448,
+                4.7737
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "tenant_name": {
+          "value": "Lumen Lane Electronics LLC",
+          "confidence": 0.892,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.448,
+                3.3352,
+                5.2497,
+                3.3352,
+                5.2497,
+                3.4849,
+                3.448,
+                3.4849
+              ]
+            }
+          ],
+          "needs_review": false
+        },
+        "contractor_name": {
+          "value": null,
+          "confidence": 0.836,
+          "page": null,
+          "regions": [],
+          "needs_review": false
+        },
+        "drawing_number": {
+          "value": null,
+          "confidence": 0.836,
+          "page": null,
+          "regions": [],
+          "needs_review": false
+        },
+        "drawing_revision": {
+          "value": null,
+          "confidence": 0.836,
+          "page": null,
+          "regions": [],
+          "needs_review": false
+        },
+        "document_date": {
+          "value": "2026-11-17",
+          "confidence": 0.892,
+          "page": 1,
+          "regions": [
+            {
+              "page": 1,
+              "polygon": [
+                3.46,
+                2.4676,
+                4.6484,
+                2.4666,
+                4.6485,
+                2.6158,
+                3.4601,
+                2.6168
+              ]
+            }
+          ],
+          "needs_review": false
+        }
+      }
+    }
+  ]
+}
