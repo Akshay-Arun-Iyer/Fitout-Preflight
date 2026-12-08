@@ -22,7 +22,7 @@
       "ContractorName": { "type": "string", "method": "extract", "description": "Name of the fit-out contractor company, exactly as written. Empty if not mentioned." },
       "DrawingNumber": { "type": "string", "method": "extract", "description": "Drawing number (e.g. A-101) from a title block, or the drawing a letter or NOC refers to." },
       "DrawingRevision": { "type": "string", "method": "extract", "description": "Drawing revision exactly as written (e.g. Rev C). From the title block, or the revision a letter or NOC approves." },
-      "DocumentDate": { "type": "date", "method": "extract", "description": "Issue date of the document." }
+      "DocumentDate": { "type": "date", "method": "extract", "description": "Issue date of the document. Dates in these documents use the UAE day/month/year format, so 09/11/2026 means 9 November 2026." }
     }
   }
 }
